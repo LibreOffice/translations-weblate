@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-11-18 13:31+0100\n"
-"PO-Revision-Date: 2026-11-26 06:02+0000\n"
+"PO-Revision-Date: 2026-11-30 16:14+0000\n"
 "Last-Translator: Miloš Šrámek <msramek22@gmail.com>\n"
 "Language-Team: Slovak <https://translations.documentfoundation.org/projects/libo_ui-master/scmessages/sk/>\n"
 "Language: sk\n"
@@ -798,13 +798,13 @@ msgstr "Oblasti obsahujúce spojené bunky, môžu byť zoradené len bez formá
 #: sc/inc/globstr.hrc:142
 msgctxt "STR_TABLE_ERR_ADD"
 msgid "Cannot add a new table to the sheet."
-msgstr ""
+msgstr "Do hárka sa nedá pridať nová tabuľka."
 
 #. kG2SE
 #: sc/inc/globstr.hrc:143
 msgctxt "STR_TABLE_ERR_DEL"
 msgid "Cannot delete table from the sheet."
-msgstr ""
+msgstr "Z hárka sa nedá odstrániť tabuľka."
 
 #. CMwFG
 #: sc/inc/globstr.hrc:144
@@ -978,6 +978,9 @@ msgid ""
 "because another field of the same name\n"
 "exists."
 msgstr ""
+"Vypočítané pole sa nepodarilo vytvoriť,\n"
+"pretože už existuje iné pole\n"
+"s rovnakým názvom."
 
 #. 8VCkx
 #: sc/inc/globstr.hrc:170
@@ -1511,7 +1514,7 @@ msgstr "Chyba: Neplatný znak"
 #: sc/inc/globstr.hrc:267
 msgctxt "STR_LONG_ERR_PAIR"
 msgid "Error in bracketing"
-msgstr ""
+msgstr "Chyba v zátvorkách"
 
 #. sdgFF
 #: sc/inc/globstr.hrc:268
@@ -1565,7 +1568,7 @@ msgstr "Chyba: Výpočet nekonverguje"
 #: sc/inc/globstr.hrc:276
 msgctxt "STR_LONG_ERR_NOT_FUNC"
 msgid "Error: Attempted to call non-function"
-msgstr ""
+msgstr "Chyba: Pokus o vyvolanie objektu, ktorý nie je funkciou"
 
 #. APCfx
 #. END error constants and error strings.
@@ -2346,7 +2349,7 @@ msgstr "Neplatná oblasť"
 #: sc/inc/globstr.hrc:403
 msgctxt "STR_ERR_HIDDEN_SHEET"
 msgid "Target sheet is hidden"
-msgstr ""
+msgstr "Čieľový hárok je skrytý"
 
 #. P2txj
 #: sc/inc/globstr.hrc:404
@@ -3450,7 +3453,7 @@ msgstr "Externý obsah je zakázaný."
 #: sc/inc/globstr.hrc:575
 msgctxt "STR_LONG_ERR_SPILL"
 msgid "Error: Array result could not expand because it would overwrite non-empty cells."
-msgstr ""
+msgstr "Chyba: Výsledné pole sa nemohlo rozšíriť, pretože by prepísalo neprázdne bunky."
 
 #. RFrAD
 #: sc/inc/globstr.hrc:576
@@ -3666,19 +3669,19 @@ msgstr "Obmedzenie na pravej strane"
 #: sc/inc/globstr.hrc:611
 msgctxt "STD_ERR_CSV_PARSE"
 msgid "An error occurred while parsing the CSV file."
-msgstr ""
+msgstr "Pri analýze súboru CSV došlo k chybe."
 
 #. PHVeU
 #: sc/inc/globstr.hrc:612
 msgctxt "STR_DATAPROVIDER_NODATABASERANGE"
 msgid "A Database Range is missing."
-msgstr ""
+msgstr "Chýba databázový rozsah."
 
 #. cG7BY
 #: sc/inc/globstr.hrc:613
 msgctxt "STR_SHEET_VIEW_DEFAULT_VIEW_NAME"
 msgid "Default View"
-msgstr ""
+msgstr "Predvolené zobrazenie"
 
 #. aYwkp
 #: sc/inc/globstr.hrc:614
@@ -4557,7 +4560,7 @@ msgstr "Mesiac"
 #: sc/inc/scfuncs.hrc:186
 msgctxt "ocGET_DATE"
 msgid "An integer between 1 and 12 representing the month. Values out of bounds will roll over the date, computing the result by adding months and days as necessary."
-msgstr ""
+msgstr "Celé číslo od 1 do 12 predstavujúce mesiac. Hodnoty mimo povoleného rozsahu posunú dátum, pričom sa výsledok vypočíta pripočítaním potrebných mesiacov a dní."
 
 #. MGV7P
 #: sc/inc/scfuncs.hrc:187
@@ -4569,7 +4572,7 @@ msgstr "Deň"
 #: sc/inc/scfuncs.hrc:188
 msgctxt "ocGET_DATE"
 msgid "An integer between 1 and 31 representing the day of the month. Values out of bounds will roll over the date, computing the result by adding months and days as necessary."
-msgstr ""
+msgstr "Celé číslo od 1 do 31 predstavujúce deň v mesiaci. Hodnoty mimo povoleného rozsahu posunú dátum, pričom sa výsledok vypočíta pripočítaním potrebných mesiacov a dní."
 
 #. JUonj
 #: sc/inc/scfuncs.hrc:194
@@ -8685,7 +8688,7 @@ msgstr "Veľkosť jednotkového poľa."
 #: sc/inc/scfuncs.hrc:1590
 msgctxt "ocBYCOL"
 msgid "Applies a function to each column of an array. Returns a single-row array of the same width."
-msgstr ""
+msgstr "Použije funkciu na každý stĺpec poľa. Vráti jednoriadkové pole rovnakej šírky."
 
 #. qERGD
 #: sc/inc/scfuncs.hrc:1591
@@ -8697,7 +8700,7 @@ msgstr "Pole"
 #: sc/inc/scfuncs.hrc:1592
 msgctxt "ocBYCOL"
 msgid "An array to calculate."
-msgstr ""
+msgstr "Pole na výpočet."
 
 #. 4TZRi
 #: sc/inc/scfuncs.hrc:1593
@@ -8709,13 +8712,13 @@ msgstr "Funkcia"
 #: sc/inc/scfuncs.hrc:1594
 msgctxt "ocBYCOL"
 msgid "A function (LAMBDA or otherwise) that will be called on each column of the array."
-msgstr ""
+msgstr "Funkcia (LAMBDA alebo iná), ktorá sa vyvolá pre každý stĺpec poľa."
 
 #. 73WA5
 #: sc/inc/scfuncs.hrc:1600
 msgctxt "ocBYROW"
 msgid "Applies a function to each row of an array. Returns a single-column array of the same height."
-msgstr ""
+msgstr "Použije funkciu na každý riadok poľa. Vráti jednostĺpcové pole rovnakej výšky."
 
 #. jDpgk
 #: sc/inc/scfuncs.hrc:1601
@@ -8727,7 +8730,7 @@ msgstr "Pole"
 #: sc/inc/scfuncs.hrc:1602
 msgctxt "ocBYROW"
 msgid "An array to calculate."
-msgstr ""
+msgstr "Pole na výpočet."
 
 #. GGt4r
 #: sc/inc/scfuncs.hrc:1603
@@ -8739,13 +8742,13 @@ msgstr "Funkcia"
 #: sc/inc/scfuncs.hrc:1604
 msgctxt "ocBYROW"
 msgid "A function (LAMBDA or otherwise) that will be called on each row of the array."
-msgstr ""
+msgstr "Funkcia (LAMBDA alebo iná), ktorá sa vyvolá pre každý riadok poľa."
 
 #. Gx7Bf
 #: sc/inc/scfuncs.hrc:1610
 msgctxt "ocMAKEARRAY"
 msgid "Array generation. Creates an array of certain dimensions, with generated contents."
-msgstr ""
+msgstr "Generovanie poľa. Vytvorí pole so zadanými rozmermi a vygenerovaným obsahom."
 
 #. RmMGD
 #: sc/inc/scfuncs.hrc:1611
@@ -8775,13 +8778,13 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:1615
 msgctxt "ocMAKEARRAY"
 msgid "Generator"
-msgstr ""
+msgstr "Generátor"
 
 #. GY7cK
 #: sc/inc/scfuncs.hrc:1616
 msgctxt "ocMAKEARRAY"
 msgid "A LAMBDA function that is called with (row, column) values to generate each element of the array."
-msgstr ""
+msgstr "Funkcia LAMBDA, ktorá sa vyvolá s hodnotami (riadok, stĺpec) na vygenerovanie každého prvku poľa."
 
 #. Doeo3
 #: sc/inc/scfuncs.hrc:1622
@@ -8805,31 +8808,31 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:1625
 msgctxt "ocMAP"
 msgid "Formula or Array 2"
-msgstr ""
+msgstr "Vzorec alebo pole 2"
 
 #. HLMJ4
 #: sc/inc/scfuncs.hrc:1626 sc/inc/scfuncs.hrc:1628
 msgctxt "ocMAP"
 msgid "Additional arrays or a formula expression defined by a LAMBDA function or similar. The formula or function must be the final argument of the MAP function."
-msgstr ""
+msgstr "Ďalšie polia alebo výraz vzorca definovaný funkciou LAMBDA alebo podobnou. Vzorec alebo funkcia musí byť posledným argumentom funkcie MAP."
 
 #. h3mTd
 #: sc/inc/scfuncs.hrc:1627
 msgctxt "ocMAP"
 msgid "Formula or Array "
-msgstr ""
+msgstr "Vzorec alebo pole "
 
 #. TgmVV
 #: sc/inc/scfuncs.hrc:1634
 msgctxt "ocREDUCE"
 msgid "Applies a custom LAMBDA function to each element in a given array and accumulates results to a single value."
-msgstr ""
+msgstr "Použije vlastnú funkciu LAMBDA na každý prvok daného poľa a výsledky zhromaždí do jednej hodnoty."
 
 #. vHGBj
 #: sc/inc/scfuncs.hrc:1635
 msgctxt "ocREDUCE"
 msgid "Initial Value"
-msgstr ""
+msgstr "Počiatočná hodnota"
 
 #. p8WEU
 #: sc/inc/scfuncs.hrc:1636
@@ -8859,7 +8862,7 @@ msgstr "Vzorec"
 #: sc/inc/scfuncs.hrc:1640
 msgctxt "ocREDUCE"
 msgid "A formula expression or LAMBDA function that will be called on each cell of the array."
-msgstr ""
+msgstr "Výraz vzorca alebo funkcia LAMBDA, ktorá sa vyvolá pre každú bunku poľa."
 
 #. qL3MG
 #: sc/inc/scfuncs.hrc:1646
@@ -8901,7 +8904,7 @@ msgstr "Vzorec"
 #: sc/inc/scfuncs.hrc:1652
 msgctxt "ocSCAN"
 msgid "A LAMBDA function that will be called on each cell of the array."
-msgstr ""
+msgstr "Funkcia LAMBDA, ktorá sa vyvolá pre každú bunku poľa."
 
 #. 6FrDU
 #: sc/inc/scfuncs.hrc:1658
@@ -12237,7 +12240,7 @@ msgstr "Hodnota, pre ktorú sa zisťuje t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2705
 msgctxt "ocT_DIST"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. 7xG7V
 #: sc/inc/scfuncs.hrc:2706
@@ -12279,7 +12282,7 @@ msgstr "Hodnota, pre ktorú sa zisťuje t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2717
 msgctxt "ocT_DIST_2T"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. hGjJK
 #: sc/inc/scfuncs.hrc:2718
@@ -12309,7 +12312,7 @@ msgstr "Hodnota, pre ktorú sa zisťuje t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2727
 msgctxt "ocT_DIST_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. hHJWS
 #: sc/inc/scfuncs.hrc:2728
@@ -12351,7 +12354,7 @@ msgstr "Hodnota, pre ktorú sa zisťuje t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2739
 msgctxt "ocT_DIST_RT"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. UBbYF
 #: sc/inc/scfuncs.hrc:2740
@@ -12381,7 +12384,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa počíta t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2749
 msgctxt "ocT_INV"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. J5PsS
 #: sc/inc/scfuncs.hrc:2750
@@ -12411,7 +12414,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa počíta t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2759
 msgctxt "ocT_INV_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. ydGy5
 #: sc/inc/scfuncs.hrc:2760
@@ -12441,7 +12444,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa počíta t-rozdelenie."
 #: sc/inc/scfuncs.hrc:2769
 msgctxt "ocT_INV_2T"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. ycy4w
 #: sc/inc/scfuncs.hrc:2770
@@ -12471,7 +12474,7 @@ msgstr "Hodnota, pre ktorú sa rozdelenie F počíta."
 #: sc/inc/scfuncs.hrc:2779
 msgctxt "ocF_DIST"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. LzXb5
 #: sc/inc/scfuncs.hrc:2780
@@ -12483,7 +12486,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2781
 msgctxt "ocF_DIST"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. C57pR
 #: sc/inc/scfuncs.hrc:2782
@@ -12513,7 +12516,7 @@ msgstr "Hodnota, pre ktorú sa rozdelenie F počíta."
 #: sc/inc/scfuncs.hrc:2791
 msgctxt "ocF_DIST_LT"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. aXJqA
 #: sc/inc/scfuncs.hrc:2792
@@ -12525,7 +12528,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2793
 msgctxt "ocF_DIST_LT"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. nXZG9
 #: sc/inc/scfuncs.hrc:2794
@@ -12567,7 +12570,7 @@ msgstr "Hodnota, pre ktorú sa rozdelenie F počíta."
 #: sc/inc/scfuncs.hrc:2805
 msgctxt "ocF_DIST_RT"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. XaFC3
 #: sc/inc/scfuncs.hrc:2806
@@ -12579,7 +12582,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2807
 msgctxt "ocF_DIST_RT"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. EFZfs
 #: sc/inc/scfuncs.hrc:2808
@@ -12609,7 +12612,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa inverzné F rozdelenie počíta.
 #: sc/inc/scfuncs.hrc:2817
 msgctxt "ocF_INV"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. Boy5W
 #: sc/inc/scfuncs.hrc:2818
@@ -12621,7 +12624,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2819
 msgctxt "ocF_INV"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. ozvtB
 #: sc/inc/scfuncs.hrc:2820
@@ -12651,7 +12654,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa inverzné F rozdelenie počíta.
 #: sc/inc/scfuncs.hrc:2829
 msgctxt "ocF_INV_LT"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. cprKD
 #: sc/inc/scfuncs.hrc:2830
@@ -12663,7 +12666,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2831
 msgctxt "ocF_INV_LT"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. Aa8aJ
 #: sc/inc/scfuncs.hrc:2832
@@ -12693,7 +12696,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa inverzné F rozdelenie počíta.
 #: sc/inc/scfuncs.hrc:2841
 msgctxt "ocF_INV_RT"
 msgid "Degrees of freedom 1"
-msgstr ""
+msgstr "Stupne voľnosti 1"
 
 #. ZugXJ
 #: sc/inc/scfuncs.hrc:2842
@@ -12705,7 +12708,7 @@ msgstr "Počet stupňov voľnosti v čitateľovi F rozdelenia."
 #: sc/inc/scfuncs.hrc:2843
 msgctxt "ocF_INV_RT"
 msgid "Degrees of freedom 2"
-msgstr ""
+msgstr "Stupne voľnosti 2"
 
 #. i48Db
 #: sc/inc/scfuncs.hrc:2844
@@ -12735,7 +12738,7 @@ msgstr "Hodnota, pre ktorú sa počíta rozdelenie chí-kvadrát."
 #: sc/inc/scfuncs.hrc:2853
 msgctxt "ocCHI_DIST"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. FVZjC
 #: sc/inc/scfuncs.hrc:2854
@@ -12765,7 +12768,7 @@ msgstr "Hodnota, pre ktorú sa počíta rozdelenie chí-kvadrát."
 #: sc/inc/scfuncs.hrc:2863
 msgctxt "ocCHI_DIST_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. SUnmy
 #: sc/inc/scfuncs.hrc:2864
@@ -12795,7 +12798,7 @@ msgstr "Hodnota, pre ktorú sa má vypočítať funkcia hustoty pravdepodobnosti
 #: sc/inc/scfuncs.hrc:2874
 msgctxt "ocCHISQ_DIST"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. A9iNE
 #: sc/inc/scfuncs.hrc:2875
@@ -12837,7 +12840,7 @@ msgstr "Hodnota, pre ktorú sa má vypočítať funkcia hustoty pravdepodobnosti
 #: sc/inc/scfuncs.hrc:2887
 msgctxt "ocCHISQ_DIST_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. fCmgB
 #: sc/inc/scfuncs.hrc:2888
@@ -12879,7 +12882,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa počíta inverzné rozdelenie ch
 #: sc/inc/scfuncs.hrc:2900
 msgctxt "ocCHI_INV"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. gPaMB
 #: sc/inc/scfuncs.hrc:2901
@@ -12909,7 +12912,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa počíta inverzné rozdelenie ch
 #: sc/inc/scfuncs.hrc:2911
 msgctxt "ocCHI_INV_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. kEEQf
 #: sc/inc/scfuncs.hrc:2912
@@ -12939,7 +12942,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa má počítať inverzné rozdele
 #: sc/inc/scfuncs.hrc:2922
 msgctxt "ocCHISQ_INV"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. GLDCt
 #: sc/inc/scfuncs.hrc:2923
@@ -12969,7 +12972,7 @@ msgstr "Hodnota pravdepodobnosti, pre ktorú sa má počítať inverzné rozdele
 #: sc/inc/scfuncs.hrc:2933
 msgctxt "ocCHISQ_INV_MS"
 msgid "Degrees of freedom"
-msgstr ""
+msgstr "Stupne voľnosti"
 
 #. q9zfQ
 #: sc/inc/scfuncs.hrc:2934
@@ -17776,7 +17779,7 @@ msgstr "Hodnota, ktorou sa má dopĺňať. Predvolená hodnota je #N/A."
 #: sc/inc/scfuncs.hrc:4371
 msgctxt "ocHSTACK"
 msgid "Appends arrays horizontally to create a larger array."
-msgstr ""
+msgstr "Pripojí polia vodorovne a vytvorí väčšie pole."
 
 #. NBBGw
 #: sc/inc/scfuncs.hrc:4372 sc/inc/scfuncs.hrc:4374
@@ -17794,13 +17797,13 @@ msgstr "Prvé pole na pripojenie."
 #: sc/inc/scfuncs.hrc:4375
 msgctxt "ocHSTACK"
 msgid "Array 1, Array 2,... The following arrays to append. If an array has fewer rows, #N/A error will be returned in the additional rows."
-msgstr ""
+msgstr "Pole 1, Pole 2,... Nasledujúce polia, ktoré sa majú pripojiť. Ak má niektoré pole menej riadkov, v dodatočných riadkoch sa vráti chyba #N/A."
 
 #. TzKoX
 #: sc/inc/scfuncs.hrc:4381
 msgctxt "ocVSTACK"
 msgid "Appends arrays vertically to create a larger array."
-msgstr ""
+msgstr "Pripojí polia zvisle a vytvorí väčšie pole."
 
 #. xBs6J
 #: sc/inc/scfuncs.hrc:4382 sc/inc/scfuncs.hrc:4384
@@ -17818,7 +17821,7 @@ msgstr "Prvé pole na pripojenie."
 #: sc/inc/scfuncs.hrc:4385
 msgctxt "ocVSTACK"
 msgid "Array 1, Array 2,... The following arrays to append. If an array has fewer columns, #N/A error will be returned in the additional columns."
-msgstr ""
+msgstr "Pole 1, Pole 2,... Nasledujúce polia, ktoré sa majú pripojiť. Ak má niektoré pole menej stĺpcov, v dodatočných stĺpcoch sa vráti chyba #N/A."
 
 #. wiwq5
 #: sc/inc/scfuncs.hrc:4391
@@ -17932,7 +17935,7 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4414
 msgctxt "ocTEXTAFTER"
 msgid "If Not Found"
-msgstr ""
+msgstr "Ak sa nenájde"
 
 #. yCXFo
 #: sc/inc/scfuncs.hrc:4415
@@ -18010,7 +18013,7 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4432
 msgctxt "ocTEXTBEFORE"
 msgid "If Not Found"
-msgstr ""
+msgstr "Ak sa nenájde"
 
 #. Vo5kF
 #: sc/inc/scfuncs.hrc:4433
@@ -18040,7 +18043,7 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4442
 msgctxt "ocTEXTSPLIT"
 msgid "Column Delimiter"
-msgstr ""
+msgstr "Oddeľovač stĺpcov"
 
 #. mtWBs
 #: sc/inc/scfuncs.hrc:4443
@@ -18064,7 +18067,7 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4446
 msgctxt "ocTEXTSPLIT"
 msgid "Ignore Empty"
-msgstr ""
+msgstr "Ignorovať prázdne"
 
 #. Qrkvd
 #: sc/inc/scfuncs.hrc:4447
@@ -18382,7 +18385,7 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4539
 msgctxt "ocLAMBDA"
 msgid "Creates a custom, reusable %PRODUCTNAME function. The function accepts a set of parameters and one formula expression."
-msgstr ""
+msgstr "Vytvorí vlastnú opakovane použiteľnú funkciu %PRODUCTNAME. Funkcia prijíma množinu parametrov a jeden výraz vzorca."
 
 #. RFdXT
 #: sc/inc/scfuncs.hrc:4540
@@ -18400,13 +18403,13 @@ msgstr ""
 #: sc/inc/scfuncs.hrc:4542
 msgctxt "ocLAMBDA"
 msgid "Formula or Parameter "
-msgstr ""
+msgstr "Vzorec alebo parameter "
 
 #. DkpuN
 #: sc/inc/scfuncs.hrc:4543
 msgctxt "ocLAMBDA"
 msgid "An additional parameter or a formula expression. If entered as a formula, it must be the last argument of the function."
-msgstr ""
+msgstr "Ďalší parameter alebo výraz vzorca. Ak sa zadá ako vzorec, musí byť posledným argumentom funkcie."
 
 #. h6GVX
 #: sc/inc/scfuncs.hrc:4549
@@ -18833,21 +18836,21 @@ msgstr "Text"
 #: sc/inc/strings.hrc:90
 msgctxt "SCSTR_COLUMN_USER"
 msgid "Date (DMY)"
-msgstr ""
+msgstr "Dátum (DMR)"
 
 #. 6rtsD
 #. A type in the dropdown box for the column type in the CSV import dialog
 #: sc/inc/strings.hrc:92
 msgctxt "SCSTR_COLUMN_USER"
 msgid "Date (MDY)"
-msgstr ""
+msgstr "Dátum (MDR)"
 
 #. x6Dav
 #. A type in the dropdown box for the column type in the CSV import dialog
 #: sc/inc/strings.hrc:94
 msgctxt "SCSTR_COLUMN_USER"
 msgid "Date (YMD)"
-msgstr ""
+msgstr "Dátum (RMD)"
 
 #. XjpjD
 #. A type in the dropdown box for the column type in the CSV import dialog
@@ -19109,7 +19112,7 @@ msgstr "~Strany:"
 #: sc/inc/strings.hrc:141
 msgctxt "SCSTR_PRINTOPT_PRINTCURRENTPAGE"
 msgid "Current ~Page"
-msgstr ""
+msgstr "Aktuálna ~strana"
 
 #. Pw9Pu
 #: sc/inc/strings.hrc:142
@@ -20863,7 +20866,7 @@ msgstr ""
 #: sc/inc/strings.hrc:462
 msgctxt "STR_ATTR_TEXT_DIR"
 msgid "Text Direction"
-msgstr ""
+msgstr "Smer textu"
 
 #. hVaAX
 #: sc/inc/strings.hrc:463
@@ -20917,7 +20920,7 @@ msgstr "Formát čísla"
 #: sc/inc/strings.hrc:471
 msgctxt "STR_ATTR_ASIAN_LAYOUT"
 msgid "Asian Layout Mode"
-msgstr ""
+msgstr "Režim ázijského rozloženia"
 
 #. Wp8Us
 #: sc/inc/strings.hrc:473
@@ -20958,26 +20961,26 @@ msgstr ""
 #: sc/inc/strings.hrc:482
 msgctxt "STR_TABLE_STYLE_LIGHT"
 msgid "Table Style Light"
-msgstr ""
+msgstr "Štýl tabuľky svetlý"
 
 #. dNeuQ
 #: sc/inc/strings.hrc:483
 msgctxt "STR_TABLE_STYLE_MEDIUM"
 msgid "Table Style Medium"
-msgstr ""
+msgstr "Štýl tabuľky stredný"
 
 #. HDLVN
 #: sc/inc/strings.hrc:484
 msgctxt "STR_TABLE_STYLE_DARK"
 msgid "Table Style Dark"
-msgstr ""
+msgstr "Štýl tabuľky tmavý"
 
 #. vkR2f
 #. Reference Warning Infobar
 #: sc/inc/strings.hrc:487
 msgctxt "STR_REF_ERROR_TITLE"
 msgid "Broken References"
-msgstr ""
+msgstr "Neplatné odkazy"
 
 #. cs5sF
 #: sc/inc/strings.hrc:488
@@ -20989,7 +20992,7 @@ msgstr ""
 #: sc/inc/strings.hrc:489
 msgctxt "STR_REF_ERROR_GOTO"
 msgid "Go to First Error"
-msgstr ""
+msgstr "Prejsť na prvú chybu"
 
 #. Et4zM
 #: sc/inc/subtotals.hrc:28
@@ -21427,7 +21430,7 @@ msgstr "Stĺpce"
 #: sc/uiconfig/scalc/ui/aggregatefunctionentry.ui:69
 msgctxt "aggregatefunctionentry|extended_tip|ed_columns"
 msgid "Column index in the database range."
-msgstr ""
+msgstr "Index stĺpca v databázovom rozsahu."
 
 #. BDhZj
 #: sc/uiconfig/scalc/ui/aggregatefunctionentry.ui:80
@@ -22075,7 +22078,7 @@ msgstr "Toto dialógové okno umožňuje zobraziť všetky podmienené formátov
 #: sc/uiconfig/scalc/ui/conditionaleasydialog.ui:8
 msgctxt "conditionaleasydialog|title"
 msgid "Highlight cells..."
-msgstr ""
+msgstr "Zvýrazniť bunky..."
 
 #. pDRks
 #: sc/uiconfig/scalc/ui/conditionaleasydialog.ui:46
@@ -24037,7 +24040,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:136
 msgctxt "dataproviderdlg/provider"
 msgid "Data Format:"
-msgstr ""
+msgstr "Formát dát:"
 
 #. 3YVZZ
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:157
@@ -24097,7 +24100,7 @@ msgstr "Pridať transformácie"
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:292
 msgctxt "dataproviderdlg|extended_tip|add_transformation"
 msgid "Includes the selected transformation to the transformation set. Transformations are included at the bottom of the list."
-msgstr ""
+msgstr "Pridá vybranú transformáciu do sady transformácií. Transformácie sa pridávajú na koniec zoznamu."
 
 #. 3gAD7
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:307
@@ -24115,7 +24118,7 @@ msgstr "Odstrániť riadky"
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:309
 msgctxt "dataproviderdlg|transformation_list"
 msgid "Swap Rows"
-msgstr ""
+msgstr "Zameniť riadky"
 
 #. W8ict
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:310
@@ -24139,7 +24142,7 @@ msgstr "Transformácia textu"
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:313
 msgctxt "dataproviderdlg|transformation_list"
 msgid "Sort Columns"
-msgstr ""
+msgstr "Zoradiť stĺpce"
 
 #. S8GHs
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:314
@@ -24175,7 +24178,7 @@ msgstr "Nájsť a nahradiť"
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:322
 msgctxt "dataproviderdlg|extended_tip|transformation_box"
 msgid "Available transformations that can be applied to the provided data."
-msgstr ""
+msgstr "Dostupné transformácie, ktoré možno použiť na poskytnuté dáta."
 
 #. cSgeU
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:367
@@ -24199,7 +24202,7 @@ msgstr "Použiť zmeny"
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:433
 msgctxt "dataproviderdlg|extended_tip|apply"
 msgid "Applies the transformations to the provided data and displays results in the Preview area for inspection."
-msgstr ""
+msgstr "Použije transformácie na poskytnuté dáta a zobrazí výsledky v oblasti Náhľad na kontrolu."
 
 #. 6pCFs
 #: sc/uiconfig/scalc/ui/dataproviderdlg.ui:452
@@ -24649,7 +24652,7 @@ msgstr "Rozsah:"
 #: sc/uiconfig/scalc/ui/definename.ui:142
 msgctxt "definename|extended_tip|edit"
 msgid "Enter the name of the area for which you want to define a reference or a formula expression. It must start with a letter (excluding c, C, r, or R followed by a number) or underscore. Only letters, numbers, and underscores are permitted."
-msgstr ""
+msgstr "Zadajte názov oblasti, pre ktorú chcete definovať odkaz alebo výraz vzorca. Musí začínať písmenom (okrem c, C, r alebo R nasledovaného číslom) alebo podčiarkovníkom. Povolené sú iba písmená, čísla a podčiarkovníky."
 
 #. yDeUA
 #: sc/uiconfig/scalc/ui/definename.ui:166
@@ -24739,7 +24742,7 @@ msgstr "Otvorí dialógové okno, kde môžete určiť názov vybranej oblasti a
 #: sc/uiconfig/scalc/ui/definetablerangedialog.ui:10
 msgctxt "definetablerangedialog|DefineTableRangeDialog"
 msgid "Create Table"
-msgstr ""
+msgstr "Vytvoriť tabuľku"
 
 #. AGWSW
 #: sc/uiconfig/scalc/ui/definetablerangedialog.ui:37
@@ -25021,13 +25024,13 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/deleterowentry.ui:65
 msgctxt "deleterow|column"
 msgid "Column index"
-msgstr ""
+msgstr "Index stĺpca"
 
 #. F8Emo
 #: sc/uiconfig/scalc/ui/deleterowentry.ui:68
 msgctxt "deleterowentry| extended_tip|ed_columns"
 msgid "Column index in the database range."
-msgstr ""
+msgstr "Index stĺpca v databázovom rozsahu."
 
 #. yhzDR
 #: sc/uiconfig/scalc/ui/deleterowentry.ui:79
@@ -25255,7 +25258,7 @@ msgstr "Vyberte, ak chcete z porovnávania duplikátov vynechať hlavičku riadk
 #: sc/uiconfig/scalc/ui/duplicaterecordsdlg.ui:296
 msgctxt "duplicaterecordsdialog|compareby"
 msgid "Compare by:"
-msgstr ""
+msgstr "Porovnať podľa:"
 
 #. C7EVS
 #: sc/uiconfig/scalc/ui/duplicaterecordsdlg.ui:306
@@ -25273,7 +25276,7 @@ msgstr "Vyberie / zruší výber všetkých záznamov."
 #: sc/uiconfig/scalc/ui/erroralerttabpage.ui:15
 msgctxt "erroralerttabpage|tsbshow"
 msgid "Handle invalid values"
-msgstr ""
+msgstr "Spracovať neplatné hodnoty"
 
 #. J7C8e
 #: sc/uiconfig/scalc/ui/erroralerttabpage.ui:25
@@ -25825,7 +25828,7 @@ msgstr "Odstrániť"
 #: sc/uiconfig/scalc/ui/floatingborderstyle.ui:65
 msgctxt "sc|crisscross"
 msgid "Criss-cross Border"
-msgstr ""
+msgstr "Krížové orámovanie"
 
 #. 5pFcG
 #: sc/uiconfig/scalc/ui/floatinglinestyle.ui:72
@@ -25921,7 +25924,7 @@ msgstr "Excel R1C1"
 #: sc/uiconfig/scalc/ui/formulacalculationoptions.ui:158
 msgctxt "formulacalculationoptions|comboSyntaxRef"
 msgid "Calc A1 | Excel A1"
-msgstr ""
+msgstr "Calc A1 | Excel A1"
 
 #. F7tji
 #: sc/uiconfig/scalc/ui/formulacalculationoptions.ui:168
@@ -26635,7 +26638,7 @@ msgstr "Importovať súbor"
 #: sc/uiconfig/scalc/ui/imoptdialog.ui:105
 msgctxt "imoptdialog|encodingft"
 msgid "_Encoding:"
-msgstr ""
+msgstr "_Kódovanie:"
 
 #. J3z4Q
 #: sc/uiconfig/scalc/ui/imoptdialog.ui:127
@@ -27133,7 +27136,7 @@ msgstr "Oblasť alebo vzorec:"
 #: sc/uiconfig/scalc/ui/managenamesdialog.ui:330
 msgctxt "managenamesdialog|extended_tip|name"
 msgid "Enter the name of the area for which you want to define a reference or a formula expression. It must start with a letter (excluding c, C, r, or R followed by a number) or underscore. Only letters, numbers, and underscores are permitted."
-msgstr ""
+msgstr "Zadajte názov oblasti, pre ktorú chcete definovať odkaz alebo výraz vzorca. Musí začínať písmenom (okrem c, C, r alebo R nasledovaného číslom) alebo podčiarkovníkom. Povolené sú iba písmená, čísla a podčiarkovníky."
 
 #. dGcEm
 #: sc/uiconfig/scalc/ui/managenamesdialog.ui:362
@@ -27265,7 +27268,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/mergecolumnentry.ui:49
 msgctxt "mergecolumnentry|extended_tip|ed_separator"
 msgid "Character or string added between the values in each row of the columns to merge."
-msgstr ""
+msgstr "Znak alebo reťazec pridaný medzi hodnoty v každom riadku stĺpcov, ktoré sa majú zlúčiť."
 
 #. 9ZX3j
 #: sc/uiconfig/scalc/ui/mergecolumnentry.ui:65
@@ -27715,7 +27718,7 @@ msgstr "Zadajte číslo riadku. Stlačením klávesu Enter premiestnite kurzor b
 #: sc/uiconfig/scalc/ui/navigatorpanel.ui:214
 msgctxt "navigatorpanel|start|tooltip_text"
 msgid "Start of Data Area"
-msgstr ""
+msgstr "Začiatok dátovej oblasti"
 
 #. RMqCE
 #: sc/uiconfig/scalc/ui/navigatorpanel.ui:218
@@ -27727,7 +27730,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/navigatorpanel.ui:230
 msgctxt "navigatorpanel|end|tooltip_text"
 msgid "End of Data Area"
-msgstr ""
+msgstr "Koniec oblasti dát"
 
 #. q77BC
 #: sc/uiconfig/scalc/ui/navigatorpanel.ui:234
@@ -28003,7 +28006,7 @@ msgstr "Filter"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:6255
 msgctxt "TabbedCalc|labelDataExamination"
 msgid "Examination"
-msgstr ""
+msgstr "Skúmanie"
 
 #. CDxcs
 #: sc/uiconfig/scalc/ui/notebookbar.ui:6403
@@ -28027,7 +28030,7 @@ msgstr "~Dáta"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:6709
 msgctxt "TabbedCalc|labelFunctionsGoalSeeker"
 msgid "Goal Seeker"
-msgstr ""
+msgstr "Hľadanie cieľa"
 
 #. DQ6AL
 #: sc/uiconfig/scalc/ui/notebookbar.ui:6859
@@ -28129,7 +28132,7 @@ msgstr "Obrázok"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:8836
 msgctxt "TabbedCalc|labelImageFillBorder"
 msgid "Fill & Border"
-msgstr ""
+msgstr "Výplň a orámovanie"
 
 #. L4Yti
 #: sc/uiconfig/scalc/ui/notebookbar.ui:9036
@@ -28165,7 +28168,7 @@ msgstr "Objekt kresby"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:9815
 msgctxt "TabbedCalc|labelDrawFillBorder"
 msgid "Fill & Border"
-msgstr ""
+msgstr "Výplň a orámovanie"
 
 #. oQaf4
 #: sc/uiconfig/scalc/ui/notebookbar.ui:10015
@@ -28207,7 +28210,7 @@ msgstr "Objekt"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:10823
 msgctxt "TabbedCalc|labelObjectFillBorder"
 msgid "Fill & Border"
-msgstr ""
+msgstr "Výplň a orámovanie"
 
 #. k4DAJ
 #: sc/uiconfig/scalc/ui/notebookbar.ui:11023
@@ -28339,7 +28342,7 @@ msgstr "Makro"
 #: sc/uiconfig/scalc/ui/notebookbar.ui:13622
 msgctxt "TabbedCalc|labelToolsAutoCorrection"
 msgid "AutoCorrection"
-msgstr ""
+msgstr "Automatické opravy"
 
 #. 63Gkp
 #: sc/uiconfig/scalc/ui/notebookbar.ui:13710
@@ -29743,7 +29746,7 @@ msgstr "Povoliť viacvláknové výpočty skupín vzorcov"
 #: sc/uiconfig/scalc/ui/optcalculatepage.ui:731
 msgctxt "optcalculatepage|allowopencl"
 msgid "Allow use of OpenCL"
-msgstr ""
+msgstr "Povoliť použitie OpenCL"
 
 #. nkMjn
 #: sc/uiconfig/scalc/ui/optcalculatepage.ui:754
@@ -30676,13 +30679,13 @@ msgstr "Vzorec:"
 #: sc/uiconfig/scalc/ui/pivotcalcfielddialog.ui:160
 msgctxt "pivotcalcfielddialog|extended_tip|calcentry"
 msgid "Enter the formula for the calculated field."
-msgstr ""
+msgstr "Zadajte vzorec pre vypočítané pole."
 
 #. zb7or
 #: sc/uiconfig/scalc/ui/pivotcalcfielddialog.ui:215
 msgctxt "pivotcalcfielddialog|extended_tip|addbtn"
 msgid "Add new calculated field."
-msgstr ""
+msgstr "Pridá nové vypočítané pole."
 
 #. DEMNi
 #: sc/uiconfig/scalc/ui/pivotcalcfielddialog.ui:227
@@ -30700,7 +30703,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/pivotcalcfielddialog.ui:255
 msgctxt "pivotcalcfielddialog|extended_tip|deletebtn"
 msgid "Delete calculated field."
-msgstr ""
+msgstr "Odstráni vypočítané pole."
 
 #. PC7JA
 #: sc/uiconfig/scalc/ui/pivotcalcfielddialog.ui:306
@@ -32326,7 +32329,7 @@ msgstr "Stlačenie klávesy Enter vloží obsah zo schránky a schránku vymaže
 #: sc/uiconfig/scalc/ui/scgeneralpage.ui:380
 msgctxt "extended_tip|enter_paste_mode_cb"
 msgid "Allows you to immediately paste the clipboard contents and clear it after pressing the Enter key."
-msgstr ""
+msgstr "Umožňuje okamžite prilepiť obsah schránky a po stlačení klávesu Enter ho vymazať."
 
 #. zzFGH
 #: sc/uiconfig/scalc/ui/scgeneralpage.ui:405
@@ -32566,7 +32569,7 @@ msgstr "Zatvorí dialógové okno a zruší všetky zmeny."
 #: sc/uiconfig/scalc/ui/selectsheetviewdialog.ui:134
 msgctxt "selectsheetviewdialog|extended_tip|entry-list"
 msgid "Available sheet views."
-msgstr ""
+msgstr "Dostupné zobrazenia hárka."
 
 #. EzRBz
 #: sc/uiconfig/scalc/ui/selectsource.ui:8
@@ -33208,7 +33211,7 @@ msgstr "Štýl čiary orámovania"
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:22
 msgctxt "sidebardatabase|chk_header_row"
 msgid "Header Row"
-msgstr ""
+msgstr "Riadok hlavičky"
 
 #. Pg4uw
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:36
@@ -33220,25 +33223,25 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:50
 msgctxt "sidebardatabase|chk_filter_buttons"
 msgid "Filter Buttons"
-msgstr ""
+msgstr "Tlačidlá filtra"
 
 #. MjALC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:86
 msgctxt "sidebardatabase|chk_banded_rows"
 msgid "Banded Rows"
-msgstr ""
+msgstr "Pruhované riadky"
 
 #. GVkZ2
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:100
 msgctxt "sidebardatabase|chk_banded_cols"
 msgid "Banded Columns"
-msgstr ""
+msgstr "Pruhované stĺpce"
 
 #. S4bop
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:114
 msgctxt "sidebardatabase|chk_first_column"
 msgid "First Column"
-msgstr ""
+msgstr "Prvý stĺpec"
 
 #. QR56s
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:128
@@ -33262,373 +33265,373 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:188
 msgctxt "sidebardatabase|tablestylelight1"
 msgid "Table Style Light 1"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 1"
 
 #. NaDRX
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:189
 msgctxt "sidebardatabase|tablestylelight2"
 msgid "Table Style Light 2"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 2"
 
 #. EWq9E
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:190
 msgctxt "sidebardatabase|tablestylelight3"
 msgid "Table Style Light 3"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 3"
 
 #. GdYaL
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:191
 msgctxt "sidebardatabase|tablestylelight4"
 msgid "Table Style Light 4"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 4"
 
 #. 8ZPyk
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:192
 msgctxt "sidebardatabase|tablestylelight5"
 msgid "Table Style Light 5"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 5"
 
 #. xcztA
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:193
 msgctxt "sidebardatabase|tablestylelight6"
 msgid "Table Style Light 6"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 6"
 
 #. pYufr
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:194
 msgctxt "sidebardatabase|tablestylelight7"
 msgid "Table Style Light 7"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 7"
 
 #. beC85
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:195
 msgctxt "sidebardatabase|tablestylelight8"
 msgid "Table Style Light 8"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 8"
 
 #. TSbAe
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:196
 msgctxt "sidebardatabase|tablestylelight9"
 msgid "Table Style Light 9"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 9"
 
 #. GPxe2
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:197
 msgctxt "sidebardatabase|tablestylelight10"
 msgid "Table Style Light 10"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 10"
 
 #. sedZT
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:198
 msgctxt "sidebardatabase|tablestylelight11"
 msgid "Table Style Light 11"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 11"
 
 #. VyEM2
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:199
 msgctxt "sidebardatabase|tablestylelight12"
 msgid "Table Style Light 12"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 12"
 
 #. FF2AT
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:200
 msgctxt "sidebardatabase|tablestylelight13"
 msgid "Table Style Light 13"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 13"
 
 #. pTuyt
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:201
 msgctxt "sidebardatabase|tablestylelight14"
 msgid "Table Style Light 14"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 14"
 
 #. zAgnL
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:202
 msgctxt "sidebardatabase|tablestylelight15"
 msgid "Table Style Light 15"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 15"
 
 #. L4B9t
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:203
 msgctxt "sidebardatabase|tablestylelight16"
 msgid "Table Style Light 16"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 16"
 
 #. ek54L
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:204
 msgctxt "sidebardatabase|tablestylelight17"
 msgid "Table Style Light 17"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 17"
 
 #. P6nBG
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:205
 msgctxt "sidebardatabase|tablestylelight18"
 msgid "Table Style Light 18"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 18"
 
 #. dnT2p
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:206
 msgctxt "sidebardatabase|tablestylelight19"
 msgid "Table Style Light 19"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 19"
 
 #. Bprxv
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:207
 msgctxt "sidebardatabase|tablestylelight20"
 msgid "Table Style Light 20"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 20"
 
 #. Z8foN
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:208
 msgctxt "sidebardatabase|tablestylelight21"
 msgid "Table Style Light 21"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 21"
 
 #. 2qyXC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:209
 msgctxt "sidebardatabase|tablestylemedium1"
 msgid "Table Style Medium 1"
-msgstr ""
+msgstr "Štýl tabuľky stredný 1"
 
 #. MWzKk
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:210
 msgctxt "sidebardatabase|tablestylemedium2"
 msgid "Table Style Medium 2"
-msgstr ""
+msgstr "Štýl tabuľky stredný 2"
 
 #. fFFCC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:211
 msgctxt "sidebardatabase|tablestylemedium3"
 msgid "Table Style Medium 3"
-msgstr ""
+msgstr "Štýl tabuľky stredný 3"
 
 #. FthwA
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:212
 msgctxt "sidebardatabase|tablestylemedium4"
 msgid "Table Style Medium 4"
-msgstr ""
+msgstr "Štýl tabuľky stredný 4"
 
 #. rCtpb
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:213
 msgctxt "sidebardatabase|tablestylemedium5"
 msgid "Table Style Medium 5"
-msgstr ""
+msgstr "Štýl tabuľky stredný 5"
 
 #. UJ6BA
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:214
 msgctxt "sidebardatabase|tablestylemedium6"
 msgid "Table Style Medium 6"
-msgstr ""
+msgstr "Štýl tabuľky stredný 6"
 
 #. EbA2b
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:215
 msgctxt "sidebardatabase|tablestylemedium7"
 msgid "Table Style Medium 7"
-msgstr ""
+msgstr "Štýl tabuľky stredný 7"
 
 #. XQS9X
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:216
 msgctxt "sidebardatabase|tablestylemedium8"
 msgid "Table Style Medium 8"
-msgstr ""
+msgstr "Štýl tabuľky stredný 8"
 
 #. Dho46
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:217
 msgctxt "sidebardatabase|tablestylemedium9"
 msgid "Table Style Medium 9"
-msgstr ""
+msgstr "Štýl tabuľky stredný 9"
 
 #. P7SBG
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:218
 msgctxt "sidebardatabase|tablestylemedium10"
 msgid "Table Style Medium 10"
-msgstr ""
+msgstr "Štýl tabuľky stredný 10"
 
 #. Rhfet
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:219
 msgctxt "sidebardatabase|tablestylemedium11"
 msgid "Table Style Medium 11"
-msgstr ""
+msgstr "Štýl tabuľky stredný 11"
 
 #. JEdqF
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:220
 msgctxt "sidebardatabase|tablestylemedium12"
 msgid "Table Style Medium 12"
-msgstr ""
+msgstr "Štýl tabuľky stredný 12"
 
 #. LWYBs
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:221
 msgctxt "sidebardatabase|tablestylemedium13"
 msgid "Table Style Medium 13"
-msgstr ""
+msgstr "Štýl tabuľky stredný 13"
 
 #. HiGPB
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:222
 msgctxt "sidebardatabase|tablestylemedium14"
 msgid "Table Style Medium 14"
-msgstr ""
+msgstr "Štýl tabuľky stredný 14"
 
 #. FKMSw
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:223
 msgctxt "sidebardatabase|tablestylemedium15"
 msgid "Table Style Medium 15"
-msgstr ""
+msgstr "Štýl tabuľky stredný 15"
 
 #. CuPuC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:224
 msgctxt "sidebardatabase|tablestylemedium16"
 msgid "Table Style Medium 16"
-msgstr ""
+msgstr "Štýl tabuľky stredný 16"
 
 #. ACA7x
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:225
 msgctxt "sidebardatabase|tablestylemedium17"
 msgid "Table Style Medium 17"
-msgstr ""
+msgstr "Štýl tabuľky stredný 17"
 
 #. bcDbJ
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:226
 msgctxt "sidebardatabase|tablestylemedium18"
 msgid "Table Style Medium 18"
-msgstr ""
+msgstr "Štýl tabuľky stredný 18"
 
 #. d42En
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:227
 msgctxt "sidebardatabase|tablestylemedium19"
 msgid "Table Style Medium 19"
-msgstr ""
+msgstr "Štýl tabuľky stredný 19"
 
 #. pfyP6
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:228
 msgctxt "sidebardatabase|tablestylemedium20"
 msgid "Table Style Medium 20"
-msgstr ""
+msgstr "Štýl tabuľky stredný 20"
 
 #. n5kSb
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:229
 msgctxt "sidebardatabase|tablestylemedium21"
 msgid "Table Style Medium 21"
-msgstr ""
+msgstr "Štýl tabuľky stredný 21"
 
 #. mYnu7
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:230
 msgctxt "sidebardatabase|tablestylemedium22"
 msgid "Table Style Medium 22"
-msgstr ""
+msgstr "Štýl tabuľky stredný 22"
 
 #. jGs7c
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:231
 msgctxt "sidebardatabase|tablestylemedium23"
 msgid "Table Style Medium 23"
-msgstr ""
+msgstr "Štýl tabuľky stredný 23"
 
 #. vMAB3
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:232
 msgctxt "sidebardatabase|tablestylemedium24"
 msgid "Table Style Medium 24"
-msgstr ""
+msgstr "Štýl tabuľky stredný 24"
 
 #. xk5eg
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:233
 msgctxt "sidebardatabase|tablestylemedium25"
 msgid "Table Style Medium 25"
-msgstr ""
+msgstr "Štýl tabuľky stredný 25"
 
 #. sA3q2
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:234
 msgctxt "sidebardatabase|tablestylemedium26"
 msgid "Table Style Medium 26"
-msgstr ""
+msgstr "Štýl tabuľky stredný 26"
 
 #. usGBf
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:235
 msgctxt "sidebardatabase|tablestylemedium27"
 msgid "Table Style Medium 27"
-msgstr ""
+msgstr "Štýl tabuľky stredný 27"
 
 #. 32DXC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:236
 msgctxt "sidebardatabase|tablestylemedium28"
 msgid "Table Style Medium 28"
-msgstr ""
+msgstr "Štýl tabuľky stredný 28"
 
 #. TiDzP
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:237
 msgctxt "sidebardatabase|tablestyledark1"
 msgid "Table Style Dark 1"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 1"
 
 #. jTCaC
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:238
 msgctxt "sidebardatabase|tablestyledark2"
 msgid "Table Style Dark 2"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 2"
 
 #. 2FCAs
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:239
 msgctxt "sidebardatabase|tablestyledark3"
 msgid "Table Style Dark 3"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 3"
 
 #. B3BJY
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:240
 msgctxt "sidebardatabase|tablestyledark4"
 msgid "Table Style Dark 4"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 4"
 
 #. TfBSE
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:241
 msgctxt "sidebardatabase|tablestyledark5"
 msgid "Table Style Dark 5"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 5"
 
 #. jvA93
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:242
 msgctxt "sidebardatabase|tablestyledark6"
 msgid "Table Style Dark 6"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 6"
 
 #. 2DAii
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:243
 msgctxt "sidebardatabase|tablestyledark7"
 msgid "Table Style Dark 7"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 7"
 
 #. B6GrN
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:244
 msgctxt "sidebardatabase|tablestyledark8"
 msgid "Table Style Dark 8"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 8"
 
 #. TcGzg
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:245
 msgctxt "sidebardatabase|tablestyledark9"
 msgid "Table Style Dark 9"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 9"
 
 #. DEL7d
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:246
 msgctxt "sidebardatabase|tablestyledark10"
 msgid "Table Style Dark 10"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 10"
 
 #. M2TB4
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:247
 msgctxt "sidebardatabase|tablestyledark11"
 msgid "Table Style Dark 11"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 11"
 
 #. CJUkb
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:251
 msgctxt "sidebardatabase|tablestylenames"
 msgid "Table Style Names"
-msgstr ""
+msgstr "Názvy štýlov tabuľky"
 
 #. 3FfJ4
 #: sc/uiconfig/scalc/ui/sidebardatabase.ui:252
 msgctxt "sidebardatabase|defaulttablestylenames"
 msgid "Default Table Style Names"
-msgstr ""
+msgstr "Názvy predvolených štýlov tabuliek"
 
 #. FnPBc
 #: sc/uiconfig/scalc/ui/sidebarnumberformat.ui:37
@@ -34306,7 +34309,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:83
 msgctxt "sortoptionspage|extended_tip|naturalsort"
 msgid "For numbers embedded in text, sorting uses their values instead of their sequence of digit characters. Example: A1, A2, A10 instead of A1, A10, A2"
-msgstr ""
+msgstr "Pri číslach vložených v texte sa pri triedení používajú ich hodnoty namiesto postupnosti číslic. Príklad: A1, A2, A10 namiesto A1, A10, A2"
 
 #. buyrV
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:95
@@ -34318,31 +34321,31 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:100
 msgctxt "sortoptionspage|naturalsort|doublenaturalsortrb"
 msgid "Example: A1.14 (with dot as separator) contains character 'A' and number 1.14"
-msgstr ""
+msgstr "Príklad: A1.14 (s bodkou ako oddeľovačom) obsahuje znak „A“ a číslo 1.14"
 
 #. PVtG3
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:107
 msgctxt "sortoptionspage|extended_tip|doublenaturalsortrb"
 msgid "Example: A1.14, A1.2, A2.5, A10 (with dot as separator). The locale determines which character is used as the decimal separator."
-msgstr ""
+msgstr "Príklad: A1.14, A1.2, A2.5, A10 (s bodkou ako oddeľovačom). Miestne nastavenia určujú, ktorý znak sa používa ako desatinný oddeľovač."
 
 #. KBoR6
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:119
 msgctxt "sortoptionspage|naturalsort|integernaturalsortrb"
 msgid "Decimal separator as regular character"
-msgstr ""
+msgstr "Desatinný oddeľovač ako bežný znak"
 
 #. PZzPm
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:124
 msgctxt "sortoptionspage|naturalsort|integernaturalsortrb"
 msgid "Example: In A1.14, the dot is a character, not a decimal separator."
-msgstr ""
+msgstr "Príklad: V A1.14 je bodka znak, nie desatinný oddeľovač."
 
 #. kFVpA
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:131
 msgctxt "sortoptionspage|extended_tip|integernaturalsortrb"
 msgid "Example: A1.14 contains character 'A', number 1, character '.' and number 14."
-msgstr ""
+msgstr "Príklad: A1.14 obsahuje znak „A“, číslo 1, znak „.“ a číslo 14."
 
 #. yev2y
 #: sc/uiconfig/scalc/ui/sortoptionspage.ui:149
@@ -34450,13 +34453,13 @@ msgstr "Nastavuje ďalšie možnosti zoraďovania."
 #: sc/uiconfig/scalc/ui/sorttransformationentry.ui:29
 msgctxt "sorttransformationentry|name"
 msgid "Sort Columns"
-msgstr ""
+msgstr "Zoradiť stĺpce"
 
 #. BCBMg
 #: sc/uiconfig/scalc/ui/sorttransformationentry.ui:46
 msgctxt "sorttransformationentry/cols"
 msgid "Column index"
-msgstr ""
+msgstr "Index stĺpca"
 
 #. kSqEK
 #: sc/uiconfig/scalc/ui/sorttransformationentry.ui:49
@@ -34918,7 +34921,7 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/splitcolumnentry.ui:65
 msgctxt "splitcolumnentry/cols"
 msgid "Column index"
-msgstr ""
+msgstr "Index stĺpca"
 
 #. 5uB3c
 #: sc/uiconfig/scalc/ui/splitcolumnentry.ui:68
@@ -35680,7 +35683,7 @@ msgstr "Zadajte nastavenia pre výpočet a prezentáciu medzisúčtov."
 #: sc/uiconfig/scalc/ui/swaprowsentry.ui:29
 msgctxt "swaprows|action"
 msgid "Swap Rows"
-msgstr ""
+msgstr "Zameniť riadky"
 
 #. sig3h
 #: sc/uiconfig/scalc/ui/swaprowsentry.ui:46
@@ -35716,7 +35719,7 @@ msgstr "Odstrániť"
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:19
 msgctxt "tablestylebox|chk_header_row"
 msgid "Header Row"
-msgstr ""
+msgstr "Riadok hlavičky"
 
 #. 8g5nk
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:33
@@ -35728,13 +35731,13 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:47
 msgctxt "tablestylebox|chk_filter_buttons"
 msgid "Filter Buttons"
-msgstr ""
+msgstr "Tlačidlá filtra"
 
 #. zBNtc
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:61
 msgctxt "tablestylebox|chk_first_column"
 msgid "First Column"
-msgstr ""
+msgstr "Prvý stĺpec"
 
 #. FYKpc
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:75
@@ -35746,13 +35749,13 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:89
 msgctxt "tablestylebox|chk_banded_rows"
 msgid "Banded Rows"
-msgstr ""
+msgstr "Pruhované riadky"
 
 #. 6mHnD
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:103
 msgctxt "tablestylebox|chk_banded_cols"
 msgid "Banded Columns"
-msgstr ""
+msgstr "Pruhované stĺpce"
 
 #. gbBp7
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:121
@@ -35764,361 +35767,361 @@ msgstr ""
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:122
 msgctxt "tablestylebox|tablestylelight1"
 msgid "Table Style Light 1"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 1"
 
 #. GA5oq
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:123
 msgctxt "tablestylebox|tablestylelight2"
 msgid "Table Style Light 2"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 2"
 
 #. QNyUR
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:124
 msgctxt "tablestylebox|tablestylelight3"
 msgid "Table Style Light 3"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 3"
 
 #. 6Dg39
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:125
 msgctxt "tablestylebox|tablestylelight4"
 msgid "Table Style Light 4"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 4"
 
 #. ERFFS
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:126
 msgctxt "tablestylebox|tablestylelight5"
 msgid "Table Style Light 5"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 5"
 
 #. nC9A3
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:127
 msgctxt "tablestylebox|tablestylelight6"
 msgid "Table Style Light 6"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 6"
 
 #. vQm8c
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:128
 msgctxt "tablestylebox|tablestylelight7"
 msgid "Table Style Light 7"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 7"
 
 #. VELfG
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:129
 msgctxt "tablestylebox|tablestylelight8"
 msgid "Table Style Light 8"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 8"
 
 #. dJTtx
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:130
 msgctxt "tablestylebox|tablestylelight9"
 msgid "Table Style Light 9"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 9"
 
 #. JEsTR
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:131
 msgctxt "tablestylebox|tablestylelight10"
 msgid "Table Style Light 10"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 10"
 
 #. gvecy
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:132
 msgctxt "tablestylebox|tablestylelight11"
 msgid "Table Style Light 11"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 11"
 
 #. nhDGR
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:133
 msgctxt "tablestylebox|tablestylelight12"
 msgid "Table Style Light 12"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 12"
 
 #. 3Q7Py
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:134
 msgctxt "tablestylebox|tablestylelight13"
 msgid "Table Style Light 13"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 13"
 
 #. TjvkW
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:135
 msgctxt "tablestylebox|tablestylelight14"
 msgid "Table Style Light 14"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 14"
 
 #. Hzbs5
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:136
 msgctxt "tablestylebox|tablestylelight15"
 msgid "Table Style Light 15"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 15"
 
 #. EDG6W
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:137
 msgctxt "tablestylebox|tablestylelight16"
 msgid "Table Style Light 16"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 16"
 
 #. uU4F5
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:138
 msgctxt "tablestylebox|tablestylelight17"
 msgid "Table Style Light 17"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 17"
 
 #. BFm89
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:139
 msgctxt "tablestylebox|tablestylelight18"
 msgid "Table Style Light 18"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 18"
 
 #. vWYDa
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:140
 msgctxt "tablestylebox|tablestylelight19"
 msgid "Table Style Light 19"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 19"
 
 #. 7YymU
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:141
 msgctxt "tablestylebox|tablestylelight20"
 msgid "Table Style Light 20"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 20"
 
 #. iHcr3
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:142
 msgctxt "tablestylebox|tablestylelight21"
 msgid "Table Style Light 21"
-msgstr ""
+msgstr "Štýl tabuľky svetlý 21"
 
 #. GZraD
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:143
 msgctxt "tablestylebox|tablestylemedium1"
 msgid "Table Style Medium 1"
-msgstr ""
+msgstr "Štýl tabuľky stredný 1"
 
 #. Dn8Ee
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:144
 msgctxt "tablestylebox|tablestylemedium2"
 msgid "Table Style Medium 2"
-msgstr ""
+msgstr "Štýl tabuľky stredný 2"
 
 #. t6CRD
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:145
 msgctxt "tablestylebox|tablestylemedium3"
 msgid "Table Style Medium 3"
-msgstr ""
+msgstr "Štýl tabuľky stredný 3"
 
 #. KcaiH
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:146
 msgctxt "tablestylebox|tablestylemedium4"
 msgid "Table Style Medium 4"
-msgstr ""
+msgstr "Štýl tabuľky stredný 4"
 
 #. hMwuq
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:147
 msgctxt "tablestylebox|tablestylemedium5"
 msgid "Table Style Medium 5"
-msgstr ""
+msgstr "Štýl tabuľky stredný 5"
 
 #. o938H
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:148
 msgctxt "tablestylebox|tablestylemedium6"
 msgid "Table Style Medium 6"
-msgstr ""
+msgstr "Štýl tabuľky stredný 6"
 
 #. 4sHDq
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:149
 msgctxt "tablestylebox|tablestylemedium7"
 msgid "Table Style Medium 7"
-msgstr ""
+msgstr "Štýl tabuľky stredný 7"
 
 #. kFZ6u
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:150
 msgctxt "tablestylebox|tablestylemedium8"
 msgid "Table Style Medium 8"
-msgstr ""
+msgstr "Štýl tabuľky stredný 8"
 
 #. 5ykFM
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:151
 msgctxt "tablestylebox|tablestylemedium9"
 msgid "Table Style Medium 9"
-msgstr ""
+msgstr "Štýl tabuľky stredný 9"
 
 #. cBYvR
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:152
 msgctxt "tablestylebox|tablestylemedium10"
 msgid "Table Style Medium 10"
-msgstr ""
+msgstr "Štýl tabuľky stredný 10"
 
 #. aVd2m
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:153
 msgctxt "tablestylebox|tablestylemedium11"
 msgid "Table Style Medium 11"
-msgstr ""
+msgstr "Štýl tabuľky stredný 11"
 
 #. h2fLN
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:154
 msgctxt "tablestylebox|tablestylemedium12"
 msgid "Table Style Medium 12"
-msgstr ""
+msgstr "Štýl tabuľky stredný 12"
 
 #. faSZi
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:155
 msgctxt "tablestylebox|tablestylemedium13"
 msgid "Table Style Medium 13"
-msgstr ""
+msgstr "Štýl tabuľky stredný 13"
 
 #. SvAiJ
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:156
 msgctxt "tablestylebox|tablestylemedium14"
 msgid "Table Style Medium 14"
-msgstr ""
+msgstr "Štýl tabuľky stredný 14"
 
 #. UFPEn
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:157
 msgctxt "tablestylebox|tablestylemedium15"
 msgid "Table Style Medium 15"
-msgstr ""
+msgstr "Štýl tabuľky stredný 15"
 
 #. XqMGM
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:158
 msgctxt "tablestylebox|tablestylemedium16"
 msgid "Table Style Medium 16"
-msgstr ""
+msgstr "Štýl tabuľky stredný 16"
 
 #. ZQGdq
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:159
 msgctxt "tablestylebox|tablestylemedium17"
 msgid "Table Style Medium 17"
-msgstr ""
+msgstr "Štýl tabuľky stredný 17"
 
 #. QYB5B
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:160
 msgctxt "tablestylebox|tablestylemedium18"
 msgid "Table Style Medium 18"
-msgstr ""
+msgstr "Štýl tabuľky stredný 18"
 
 #. NG8sw
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:161
 msgctxt "tablestylebox|tablestylemedium19"
 msgid "Table Style Medium 19"
-msgstr ""
+msgstr "Štýl tabuľky stredný 19"
 
 #. 2TsiD
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:162
 msgctxt "tablestylebox|tablestylemedium20"
 msgid "Table Style Medium 20"
-msgstr ""
+msgstr "Štýl tabuľky stredný 20"
 
 #. 49nES
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:163
 msgctxt "tablestylebox|tablestylemedium21"
 msgid "Table Style Medium 21"
-msgstr ""
+msgstr "Štýl tabuľky stredný 21"
 
 #. 5ckGG
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:164
 msgctxt "tablestylebox|tablestylemedium22"
 msgid "Table Style Medium 22"
-msgstr ""
+msgstr "Štýl tabuľky stredný 22"
 
 #. 74ydV
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:165
 msgctxt "tablestylebox|tablestylemedium23"
 msgid "Table Style Medium 23"
-msgstr ""
+msgstr "Štýl tabuľky stredný 23"
 
 #. CHGvC
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:166
 msgctxt "tablestylebox|tablestylemedium24"
 msgid "Table Style Medium 24"
-msgstr ""
+msgstr "Štýl tabuľky stredný 24"
 
 #. Ax32Z
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:167
 msgctxt "tablestylebox|tablestylemedium25"
 msgid "Table Style Medium 25"
-msgstr ""
+msgstr "Štýl tabuľky stredný 25"
 
 #. FN5L9
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:168
 msgctxt "tablestylebox|tablestylemedium26"
 msgid "Table Style Medium 26"
-msgstr ""
+msgstr "Štýl tabuľky stredný 26"
 
 #. DoAZW
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:169
 msgctxt "tablestylebox|tablestylemedium27"
 msgid "Table Style Medium 27"
-msgstr ""
+msgstr "Štýl tabuľky stredný 27"
 
 #. oEF93
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:170
 msgctxt "tablestylebox|tablestylemedium28"
 msgid "Table Style Medium 28"
-msgstr ""
+msgstr "Štýl tabuľky stredný 28"
 
 #. NjD4c
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:171
 msgctxt "tablestylebox|tablestyledark1"
 msgid "Table Style Dark 1"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 1"
 
 #. DSEdv
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:172
 msgctxt "tablestylebox|tablestyledark2"
 msgid "Table Style Dark 2"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 2"
 
 #. vGEDF
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:173
 msgctxt "tablestylebox|tablestyledark3"
 msgid "Table Style Dark 3"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 3"
 
 #. e4FMB
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:174
 msgctxt "tablestylebox|tablestyledark4"
 msgid "Table Style Dark 4"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 4"
 
 #. NeFVV
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:175
 msgctxt "tablestylebox|tablestyledark5"
 msgid "Table Style Dark 5"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 5"
 
 #. DwGCo
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:176
 msgctxt "tablestylebox|tablestyledark6"
 msgid "Table Style Dark 6"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 6"
 
 #. vCGm8
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:177
 msgctxt "tablestylebox|tablestyledark7"
 msgid "Table Style Dark 7"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 7"
 
 #. e5Aud
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:178
 msgctxt "tablestylebox|tablestyledark8"
 msgid "Table Style Dark 8"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 8"
 
 #. NdA4K
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:179
 msgctxt "tablestylebox|tablestyledark9"
 msgid "Table Style Dark 9"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 9"
 
 #. KoCes
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:180
 msgctxt "tablestylebox|tablestyledark10"
 msgid "Table Style Dark 10"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 10"
 
 #. BsbuB
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:181
 msgctxt "tablestylebox|tablestyledark11"
 msgid "Table Style Dark 11"
-msgstr ""
+msgstr "Štýl tabuľky tmavý 11"
 
 #. pNhVi
 #: sc/uiconfig/scalc/ui/tablestylesbox.ui:185
@@ -36136,7 +36139,7 @@ msgstr "Import textu"
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:119
 msgctxt "textimportcsv|textencoding"
 msgid "E_ncoding:"
-msgstr ""
+msgstr "Kó_dovanie:"
 
 #. KCJnJ
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:133
@@ -36418,13 +36421,13 @@ msgstr "Vyberte stĺpec v okne s náhľadom a vyberte dátový typ, na ktorý sa
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:831
 msgctxt "textimportcsv|csvruler-atkobject"
 msgid "Column break positions"
-msgstr ""
+msgstr "Pozície zalomenia stĺpcov"
 
 #. aD3ai
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:850
 msgctxt "textimportcsv|csvgrid-atkobject"
 msgid "Data preview"
-msgstr ""
+msgstr "Náhľad dát"
 
 #. A79gL
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:875
@@ -36436,7 +36439,7 @@ msgstr "Text do stĺpcov"
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:885
 msgctxt "textimportcsv|alwaysshow"
 msgid "_Always show on import"
-msgstr ""
+msgstr "_Vždy zobraziť pri importe"
 
 #. XjAZq
 #: sc/uiconfig/scalc/ui/textimportcsv.ui:905
