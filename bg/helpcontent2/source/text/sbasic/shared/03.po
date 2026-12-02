@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-08-07 13:08+0200\n"
-"PO-Revision-Date: 2026-12-02 13:08+0000\n"
+"PO-Revision-Date: 2026-12-02 19:38+0000\n"
 "Last-Translator: Mihail Balabanov <m.balabanov@gmail.com>\n"
 "Language-Team: Bulgarian <https://translations.documentfoundation.org/projects/libo_help-master/textsbasicshared03/bg/>\n"
 "Language: bg\n"
@@ -1544,7 +1544,7 @@ msgctxt ""
 "par_id361765202557976\n"
 "help.text"
 msgid "<emph>direction</emph>: The alignment of the range when it is a vector, either \"V\"[ertical, default] or \"H\"[orizontal]."
-msgstr "<emph>direction</emph>: подравняването на диапазона, когато той е вектор, или \"V\" (вертикално), или \"H\" (хоризонтално)."
+msgstr "<emph>direction</emph>: подравняването на диапазона, когато той е вектор, или \"V\" (вертикално, подразбира се), или \"H\" (хоризонтално)."
 
 #. vnFE8
 #: sf_array.xhp
@@ -1580,7 +1580,7 @@ msgctxt ""
 "par_id451627155478940\n"
 "help.text"
 msgid "A simple assignment of an <literal>Array</literal> object will copy its reference instead of creating a copy of the object's contents. See the example below:"
-msgstr "Простото присвояване на обект от типа <literal>Array</literal> копира адреса му, а не създава копие на съдържанието на кобекта. Вижте следния пример:"
+msgstr "Простото присвояване на обект от типа <literal>Array</literal> копира адреса му, а не създава копие на съдържанието на обекта. Вижте следния пример:"
 
 #. B2KZj
 #: sf_array.xhp
@@ -1607,7 +1607,7 @@ msgctxt ""
 "par_id701627155874259\n"
 "help.text"
 msgid "By using the <literal>Copy</literal> method, a copy of the whole <literal>Array</literal> object is made. In the example below, <literal>a</literal> and <literal>b</literal> are different objects and changing values in <literal>b</literal> will not affect values in <literal>a</literal>."
-msgstr "С използването на метода <literal>Copy</literal> се създава копие на целия обект <literal>Array</literal>. В долния пример <literal>a</literal> и <literal>b</literal> са различни обекти и прменянето на стойности в <literal>b</literal> няма да се отрази на стойностите в <literal>a</literal>."
+msgstr "С използването на метода <literal>Copy</literal> се създава копие на целия обект <literal>Array</literal>. В долния пример <literal>a</literal> и <literal>b</literal> са различни обекти и променянето на стойности в <literal>b</literal> няма да се отрази на стойностите в <literal>a</literal>."
 
 #. UycBx
 #: sf_array.xhp
@@ -16808,7 +16808,7 @@ msgctxt ""
 "hd_ValueProperty\n"
 "help.text"
 msgid "The <variable id=\"ValueProperty\">Value property</variable>"
-msgstr "<variable id=\"ValueProperty\">Свойството \"Стойност\"</variable>"
+msgstr "<variable id=\"ValueProperty\">Свойството Value</variable>"
 
 #. JHK7w
 #: sf_dialogcontrol.xhp
@@ -17438,7 +17438,7 @@ msgctxt ""
 "bas_id361598179153096\n"
 "help.text"
 msgid "oControl.Resize(100, 200, Height:=6000) ' Width is unchanged"
-msgstr "oControl.Resize(100, 200, Height:=6000) ' Ширината не се променя.'"
+msgstr "oControl.Resize(100, 200, Height:=6000) ' Ширината не се променя."
 
 #. Cay6f
 #: sf_dialogcontrol.xhp
@@ -17510,7 +17510,7 @@ msgctxt ""
 "par_id1001584541257025\n"
 "help.text"
 msgid "<emph>widths</emph>: Array containing the relative widths of each column. In other words, <literal>widths = (1, 2)</literal> means that the second column is twice as wide as the first one. If the number of values in the array is smaller than the number of columns in the table, then the last value in the array is used to define the width of the remaining columns."
-msgstr ""
+msgstr "<emph>widths</emph>: масив с относителните ширини на всяка колона. С други думи, <literal>widths = (1, 2)</literal> означава, че втората колона е два пъти по-широка от първата. Ако броят на стойностите в масива е по-малък от броя на колоните в таблицата, последната стойност в масива се използва за определяне ширината на останалите колони."
 
 #. AEGq3
 #: sf_dialogcontrol.xhp
@@ -17519,7 +17519,7 @@ msgctxt ""
 "par_id1001584541257007\n"
 "help.text"
 msgid "<emph>alignments</emph>: Defines the alignment in each column as a string in which each character can be \"L\" (Left), \"C\" (Center), \"R\" (Right) or \" \" (whitespace, default, meaning left for strings and right for numeric values). If the length of the string is shorter than the number of columns in the table, then the last character in the string is used to define the alignment of the remaining columns."
-msgstr ""
+msgstr "<emph>alignments</emph>: определя подравняването във всяка колона като низ, в който всеки знак може да бъде \"L\" (ляво), \"C\" (център), \"R\" (дясно) или \" \" (интервал, по подразбиране, което означава ляво за низове и дясно за числени стойности). Ако дължината на низа е по-малка от броя на колоните в таблицата, последната буква в низа определя подравняването на останалите колони."
 
 #. i3UBY
 #: sf_dialogcontrol.xhp
@@ -17528,7 +17528,7 @@ msgctxt ""
 "par_id551688397846388\n"
 "help.text"
 msgid "<emph>RowHeaderWidth</emph>: width of the row header column expressed in <link href=\"text/sbasic/shared/00000002.xhp#AppFontUnits\">Map AppFont units</link>. Default = 10. The argument is ignored when the <literal>TableControl</literal> has no row header."
-msgstr ""
+msgstr "<emph>RowHeaderWidth</emph>: ширина на колоната със заглавия на редове, изразена в <link href=\"text/sbasic/shared/00000002.xhp#AppFontUnits\">единици Map AppFont</link>. Подразбира се 10. Аргументът се игнорира, когато контролата <literal>TableControl</literal> няма заглавия на редовете."
 
 #. CK6RC
 #: sf_dialogcontrol.xhp
@@ -17537,7 +17537,7 @@ msgctxt ""
 "par_id381638569172413\n"
 "help.text"
 msgid "The following example assumes that the dialog <literal>myDialog</literal> has a <literal>TableControl</literal> named <literal>Grid1</literal> with \"Show row header\" and \"Show column header\" properties set to \"Yes\"."
-msgstr ""
+msgstr "В следващия пример се предполага, че диалогът <literal>myDialog</literal> съдържа контрола <literal>TableControl</literal> с име <literal>Grid1</literal> и свойствата ѝ \"Show row header\" и \"Show column header\" имат стойност \"Yes\"."
 
 #. N9Byz
 #: sf_dialogcontrol.xhp
@@ -17546,7 +17546,7 @@ msgctxt ""
 "par_id171638650502346\n"
 "help.text"
 msgid "The <literal>Value</literal> property returns the selected row in the table. If no row is selected, an empty Array object is returned. The following code snippet shows how to test if any row is selected in the table."
-msgstr ""
+msgstr "Свойството <literal>Value</literal> връща избрания ред в таблицата. Ако не е избран ред, се връща празен обект Array. Следващият примерен код показва как да се провери дали е избран някой ред в таблицата."
 
 #. C3f3k
 #: sf_dialogcontrol.xhp
@@ -17555,7 +17555,7 @@ msgctxt ""
 "bas_id361638651540588\n"
 "help.text"
 msgid "MsgBox \"No row selected.\""
-msgstr ""
+msgstr "MsgBox \"Не е избран ред.\""
 
 #. iQ94A
 #: sf_dialogcontrol.xhp
@@ -17564,7 +17564,7 @@ msgctxt ""
 "bas_id781638651541028\n"
 "help.text"
 msgid "MsgBox \"Row \" & oTable.ListIndex & \" is selected.\""
-msgstr ""
+msgstr "MsgBox \"Избран е ред \" & oTable.ListIndex & \".\""
 
 #. HNmmm
 #: sf_dialogcontrol.xhp
@@ -17573,7 +17573,7 @@ msgctxt ""
 "par_id671598619892378\n"
 "help.text"
 msgid "Add a new line at the end of a multiline text field. A newline character will be inserted when appropriate. The method returns <literal>True</literal> when successful."
-msgstr ""
+msgstr "Добавя нов ред в края на многоредово текстово поле. Когато е уместно, ще бъде вмъкнат знак за нов ред. Методът връща <literal>True</literal> при успешно изпълнение."
 
 #. D29nu
 #: sf_dialogcontrol.xhp
@@ -17582,7 +17582,7 @@ msgctxt ""
 "par_id941598619892915\n"
 "help.text"
 msgid "An error is raised if the actual control is not of the type <literal>TextField</literal> or is not multiline."
-msgstr ""
+msgstr "Ако действителната контрола не е от тип <literal>TextField</literal> или не е многоредова, възниква грешка."
 
 #. jmBh7
 #: sf_dialogcontrol.xhp
@@ -17591,7 +17591,7 @@ msgctxt ""
 "par_id1001584541257789\n"
 "help.text"
 msgid "<emph>Line</emph>: The string to insert. Default is an empty line."
-msgstr ""
+msgstr "<emph>Line</emph>: редът, който да се вмъкне. Подразбира се празен ред."
 
 #. opNus
 #: sf_dictionary.xhp
@@ -17600,7 +17600,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "ScriptForge.Dictionary service"
-msgstr ""
+msgstr "Услуга ScriptForge.Dictionary"
 
 #. RJbvj
 #: sf_dictionary.xhp
@@ -17609,7 +17609,7 @@ msgctxt ""
 "hd_id731582733781114\n"
 "help.text"
 msgid "<variable id=\"SFDictionary\"><link href=\"text/sbasic/shared/03/sf_dictionary.xhp\"><literal>ScriptForge</literal>.<literal>Dictionary</literal> service</link></variable>"
-msgstr ""
+msgstr "<variable id=\"SFDictionary\"><link href=\"text/sbasic/shared/03/sf_dictionary.xhp\">Услуга <literal>ScriptForge</literal>.<literal>Dictionary</literal></link></variable>"
 
 #. LJG3Z
 #: sf_dictionary.xhp
@@ -17618,7 +17618,7 @@ msgctxt ""
 "par_id891582884466217\n"
 "help.text"
 msgid "A dictionary is a collection of key-item pairs"
-msgstr ""
+msgstr "Речникът е колекция от двойки ключ-елемент."
 
 #. CQUYn
 #: sf_dictionary.xhp
@@ -17627,7 +17627,7 @@ msgctxt ""
 "par_id861582884516571\n"
 "help.text"
 msgid "The key is a string. In Basic scripts, the case sensitivity of the key is determined at Dictionary creation. In Python scripts, the key is always case-sensitive."
-msgstr ""
+msgstr "Ключът е низ. В скриптовете на Basic чувствителността към регистъра на ключа се определя при създаването на речника. В скриптовете на Python ключът винаги е чувствителен към регистъра."
 
 #. 2AdDG
 #: sf_dictionary.xhp
@@ -17636,7 +17636,7 @@ msgctxt ""
 "par_id531582884549542\n"
 "help.text"
 msgid "Items may be of any type"
-msgstr ""
+msgstr "Елементите могат да бъдат от всеки тип."
 
 #. Bqyf3
 #: sf_dictionary.xhp
@@ -17645,7 +17645,7 @@ msgctxt ""
 "par_id891582884593057\n"
 "help.text"
 msgid "Keys and items can be retrieved, counted, updated, and much more."
-msgstr ""
+msgstr "Ключовете и елементите могат да бъдат извличани, броени, актуализирани и т.н."
 
 #. oY6bP
 #: sf_dictionary.xhp
@@ -17654,7 +17654,7 @@ msgctxt ""
 "par_id971582884636922\n"
 "help.text"
 msgid "The Dictionary service is similar to the built-in %PRODUCTNAME Basic <literal>Collection</literal> object, however with more features. For example, <literal>Collection</literal> objects do not support the retrieval of keys. Moreover, Dictionaries provide additional capabilities as replacing keys, testing if a specific key already exists and converting the Dictionary into an array of PropertyValues or a JSON string."
-msgstr ""
+msgstr "Услугата Dictionary е подобна на вградения обект <literal>Collection</literal> в %PRODUCTNAME Basic, но с повече функции. Например обектите <literal>Collection</literal> не поддържат извличане на ключове. Освен това, речниците предоставят допълнителни възможности като замяна на ключове, проверка дали даден ключ вече съществува и преобразуване на речника в масив от обекти PropertyValue или низ на JSON."
 
 #. RkMHR
 #: sf_dictionary.xhp
@@ -17672,7 +17672,7 @@ msgctxt ""
 "par_id821610388789467\n"
 "help.text"
 msgid "The following example creates <literal>myDict</literal> as an empty dictionary."
-msgstr ""
+msgstr "В следващия пример се създава <literal>myDict</literal> като празен речник."
 
 #. Qsut4
 #: sf_dictionary.xhp
@@ -17681,7 +17681,7 @@ msgctxt ""
 "bas_id251765034282638\n"
 "help.text"
 msgid "' The keys are case-sensitive, hence the second argument is <literal>True</literal>"
-msgstr ""
+msgstr "' Ключовете са чувствителни към регистъра, затова вторият аргумент е <literal>True</literal>."
 
 #. BghTS
 #: sf_dictionary.xhp
@@ -17699,7 +17699,7 @@ msgctxt ""
 "par_id551626869252987\n"
 "help.text"
 msgid "The example below creates an empty instance of the <literal>Dictionary</literal> service and uses the Python native <literal>update</literal> method to populate it with the contents of a Python <literal>dict</literal> object."
-msgstr ""
+msgstr "В примера по-долу се създава празен екземпляр на услугата <literal>Dictionary</literal> и се използва вграденият метод на Python <literal>update</literal>, за да се запълни той със съдържанието на обект на Python от тип <literal>dict</literal>."
 
 #. AGLAS
 #: sf_dictionary.xhp
@@ -17708,7 +17708,7 @@ msgctxt ""
 "pyc_id61626869417128\n"
 "help.text"
 msgid "# Initialize myDict as an empty Dictionary object"
-msgstr ""
+msgstr "# Инициализираме myDict като празен обект Dictionary."
 
 #. Zijqj
 #: sf_dictionary.xhp
@@ -17717,7 +17717,7 @@ msgctxt ""
 "pyc_id921626869402748\n"
 "help.text"
 msgid "# Load the values of dico into myDict"
-msgstr ""
+msgstr "# Зареждаме стойностите на dico в myDict."
 
 #. G4WCE
 #: sf_dictionary.xhp
@@ -17726,7 +17726,7 @@ msgctxt ""
 "par_id981626869718081\n"
 "help.text"
 msgid "It is possible to create an instance of the <literal>Dictionary</literal> service using a Python <literal>dict</literal> object as argument as shown in the following example."
-msgstr ""
+msgstr "Възможно е да се създаде екземпляр на услугата <literal>Dictionary</literal> чрез обект на Python от тип <literal>dict</literal> като аргумент, както е показано в следващия пример."
 
 #. ymvAC
 #: sf_dictionary.xhp
@@ -17735,7 +17735,7 @@ msgctxt ""
 "pyc_id201626869185236\n"
 "help.text"
 msgid "# Initialize myDict with the content of dico"
-msgstr ""
+msgstr "# Инициализираме myDict със съдържанието на dico."
 
 #. Bqi6V
 #: sf_dictionary.xhp
@@ -17744,7 +17744,7 @@ msgctxt ""
 "par_id211626699007613\n"
 "help.text"
 msgid "Because Python has built-in dictionary support, most of the methods in the <literal>Dictionary</literal> service are available for Basic scripts only. Exceptions are the <literal>ConvertToPropertyValues</literal> and <literal>ImportFromPropertyValues</literal> methods that are supported in both Basic and Python."
-msgstr ""
+msgstr "Тъй като Python има вградена поддръжка за речници, повечето методи в услугата <literal>Dictionary</literal> са налични само за скриптове на Basic. Изключения са методите <literal>ConvertToPropertyValues</literal> и <literal>ImportFromPropertyValues</literal>, които се поддържат и в Basic, и в Python."
 
 #. Dd4Pp
 #: sf_dictionary.xhp
@@ -17807,7 +17807,7 @@ msgctxt ""
 "par_id881582885195976\n"
 "help.text"
 msgid "The number of entries in the dictionary"
-msgstr ""
+msgstr "Броят на записите в речника"
 
 #. TZ37p
 #: sf_dictionary.xhp
@@ -17825,7 +17825,7 @@ msgctxt ""
 "par_id131582886030297\n"
 "help.text"
 msgid "Array of Variants"
-msgstr ""
+msgstr "Масив от стойности Variant"
 
 #. EykBP
 #: sf_dictionary.xhp
@@ -17834,7 +17834,7 @@ msgctxt ""
 "par_id471582886030489\n"
 "help.text"
 msgid "The list of items as a one dimensional array"
-msgstr ""
+msgstr "Списъкът на елементите като едномерен масив"
 
 #. HTnKu
 #: sf_dictionary.xhp
@@ -17861,7 +17861,7 @@ msgctxt ""
 "par_id16158288679167\n"
 "help.text"
 msgid "The list of keys as a one dimensional array"
-msgstr ""
+msgstr "Списъкът на ключовете като едномерен масив"
 
 #. EvjDj
 #: sf_dictionary.xhp
@@ -17870,7 +17870,7 @@ msgctxt ""
 "par_id461582886731495\n"
 "help.text"
 msgid "The <literal>Keys</literal> and <literal>Items</literal> properties return their respective contents, using an identical ordering. The order is unrelated to the creation sequence."
-msgstr ""
+msgstr "Свойствата <literal>Keys</literal> и <literal>Items</literal> връщат съответното си съдържание в еднакъв ред. Редът не е свързан с последователността на създаване."
 
 #. suQ9E
 #: sf_dictionary.xhp
@@ -17879,7 +17879,7 @@ msgctxt ""
 "par_id931610389113917\n"
 "help.text"
 msgid "The following example uses the <literal>Keys</literal> property to iterate over all keys in the dictionary <literal>myDict</literal>."
-msgstr ""
+msgstr "В следващия пример свойството <literal>Keys</literal> се използва за обхождане на всички ключове в речника <literal>myDict</literal>."
 
 #. SrKFe
 #: sf_dictionary.xhp
@@ -17888,7 +17888,7 @@ msgctxt ""
 "par_id891611613601554\n"
 "help.text"
 msgid "List of Methods in the Dictionary Service"
-msgstr ""
+msgstr "Списък с методи на услугата Dictionary"
 
 #. PqSBg
 #: sf_dictionary.xhp
@@ -17897,7 +17897,7 @@ msgctxt ""
 "par_id831582887670029\n"
 "help.text"
 msgid "Adds a new key-item pair into the dictionary. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Добавя нова двойка ключ-стойност в речника. Връща <literal>True</literal> при успешно изпълнение."
 
 #. PWDbM
 #: sf_dictionary.xhp
@@ -17906,7 +17906,7 @@ msgctxt ""
 "par_id341582887670030\n"
 "help.text"
 msgid "<emph>key</emph>: String value used to identify the Item. The case sensitivity of the key was determined at Dictionary creation.."
-msgstr ""
+msgstr "<emph>key:</emph> низова стойност, използвана за идентифициране на елемента. Чувствителността на ключа към главни и малки букви е била определена при създаването на речника."
 
 #. UFFFG
 #: sf_dictionary.xhp
@@ -17915,7 +17915,7 @@ msgctxt ""
 "par_id401582887670030\n"
 "help.text"
 msgid "<emph>item</emph>: Any value, including an array, a Basic object, a UNO object, a dictionary, etc."
-msgstr ""
+msgstr "<emph>item</emph>: произволна стойност, включително масив, обект на Basic, обект на UNO, речник и т.н."
 
 #. aNDWv
 #: sf_dictionary.xhp
@@ -17924,7 +17924,7 @@ msgctxt ""
 "par_id1001610391308765\n"
 "help.text"
 msgid "Every key must be unique in the same dictionary. If the key already exists in the dictionary, a <literal>DUPLICATEKEYERROR</literal> will be raised. Keys that are made of space characters will raise a <literal>INVALIDKEYERROR</literal> error."
-msgstr ""
+msgstr "Всеки ключ трябва да бъде уникален в рамките на речника. Ако ключ вече съществува в речника, ще възникне грешка <literal>DUPLICATEKEYERROR</literal>. Ключове, съставени от интервали, ще предизвикат грешка <literal>INVALIDKEYERROR</literal>."
 
 #. FDWkm
 #: sf_dictionary.xhp
@@ -17933,7 +17933,7 @@ msgctxt ""
 "par_id81582888424104\n"
 "help.text"
 msgid "Stores the contents of the dictionary in a two-columns zero-based array. The keys are stored in the first column and the items are stored in the second column."
-msgstr ""
+msgstr "Съхранява съдържанието на речника в двуколонен масив, индексиран от нула. Ключовете се съхраняват в първата колона, а стойностите – във втората."
 
 #. FdwcF
 #: sf_dictionary.xhp
@@ -17942,7 +17942,7 @@ msgctxt ""
 "par_id341610391565678\n"
 "help.text"
 msgid "If the dictionary is empty, this method will return an empty <literal>Array</literal>."
-msgstr ""
+msgstr "Ако речникът е празен, този метод ще върне празен обект <literal>Array</literal>."
 
 #. rAA3u
 #: sf_dictionary.xhp
@@ -17951,7 +17951,7 @@ msgctxt ""
 "par_id831601296836981\n"
 "help.text"
 msgid "Converts the contents of a dictionary to <link href=\"https://en.wikipedia.org/wiki/JSON\">JSON (JavaScript Object Notation)</link> text."
-msgstr ""
+msgstr "Преобразува съдържанието на речник в текст на <link href=\"https://en.wikipedia.org/wiki/JSON\">JSON (JavaScript Object Notation)</link>."
 
 #. nAZ9s
 #: sf_dictionary.xhp
@@ -17960,7 +17960,7 @@ msgctxt ""
 "hd_id261601297024828\n"
 "help.text"
 msgid "Limitations"
-msgstr ""
+msgstr "Ограничения"
 
 #. DDmVt
 #: sf_dictionary.xhp
@@ -17969,7 +17969,7 @@ msgctxt ""
 "par_id401601297178073\n"
 "help.text"
 msgid "This method supports the following data types: <literal>String</literal>, <literal>Boolean</literal>, numbers, <literal>Null</literal> and <literal>Empty</literal>. Arrays containing items of those types are also allowed, whatever their dimensions. Dates are converted into strings, however they cannot be used inside Arrays. Other data types are converted to their string representation using the <literal>SF_String.Represent</literal> service."
-msgstr ""
+msgstr "Този метод поддържа следните типове данни: <literal>String</literal>, <literal>Boolean</literal>, числа, <literal>Null</literal> и <literal>Empty</literal>. Масиви, съдържащи елементи от тези типове, също са разрешени, независимо от размерите си. Датите се преобразуват в низове, но не могат да бъдат използвани в масиви. Другите типове данни се преобразуват в низово представяне чрез услугата <literal>SF_String.Represent</literal>."
 
 #. stuTQ
 #: sf_dictionary.xhp
@@ -17978,7 +17978,7 @@ msgctxt ""
 "par_id8816012968362\n"
 "help.text"
 msgid "<emph>indent</emph>: When <literal>indent</literal> is a positive number or a text, JSON array elements and object members are pretty-printed with that indentation level. A negative <literal>indent</literal> value will add new lines with no indentation. The default value is an empty string \"\" which selects the most compact representation. Using a positive integer for <literal>indent</literal> indents that many spaces per level. When <literal>indent</literal> is a string, such as <literal>Chr(9)</literal> or <literal>Tab(1)</literal>, the Tab character is used to indent each level."
-msgstr ""
+msgstr "<emph>indent</emph>: когато <literal>indent</literal> е положително число или текст, елементите на масиви и членовете на обекти в JSON се оформят със съответния отстъп. При отрицателна стойност на <literal>indent</literal> ще се добавят нови редове без отстъп. Подразбираната стойност е празен низ \"\", който води до най-компактното представяне. Положително цяло число за <literal>indent</literal> означава отстъп от съответния брой интервали на всяко ниво. Когато <literal>indent</literal> е низ, например <literal>Chr(9)</literal> или <literal>Tab(1)</literal>, за отстъп на всяко ниво се използва знакът за табулация."
 
 #. sQuKi
 #: sf_dictionary.xhp
@@ -17987,7 +17987,7 @@ msgctxt ""
 "par_id151582889470596\n"
 "help.text"
 msgid "Stores the contents of the dictionary into an array of <literal>PropertyValues</literal>."
-msgstr ""
+msgstr "Съхранява съдържанието на речника в масив от обекти от тип <literal>PropertyValue</literal>."
 
 #. rTa2V
 #: sf_dictionary.xhp
@@ -17996,7 +17996,7 @@ msgctxt ""
 "par_id231610392665049\n"
 "help.text"
 msgid "Each entry in the array is a <literal>com.sun.star.beans.PropertyValue</literal>. The key is stored in <literal>Name</literal>, the item is stored in <literal>Value</literal>."
-msgstr ""
+msgstr "Всеки елемент в масива е обект от тип <literal>com.sun.star.beans.PropertyValue</literal>. Ключът се съхранява в <literal>Name</literal>, а предметът – в <literal>Value</literal>."
 
 #. 5MnFS
 #: sf_dictionary.xhp
@@ -18005,7 +18005,7 @@ msgctxt ""
 "par_id341610392705367\n"
 "help.text"
 msgid "If one of the items has a type <literal>Date</literal>, it is converted to a <literal>com.sun.star.util.DateTime</literal> structure. If one of the items is an empty array, it is converted to <literal>Null</literal>. The resulting array is empty when the dictionary is empty."
-msgstr ""
+msgstr "Ако някой от елементите има тип <literal>Date</literal>, той се преобразува в структура от тип <literal>com.sun.star.util.DateTime</literal>. Ако някой от елементите е празен масив, той се преобразува в <literal>Null</literal>. Когато речникът е празен, резултатът е празен масив."
 
 #. EU4BC
 #: sf_dictionary.xhp
@@ -18014,7 +18014,7 @@ msgctxt ""
 "bas_id531610393130289\n"
 "help.text"
 msgid "'Adds some properties to the dictionary"
-msgstr ""
+msgstr "'Добавя няколко свойства към речника."
 
 #. dEAPF
 #: sf_dictionary.xhp
@@ -18023,7 +18023,7 @@ msgctxt ""
 "bas_id571610393137959\n"
 "help.text"
 msgid "'Converts to an Array of PropertyValue objects"
-msgstr ""
+msgstr "' Преобразува в масив от обекти PropertyValue."
 
 #. XCGFp
 #: sf_dictionary.xhp
@@ -18032,7 +18032,7 @@ msgctxt ""
 "par_id771626700938786\n"
 "help.text"
 msgid "Note in the example below that a Python dictionary needs to be passed as the second argument of the <literal>CreateScriptService</literal> method."
-msgstr ""
+msgstr "Забележете в примера по-долу, че като втори аргумент на метода <literal>CreateScriptService</literal> трябва да бъде подаден речник на Python."
 
 #. oZEpN
 #: sf_dictionary.xhp
@@ -18041,7 +18041,7 @@ msgctxt ""
 "par_id421610393306916\n"
 "help.text"
 msgid "Many services and methods in the UNO library take in parameters represented using the <literal>PropertyValue</literal> struct, which is part of the %PRODUCTNAME API."
-msgstr ""
+msgstr "Много от услугите и методите в библиотеката UNO приемат параметри, представени чрез структурата <literal>PropertyValue</literal>, която е част от интерфейса за приложно програмиране (API) на %PRODUCTNAME."
 
 #. 3afLF
 #: sf_dictionary.xhp
@@ -18050,7 +18050,7 @@ msgctxt ""
 "par_id841582889812916\n"
 "help.text"
 msgid "Determines if a key exists in the dictionary."
-msgstr ""
+msgstr "Проверява дали ключ съществува в речника."
 
 #. RgUSD
 #: sf_dictionary.xhp
@@ -18059,7 +18059,7 @@ msgctxt ""
 "par_id971582889812917\n"
 "help.text"
 msgid "<emph>key</emph>: The key to be looked up in the dictionary."
-msgstr ""
+msgstr "<emph>key</emph>: ключът, който да се търси в речника."
 
 #. UAkEx
 #: sf_dictionary.xhp
@@ -18068,7 +18068,7 @@ msgctxt ""
 "bas_id811606485130666\n"
 "help.text"
 msgid "'Adds some properties to the dictionary"
-msgstr ""
+msgstr "'Добавя няколко свойства към речника."
 
 #. 84fn2
 #: sf_dictionary.xhp
@@ -18077,7 +18077,7 @@ msgctxt ""
 "par_id791601391980978\n"
 "help.text"
 msgid "Adds the content of a <link href=\"https://en.wikipedia.org/wiki/JSON\">JSON (JavaScript Object Notation)</link> string into the current dictionary. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Добавя съдържанието на низ на <link href=\"https://en.wikipedia.org/wiki/JSON\">JSON (JavaScript Object Notation)</link> в текущия речник. Връща <literal>True</literal> при успешно изпълнение."
 
 #. NtQCD
 #: sf_dictionary.xhp
@@ -18086,7 +18086,7 @@ msgctxt ""
 "hd_id961601392113644\n"
 "help.text"
 msgid "Limitations"
-msgstr ""
+msgstr "Ограничения"
 
 #. dGRph
 #: sf_dictionary.xhp
@@ -18095,7 +18095,7 @@ msgctxt ""
 "par_id481601392181131\n"
 "help.text"
 msgid "The JSON string may contain numbers, text, booleans, null values and arrays containing those types. It must not contain JSON objects namely sub-dictionaries."
-msgstr ""
+msgstr "Низът на JSON може да съдържа числа, текст, булеви стойности, стойности null и масиви, съдържащи тези типове. Той не трябва да съдържа обекти на JSON , например подречници."
 
 #. LyxQD
 #: sf_dictionary.xhp
@@ -18104,7 +18104,7 @@ msgctxt ""
 "par_id511601392205908\n"
 "help.text"
 msgid "An attempt is made to convert text to date if the item matches one of these patterns: YYYY-MM-DD, HH:MM:SS or YYYY-MM-DD HH:MM:SS."
-msgstr ""
+msgstr "Ако елементът съответства на един от тези шаблони, се извършва опит за преобразуване от текст в дата: YYYY-MM-DD, HH:MM:SS или YYYY-MM-DD HH:MM:SS."
 
 #. 5cknM
 #: sf_dictionary.xhp
@@ -18113,7 +18113,7 @@ msgctxt ""
 "par_id69160139198061\n"
 "help.text"
 msgid "<emph>inputstr</emph>: The string to import."
-msgstr ""
+msgstr "<emph>inputstr</emph>: низът, който да се импортира."
 
 #. eCfBF
 #: sf_dictionary.xhp
@@ -18122,7 +18122,7 @@ msgctxt ""
 "par_id201601391980268\n"
 "help.text"
 msgid "<emph>overwrite</emph>: When <literal>True</literal>, entries with same name may exist in the dictionary and their values are overwritten. When <literal>False</literal> (default), repeated keys will raise an error. Be aware that dictionary keys are not case-sensitive while names are case-sensitive in JSON strings."
-msgstr ""
+msgstr "<emph>overwrite</emph>: ако е <literal>True</literal>, записи с едно и също име могат да съществуват в речника и техните стойности ще бъдат презаписани. Ако е <literal>False</literal> (по подразбиране), повтарящите се ключове ще предизвикат грешка. Имайте предвид, че в ключовете на речника не се различават главни от малки букви, докато при имената в низове на JSON те се различават."
 
 #. aBFC5
 #: sf_dictionary.xhp
@@ -18131,7 +18131,7 @@ msgctxt ""
 "bas_id521601393254694\n"
 "help.text"
 msgid "'The (sub)-dictionaries \"address\" and \"phoneNumbers\" (0) and (1) are imported as Empty values."
-msgstr ""
+msgstr "'(Под-)речниците \"address\" и \"phoneNumbers\" (0) и (1) се импортират като стойности Empty."
 
 #. 9j5u2
 #: sf_dictionary.xhp
@@ -18140,7 +18140,7 @@ msgctxt ""
 "par_id651588941968228\n"
 "help.text"
 msgid "Inserts the contents of an array of <literal>PropertyValue</literal> objects into the current dictionary. <literal>PropertyValue</literal> Names are used as Keys in the dictionary, whereas Values contain the corresponding values. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Вмъква съдържанието на масив от обекти <literal>PropertyValue</literal> в текущия речник. Полетата Name на обектите <literal>PropertyValue</literal> се използват като ключове в речника, а полетата Value съдържат съответните стойности. Връща <literal>True</literal> при успешно изпълнение."
 
 #. BQybf
 #: sf_dictionary.xhp
@@ -18149,7 +18149,7 @@ msgctxt ""
 "par_id751588941968522\n"
 "help.text"
 msgid "<emph>propertyvalues</emph>: A zero-based 1-dimensional array containing <literal>com.sun.star.beans.PropertyValue</literal> objects. This parameter may also be a single <literal>PropertyValue</literal> object not contained in an Array."
-msgstr ""
+msgstr "<emph>propertyvalues</emph>: едномерен масив, индексиран от нула, съдържащ обекти <literal>com.sun.star.beans.PropertyValue</literal>. Този параметър може да бъде и единствен обект <literal>PropertyValue</literal>, който не е включен в масив."
 
 #. g5bHm
 #: sf_dictionary.xhp
@@ -18158,7 +18158,7 @@ msgctxt ""
 "par_id21588941968131\n"
 "help.text"
 msgid "<emph>overwrite</emph>: When <literal>True</literal>, entries with same name may exist in the dictionary and their values are overwritten. When <literal>False</literal> (default), repeated keys will raise an error. Note that dictionary keys are not case-sensitive in Basic, whereas names are case-sensitive in sets of property values and in Python dictionaries."
-msgstr ""
+msgstr "<emph>overwrite</emph>: ако е <literal>True</literal>, записи с едно и също име могат да съществуват в речника и техните стойности ще бъдат презаписани. Ако е <literal>False</literal> (по подразбиране), повтарящите се ключове ще предизвикат грешка. Имайте предвид, че в ключовете на речници в Basic не се различават главни от малки букви, докато в наборите от стойности на свойства и в речниците на Python те се различават."
 
 #. GKtsH
 #: sf_dictionary.xhp
@@ -18167,7 +18167,7 @@ msgctxt ""
 "par_id641626703615898\n"
 "help.text"
 msgid "The examples below first create an array with two <literal>PropertyValue</literal> objects and then convert it to a dictionary."
-msgstr ""
+msgstr "В следващите примери първо се създава масив с два обекта <literal>PropertyValue</literal>, а след това той се преобразува в речник."
 
 #. 3rJRP
 #: sf_dictionary.xhp
@@ -18176,7 +18176,7 @@ msgctxt ""
 "par_id891582890366737\n"
 "help.text"
 msgid "Retrieves an existing dictionary entry based on its key. Returns the value of the item if successful, otherwise returns <literal>Empty</literal>."
-msgstr ""
+msgstr "Извлича съществуващ запис от речника по ключа му. Връща стойността на елемента, ако операцията е успешна, в противен случай връща <literal>Empty</literal>."
 
 #. dGCvf
 #: sf_dictionary.xhp
@@ -18185,7 +18185,7 @@ msgctxt ""
 "par_id551582890399669\n"
 "help.text"
 msgid "<emph>key</emph>: If it does not exist, the <literal>Empty</literal> value is returned."
-msgstr ""
+msgstr "<emph>ключ</emph>: ако не съществува, се връща стойността <literal>Empty</literal>."
 
 #. rGqyT
 #: sf_dictionary.xhp
@@ -18194,7 +18194,7 @@ msgctxt ""
 "par_id181610395933967\n"
 "help.text"
 msgid "The following example iterates over all keys in the dictionary and uses the <literal>Item</literal> method to access their values."
-msgstr ""
+msgstr "В следващия пример се обхождат всички ключове в речника и се използва методът <literal>Item</literal> за достъп до техните стойности."
 
 #. QJTte
 #: sf_dictionary.xhp
@@ -18203,7 +18203,7 @@ msgctxt ""
 "par_id891582890388737\n"
 "help.text"
 msgid "Removes an existing dictionary entry based on its key. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Премахва съществуващ запис от речника по ключа му. Връща <literal>True</literal> при успешно изпълнение."
 
 #. QR5yu
 #: sf_dictionary.xhp
@@ -18212,7 +18212,7 @@ msgctxt ""
 "par_id551582890366999\n"
 "help.text"
 msgid "<emph>key</emph>: Must exist in the dictionary, otherwise an <literal>UNKNOWNKEYERROR</literal> error is raised."
-msgstr ""
+msgstr "<emph>key</emph>: трябва да съществува в речника, в противен случай възниква грешката <literal>UNKNOWNKEYERROR</literal>."
 
 #. GyK3j
 #: sf_dictionary.xhp
@@ -18221,7 +18221,7 @@ msgctxt ""
 "par_id921582896275624\n"
 "help.text"
 msgid "Removes all the entries from the dictionary. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Премахва всички записи от речника. Връща <literal>True</literal> при успешно изпълнение."
 
 #. GSzP5
 #: sf_dictionary.xhp
@@ -18230,7 +18230,7 @@ msgctxt ""
 "par_id281582895615444\n"
 "help.text"
 msgid "Replaces an existing item value based on its key. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Заменя съществуваща стойност на елемент въз основа на ключа му. Връща <literal>True</literal> при успешно изпълнение."
 
 #. R9YRt
 #: sf_dictionary.xhp
@@ -18239,7 +18239,7 @@ msgctxt ""
 "par_id991582895615535\n"
 "help.text"
 msgid "<emph>key</emph>: String value representing the key whose value will be replaced. If the key does not exist in the dictionary, an <literal>UNKNOWNKEYERROR</literal> error is raised."
-msgstr ""
+msgstr "<emph>ключ</emph>: низова стойност, представляваща ключа, чиято стойност ще бъде заменена. Ако ключът не съществува в речника, възниква грешката <literal>UNKNOWNKEYERROR</literal>."
 
 #. FA4hz
 #: sf_dictionary.xhp
@@ -18248,7 +18248,7 @@ msgctxt ""
 "par_id721582895615186\n"
 "help.text"
 msgid "<emph>value</emph>: The new value of the item referred to with the <literal>key</literal> parameter."
-msgstr ""
+msgstr "<emph>value</emph>: стойността на елемента, за който се отнася параметърът <literal>key</literal>."
 
 #. Y46D4
 #: sf_dictionary.xhp
@@ -18257,7 +18257,7 @@ msgctxt ""
 "par_id571582896597766\n"
 "help.text"
 msgid "Replaces an existing key in the dictionary by a new key. The item value is left unchanged. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Заменя съществуващ ключ в речника с нов ключ. Стойността на елемента остава непроменена. Връща <literal>True</literal> при успешно изпълнение."
 
 #. dPmwA
 #: sf_dictionary.xhp
@@ -18266,7 +18266,7 @@ msgctxt ""
 "par_id911582896597619\n"
 "help.text"
 msgid "<emph>key</emph>: String value representing the key to be replaced. If the key does not exist in the dictionary, a <literal>UNKNOWNKEYERROR</literal> error is raised."
-msgstr ""
+msgstr "<emph>key</emph>: низова стойност, представляваща ключа, който ще бъде заменен. Ако ключът не съществува в речника, възниква грешката <literal>UNKNOWNKEYERROR</literal>."
 
 #. 7YTCi
 #: sf_dictionary.xhp
@@ -18275,7 +18275,7 @@ msgctxt ""
 "par_id531582896597989\n"
 "help.text"
 msgid "<emph>value</emph>: String value for the new key. If the new key already exists in the dictionary, a <literal>DUPLICATEKEYERROR</literal> error is raised."
-msgstr ""
+msgstr "<emph>value</emph>: низова стойност за новия ключ. Ако новият ключ вече съществува в речника, възниква грешката <literal>DUPLICATEKEYERROR</literal>."
 
 #. jasej
 #: sf_document.xhp
@@ -18284,7 +18284,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "SFDocuments.Document service"
-msgstr ""
+msgstr "Услуга SFDocuments.Document"
 
 #. ypVGE
 #: sf_document.xhp
@@ -18293,7 +18293,7 @@ msgctxt ""
 "hd_id731582733781114\n"
 "help.text"
 msgid "<variable id=\"DocumentService\"><link href=\"text/sbasic/shared/03/sf_document.xhp\"><literal>SFDocuments</literal>.<literal>Document</literal> service</link></variable>"
-msgstr ""
+msgstr "<variable id=\"DocumentService\"><link href=\"text/sbasic/shared/03/sf_document.xhp\">Услуга <literal>SFDocuments</literal>.<literal>Document</literal></link></variable>"
 
 #. VTWbF
 #: sf_document.xhp
@@ -18302,7 +18302,7 @@ msgctxt ""
 "par_id381589189355849\n"
 "help.text"
 msgid "The <literal>SFDocuments</literal> library provides methods and properties to facilitate the management and manipulation of %PRODUCTNAME documents."
-msgstr ""
+msgstr "Библиотеката <literal>SFDocuments</literal> предоставя методи и свойства, които улесняват управлението и боравенето с документи на %PRODUCTNAME."
 
 #. urZhL
 #: sf_document.xhp
@@ -18311,7 +18311,7 @@ msgctxt ""
 "par_id591589189364267\n"
 "help.text"
 msgid "Methods that are applicable for all types of documents (Text Documents, Sheets, Presentations, etc) are provided by the <literal>SFDocuments.Document</literal> service. Some examples are:"
-msgstr ""
+msgstr "Методите, приложими за всички видове документи (текстови документи, електронни таблици, презентации и др.), се предоставят от услугата <literal>SFDocuments.Document</literal>. Ето някои примери:"
 
 #. VgG69
 #: sf_document.xhp
@@ -18320,7 +18320,7 @@ msgctxt ""
 "par_id891589189452545\n"
 "help.text"
 msgid "Opening, closing and saving documents"
-msgstr ""
+msgstr "Отваряне, затваряне и записване на документи"
 
 #. XfHGF
 #: sf_document.xhp
@@ -18329,7 +18329,7 @@ msgctxt ""
 "par_id811589189463041\n"
 "help.text"
 msgid "Accessing standard or custom properties of documents"
-msgstr ""
+msgstr "Достъп до стандартни или персонализирани свойства на документи"
 
 #. C6JgF
 #: sf_document.xhp
@@ -18338,7 +18338,7 @@ msgctxt ""
 "par_id301611085807704\n"
 "help.text"
 msgid "The properties, methods or arguments marked with <emph>(*)</emph> are <emph>NOT applicable to Base documents</emph>."
-msgstr ""
+msgstr "Свойствата, методите или аргументите, обозначени със <emph>(*)</emph>, <emph>НЕ са приложими за документи на Base</emph>."
 
 #. rh5iz
 #: sf_document.xhp
@@ -18347,7 +18347,7 @@ msgctxt ""
 "par_id241589189701274\n"
 "help.text"
 msgid "Methods and properties that are specific to certain %PRODUCTNAME components are stored in separate services, such as <literal>SFDocuments.SF_Calc</literal> and <literal>SFDocuments.SF_Base</literal>."
-msgstr ""
+msgstr "Методите и свойствата, които са специфични за определени компоненти на %PRODUCTNAME, се съхраняват в отделни услуги, например <literal>SFDocuments.SF_Calc</literal> и <literal>SFDocuments.SF_Base</literal>."
 
 #. Fdi8i
 #: sf_document.xhp
@@ -18356,7 +18356,7 @@ msgctxt ""
 "par_id641611090052376\n"
 "help.text"
 msgid "Although the Basic language does not offer inheritance between object classes, the latter services may be considered as subclasses of the <literal>SFDocuments.Document</literal> service. Such subclasses can invoke the properties and methods described below."
-msgstr ""
+msgstr "Въпреки че езикът Basic не предлага наследяване между класове обекти, последните услуги могат да бъдат разглеждани като подкласове на услугата <literal>SFDocuments.Document</literal>. Тези подкласове могат да извикват свойствата и методите, описани по-долу."
 
 #. YMWaA
 #: sf_document.xhp
@@ -18383,7 +18383,7 @@ msgctxt ""
 "par_id581611090387382\n"
 "help.text"
 msgid "Below are three variants of how the <literal>Document</literal> service can be invoked."
-msgstr ""
+msgstr "Следват три варианта за извикване на услугата <literal>Document</literal>."
 
 #. o39cT
 #: sf_document.xhp
@@ -18392,7 +18392,7 @@ msgctxt ""
 "par_id181622816732197\n"
 "help.text"
 msgid "Using the <literal>getDocument</literal> method from the <literal>ScriptForge</literal>.<literal>UI</literal> service:"
-msgstr ""
+msgstr "Чрез метода <literal>getDocument</literal> на услугата <literal>ScriptForge</literal>.<literal>UI</literal>:"
 
 #. 6AZF9
 #: sf_document.xhp
@@ -18401,7 +18401,7 @@ msgctxt ""
 "par_id181622818236233\n"
 "help.text"
 msgid "Alternatively you can use the methods <literal>CreateDocument</literal> and <literal>OpenDocument</literal> from the <literal>UI</literal> service."
-msgstr ""
+msgstr "Можете също да използвате методите <literal>CreateDocument</literal> и <literal>OpenDocument</literal> от услугата <literal>UI</literal>."
 
 #. uwA2W
 #: sf_document.xhp
@@ -18410,7 +18410,7 @@ msgctxt ""
 "par_id691622816765571\n"
 "help.text"
 msgid "Using a window name if the document is already open."
-msgstr ""
+msgstr "Чрез име на прозорец, ако документът вече е отворен."
 
 #. yRfyT
 #: sf_document.xhp
@@ -18419,7 +18419,7 @@ msgctxt ""
 "par_id551658777771853\n"
 "help.text"
 msgid "Using the document referenced by <literal>ThisComponent</literal>. This is specially useful when running a macro from within the Basic IDE."
-msgstr ""
+msgstr "Чрез документа, сочен от <literal>ThisComponent</literal>. Това е особено полезно при изпълнение на макрос от развойната среда на Basic."
 
 #. yFDEW
 #: sf_document.xhp
@@ -18428,7 +18428,7 @@ msgctxt ""
 "par_id821622816825012\n"
 "help.text"
 msgid "From a macro triggered by a document event."
-msgstr ""
+msgstr "От макрос, задействан от събитие в документ."
 
 #. FxfW2
 #: sf_document.xhp
@@ -18437,7 +18437,7 @@ msgctxt ""
 "par_id831622816562430\n"
 "help.text"
 msgid "The <literal>Document</literal> service is closely related to the <literal>UI</literal> and <literal>FileSystem</literal> services."
-msgstr ""
+msgstr "Услугата <literal>Document</literal> е тясно свързана с услугите <literal>UI</literal> и <literal>FileSystem</literal>."
 
 #. QF9FG
 #: sf_document.xhp
@@ -18446,7 +18446,7 @@ msgctxt ""
 "par_id891582733781994\n"
 "help.text"
 msgid "Except when the document was closed by program with the CloseDocument method (it is then superfluous), it is recommended to free resources after use:"
-msgstr ""
+msgstr "Освен когато документът е затворен от програмата с метода CloseDocument (в този случай става ненужно), се препоръчва да се освободят ресурсите след употреба:"
 
 #. LyvNw
 #: sf_document.xhp
@@ -18518,7 +18518,7 @@ msgctxt ""
 "par_id581582885655885\n"
 "help.text"
 msgid "Returns a <literal>ScriptForge.Dictionary</literal> object instance. After update, can be passed again to the property for updating the document.<br/>Individual items of the dictionary may be either strings, numbers, (Basic) dates or <link href=\"https://api.libreoffice.org/docs/idl/ref/structcom_1_1sun_1_1star_1_1util_1_1Duration.html\"><literal>com.sun.star.util.Duration</literal></link> items."
-msgstr ""
+msgstr "Връща екземпляр на обекта <literal>ScriptForge.Dictionary</literal>. След промяна той може да бъде подаден обратно към свойството, за да се  актуализира документът.<br/>Отделните елементи на речника могат да бъдат низове, числа, дати (на Basic) или елементи от тип <link href=\"https://api.libreoffice.org/docs/idl/ref/structcom_1_1sun_1_1star_1_1util_1_1Duration.html\"><literal>com.sun.star.util.Duration</literal></link>."
 
 #. DktDb
 #: sf_document.xhp
@@ -18536,7 +18536,7 @@ msgctxt ""
 "par_id471582886030489\n"
 "help.text"
 msgid "Gives access to the Description property of the document (also known as \"Comments\")"
-msgstr ""
+msgstr "Дава достъп до свойството „Описание“ на документа (също наричано „Коментари“)."
 
 #. wMzx8
 #: sf_document.xhp
@@ -18554,7 +18554,7 @@ msgctxt ""
 "par_id16158288679167\n"
 "help.text"
 msgid "Returns a <literal>ScriptForge.Dictionary</literal> object containing all the entries. Document statistics are included. Note that they are specific to the type of document. As an example, a Calc document includes a \"CellCount\" entry. Other documents do not."
-msgstr ""
+msgstr "Връща обект от тип <literal>ScriptForge.Dictionary</literal>, съдържащ всички записи. Включени са статистически данни за документа. Забележете, че те са специфични за типа му. Например за документ на <literal>Calc</literal> се включва запис \"CellCount\" (брой на клетките). За други документи – не."
 
 #. Ew7vi
 #: sf_document.xhp
