@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-08-07 13:08+0200\n"
-"PO-Revision-Date: 2026-12-06 15:01+0000\n"
+"PO-Revision-Date: 2026-12-07 10:34+0000\n"
 "Last-Translator: Mihail Balabanov <m.balabanov@gmail.com>\n"
 "Language-Team: Bulgarian <https://translations.documentfoundation.org/projects/libo_help-master/textsbasicshared03/bg/>\n"
 "Language: bg\n"
@@ -22964,7 +22964,7 @@ msgctxt ""
 "par_id51616767892693\n"
 "help.text"
 msgid "The code snippet below shows how to access the form named <literal>Form1</literal> that is inside a Writer file:"
-msgstr ""
+msgstr "Долният откъс код демонстрира достъпа до формуляр с име <literal>Form1</literal>, който е във файл на Writer:"
 
 #. NFikt
 #: sf_form.xhp
@@ -22973,7 +22973,7 @@ msgctxt ""
 "par_id531618179517628\n"
 "help.text"
 msgid "Forms can be accessed by their names or by their indices, as shown below:"
-msgstr ""
+msgstr "Достъпът до формулярите може да се осъществява по техните имена или индекси, както е показано по-долу:"
 
 #. 8PHy6
 #: sf_form.xhp
@@ -22982,7 +22982,7 @@ msgctxt ""
 "par_id181618250546617\n"
 "help.text"
 msgid "If you try to access a <literal>FormDocument</literal> that is currently opened in <emph>Design Mode</emph> an exception will be raised."
-msgstr ""
+msgstr "Ако се опитате да осъществите достъп до обект <literal>FormDocument</literal>, който е отворен в <emph>режим на проектиране</emph>, ще възникне изключение."
 
 #. xNr3R
 #: sf_form.xhp
@@ -22991,7 +22991,7 @@ msgctxt ""
 "hd_id921618179792926\n"
 "help.text"
 msgid "In Calc documents"
-msgstr ""
+msgstr "В документи на Calc"
 
 #. yCpnG
 #: sf_form.xhp
@@ -23000,7 +23000,7 @@ msgctxt ""
 "par_id481618179851104\n"
 "help.text"
 msgid "A form in a Calc file must have a unique name inside its sheet. Hence, the <literal>Forms</literal> method requires two arguments, the first indicating the sheet name and the second specifying the form name."
-msgstr ""
+msgstr "Всеки формуляр във файл на Calc трябва да има уникално име в листа си. Затова методът <literal>Forms</literal> изисква два аргумента, като първият показва името на листа, а вторият – името на формуляра."
 
 #. i9Um4
 #: sf_form.xhp
@@ -23009,7 +23009,7 @@ msgctxt ""
 "par_id51622028165429\n"
 "help.text"
 msgid "This is achieved identically using Python:"
-msgstr ""
+msgstr "Това се постига по същия начин посредством Python:"
 
 #. 2fB94
 #: sf_form.xhp
@@ -23018,7 +23018,7 @@ msgctxt ""
 "hd_id201618180055756\n"
 "help.text"
 msgid "In Base documents"
-msgstr ""
+msgstr "В документи на Base"
 
 #. J3Btp
 #: sf_form.xhp
@@ -23027,7 +23027,7 @@ msgctxt ""
 "par_id711616768164987\n"
 "help.text"
 msgid "A <literal>FormDocument</literal> inside a Base document is accessed by its name. The following example opens the form document named <literal>thisFormDocument</literal> and accesses the form <literal>MainForm</literal>:"
-msgstr ""
+msgstr "Достъпът до обект <literal>FormDocument</literal> в документ на Base се осъществява по име. В следващия пример се отваря формулярният документ с име <literal>thisFormDocument</literal> и се получава достъп до формуляра <literal>MainForm</literal>:"
 
 #. pbtEM
 #: sf_form.xhp
@@ -23036,7 +23036,7 @@ msgctxt ""
 "bas_id271598171225874\n"
 "help.text"
 msgid "' The statement below is necessary only if the form hasn't been opened yet"
-msgstr ""
+msgstr "' Долният оператор е необходим само ако формулярът още не е бил отворен."
 
 #. EDADK
 #: sf_form.xhp
@@ -23045,7 +23045,7 @@ msgctxt ""
 "bas_id51616768358888\n"
 "help.text"
 msgid "' Or, alternatively, to access the form by its index ..."
-msgstr ""
+msgstr "' Или, като алтернатива, за да получим достъп до формуляра по индекс..."
 
 #. BFQEU
 #: sf_form.xhp
@@ -23054,7 +23054,7 @@ msgctxt ""
 "par_id991618249636036\n"
 "help.text"
 msgid "To perform any action on a form using the <literal>Form</literal> service, the <literal>FormDocument</literal> must have been opened either manually by the user or programmatically in a user script. The latter can be done by calling the <literal>OpenFormDocument</literal> method of the <link href=\"text/sbasic/shared/03/sf_base.xhp\"><literal>Base</literal> service</link>."
-msgstr ""
+msgstr "За да извършите каквато и да е операция върху формуляр, използвайки услугата <literal>Form</literal>, обектът <literal>FormDocument</literal> трябва да е бил отворен ръчно от потребителя или програмно в потребителски скрипт. Последното може да се направи, като се извика методът <literal>OpenFormDocument</literal> на услугата <link href=\"text/sbasic/shared/03/sf_base.xhp\"><literal>Base</literal></link>."
 
 #. DDerZ
 #: sf_form.xhp
@@ -23063,7 +23063,7 @@ msgctxt ""
 "par_id11618180564274\n"
 "help.text"
 msgid "To access a given subform of a form use the <literal>SubForms</literal> method. Note that in the example below <literal>mySubForm</literal> is a new instance of the <literal>Form</literal> service."
-msgstr ""
+msgstr "За да получите достъп до даден подформуляр на формуляр, използвайте метода <literal>SubForms</literal>. Забележете, че в примера по-долу <literal>mySubForm</literal> е нов екземпляр на услугата <literal>Form</literal>."
 
 #. e7fcY
 #: sf_form.xhp
@@ -23072,7 +23072,7 @@ msgctxt ""
 "par_id681622028653480\n"
 "help.text"
 msgid "Previous examples translate in Python as:"
-msgstr ""
+msgstr "Предишните примери се превеждат на Python, както следва:"
 
 #. ebc4K
 #: sf_form.xhp
@@ -23081,7 +23081,7 @@ msgctxt ""
 "pyc_id811622808499801\n"
 "help.text"
 msgid "#  The statement below is necessary only if the form hasn't been opened yet"
-msgstr ""
+msgstr "# Долният оператор е необходим само ако формулярът още не е бил отворен."
 
 #. GdyX6
 #: sf_form.xhp
@@ -23090,7 +23090,7 @@ msgctxt ""
 "pyc_id511622808538351\n"
 "help.text"
 msgid "#  Or, alternatively, to access the form by its index ..."
-msgstr ""
+msgstr "# Или, като алтернатива, за да получим достъп до формуляра по индекс..."
 
 #. QFFzk
 #: sf_form.xhp
@@ -23099,7 +23099,7 @@ msgctxt ""
 "hd_id211618180379064\n"
 "help.text"
 msgid "In Form events"
-msgstr ""
+msgstr "В събития на формуляр"
 
 #. WBzCD
 #: sf_form.xhp
@@ -23108,7 +23108,7 @@ msgctxt ""
 "par_id421616768529754\n"
 "help.text"
 msgid "To invoke the <literal>Form</literal> service when a form event takes place:"
-msgstr ""
+msgstr "За да извикате услугата <literal>Form</literal> при събитие на формуляр:"
 
 #. k2fKf
 #: sf_form.xhp
@@ -23117,7 +23117,7 @@ msgctxt ""
 "par_id721623150543016\n"
 "help.text"
 msgid "It is recommended to free resources after use of the Form service."
-msgstr ""
+msgstr "Препоръчително е  след употреба на услугата Form ресурсите да бъдат освободени."
 
 #. pF9UQ
 #: sf_form.xhp
@@ -23126,7 +23126,7 @@ msgctxt ""
 "par_id221623150547406\n"
 "help.text"
 msgid "This operation is done implicitly when a form document is closed with the <literal>CloseFormDocument()</literal> method described below."
-msgstr ""
+msgstr "Тази операция се извършва неявно, когато документ с формуляри бъде затворен с описания по-долу метод <literal>CloseFormDocument()</literal>."
 
 #. GueeT
 #: sf_form.xhp
@@ -23189,7 +23189,7 @@ msgctxt ""
 "par_id771583668386455\n"
 "help.text"
 msgid "Specifies if the form allows to delete records."
-msgstr ""
+msgstr "Указва дали формулярът позволява изтриване на записи."
 
 #. DBxgx
 #: sf_form.xhp
@@ -23207,7 +23207,7 @@ msgctxt ""
 "par_id731583839708412\n"
 "help.text"
 msgid "Specifies if the form allows to add records."
-msgstr ""
+msgstr "Указва дали формулярът позволява добавяне на записи."
 
 #. FCFEk
 #: sf_form.xhp
@@ -23225,7 +23225,7 @@ msgctxt ""
 "par_id971584027709752\n"
 "help.text"
 msgid "Specifies if the form allows to update records."
-msgstr ""
+msgstr "Указва дали формулярът позволява актуализиране на записи."
 
 #. VxAL4
 #: sf_form.xhp
@@ -23243,7 +23243,7 @@ msgctxt ""
 "par_id111583839767195\n"
 "help.text"
 msgid "Specifies the hierarchical name of the Base Form containing the actual form."
-msgstr ""
+msgstr "Указва йерархичното име на базовия формуляр, съдържащ действителния формуляр."
 
 #. FehA2
 #: sf_form.xhp
@@ -23261,7 +23261,7 @@ msgctxt ""
 "par_id451583839920858\n"
 "help.text"
 msgid "Specifies uniquely the current record of the form's underlying table, query or SQL statement."
-msgstr ""
+msgstr "Еднозначно определя текущия запис на таблицата, заявката или оператора SELECT на SQL на формуляра."
 
 #. 3jDxi
 #: sf_form.xhp
@@ -23279,7 +23279,7 @@ msgctxt ""
 "par_id721588333908708\n"
 "help.text"
 msgid "Identifies the current record in the dataset being viewed on a form. If the row number is positive, the cursor moves to the given row number with respect to the beginning of the result set. Row count starts at 1. If the given row number is negative, the cursor moves to an absolute row position with respect to the end of the result set. Row -1 refers to the last row in the result set."
-msgstr ""
+msgstr "Идентифицира текущия запис в набора от данни, който се вижда във формуляр. Ако номерът на реда е положителен, курсорът се премества към посочения номер на ред спрямо началото на резултатния набор. Броячът на редовете започва от 1. Ако даденият номер на ред е отрицателен, курсорът се премества към абсолютна позиция на ред спрямо края на резултатния набор. Ред -1 се отнася до последния ред в резултатния набор."
 
 #. FKDA7
 #: sf_form.xhp
@@ -23297,7 +23297,7 @@ msgctxt ""
 "par_id151598177605296\n"
 "help.text"
 msgid "Specifies a subset of records to be displayed as a <literal>SQL</literal> <literal>WHERE</literal>-clause without the <literal>WHERE</literal> keyword."
-msgstr ""
+msgstr "Указва диапазон от записи, които да се показват, като клауза на <literal>SQL</literal> <literal>WHERE</literal> без ключовата дума <literal>WHERE</literal>."
 
 #. uyje5
 #: sf_form.xhp
@@ -23315,7 +23315,7 @@ msgctxt ""
 "par_id251588334016874\n"
 "help.text"
 msgid "Specifies how records in a child subform are linked to records in its parent form."
-msgstr ""
+msgstr "Определя как записите в подформуляр са свързани със записите в родителския формуляр."
 
 #. DMwPW
 #: sf_form.xhp
@@ -23333,7 +23333,7 @@ msgctxt ""
 "par_id981616774153723\n"
 "help.text"
 msgid "Specifies how records in a child subform are linked to records in its parent form."
-msgstr ""
+msgstr "Определя как записите в подформуляр са свързани със записите в родителския формуляр."
 
 #. ppCiD
 #: sf_form.xhp
@@ -23351,7 +23351,7 @@ msgctxt ""
 "par_id461616774304497\n"
 "help.text"
 msgid "The name of the current form."
-msgstr ""
+msgstr "Името на текущия формуляр."
 
 #. vpBCA
 #: sf_form.xhp
@@ -23369,7 +23369,7 @@ msgctxt ""
 "par_id321616774384489\n"
 "help.text"
 msgid "Specifies in which order the records should be displayed as a <literal>SQL</literal> <literal>ORDER BY</literal> clause without the <literal>ORDER BY</literal> keywords."
-msgstr ""
+msgstr "Указва реда, в който да се показват записите, като клауза на <literal>SQL</literal> <literal>ORDER BY</literal> без ключовите думи <literal>ORDER BY</literal>."
 
 #. AGC5s
 #: sf_form.xhp
@@ -23387,7 +23387,7 @@ msgctxt ""
 "par_id171616774918881\n"
 "help.text"
 msgid "The parent of the current form. It can be either a <literal>SFDocuments</literal>.<literal>Form</literal> or a <literal>SFDocuments</literal>.<literal>Document</literal> object."
-msgstr ""
+msgstr "Родителят на текущия формуляр. Това може да бъде или обект <literal>SFDocuments</literal>.<literal>Form</literal>, или обект <literal>SFDocuments</literal>.<literal>Document</literal>."
 
 #. rLS8r
 #: sf_form.xhp
@@ -23405,7 +23405,7 @@ msgctxt ""
 "par_id91616777650933\n"
 "help.text"
 msgid "Specifies the source of the data, as a table name, a query name or a SQL statement."
-msgstr ""
+msgstr "Указва източника на данните, като име на таблица, име на заявка или оператор на SQL."
 
 #. rtCsj
 #: sf_form.xhp
@@ -23432,7 +23432,7 @@ msgctxt ""
 "par_id191598177924897\n"
 "help.text"
 msgid "The UNO object representing interactions with the form. Refer to <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1form_1_1XForm.html\">XForm</link> and <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1form_1_1component_1_1DataForm.html\">DataForm</link> in the API documentation for detailed information."
-msgstr ""
+msgstr "UNO обектът, представящ взаимодействията с формуляра. За подробна информация вижте <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1form_1_1XForm.html\">XForm</link> и <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1form_1_1component_1_1DataForm.html\">DataForm</link> в документацията на интерфейса за приложно програмиране (API)."
 
 #. cwE3k
 #: sf_form.xhp
@@ -23450,7 +23450,7 @@ msgctxt ""
 "par_id41612629140856\n"
 "help.text"
 msgid "The properties below return or set URI strings that define the script triggered by the event."
-msgstr ""
+msgstr "Свойствата по-долу връщат или задават URI низ, който определя скрипта, задействан от събитието."
 
 #. fdses
 #: sf_form.xhp
@@ -23756,7 +23756,7 @@ msgctxt ""
 "par_id961618181634322\n"
 "help.text"
 msgid "To learn more about URI strings, refer to the <link href=\"https://wiki.documentfoundation.org/Documentation/DevGuide/Scripting_Framework#Scripting_Framework_URI_Specification\">Scripting Framework URI Specification</link>."
-msgstr ""
+msgstr "За повече информация относно низовете с URI вижте <link href=\"https://wiki.documentfoundation.org/Documentation/DevGuide/Scripting_Framework#Scripting_Framework_URI_Specification\">Scripting Framework URI Specification</link>."
 
 #. bkBH8
 #: sf_form.xhp
@@ -23765,7 +23765,7 @@ msgctxt ""
 "par_id921606472825856\n"
 "help.text"
 msgid "List of methods in the Form service"
-msgstr ""
+msgstr "Списък с методи на услугата Form"
 
 #. KwDij
 #: sf_form.xhp
@@ -23774,7 +23774,7 @@ msgctxt ""
 "par_id871583933076448\n"
 "help.text"
 msgid "Sets the focus on the current <literal>Form</literal> instance. Returns <literal>True</literal> if focusing was successful."
-msgstr ""
+msgstr "Фокусира текущия екземпляр на услугата <literal>Form</literal>. Връща <literal>True</literal>, ако фокусирането е успешно."
 
 #. 9qj5F
 #: sf_form.xhp
@@ -23783,7 +23783,7 @@ msgctxt ""
 "par_id81616858956290\n"
 "help.text"
 msgid "The behavior of the <literal>Activate</literal> method depends on the type of document where the form is located:"
-msgstr ""
+msgstr "Поведението на метода <literal>Activate</literal> зависи от типа на документа, в който се намира формулярът:"
 
 #. YVgyr
 #: sf_form.xhp
@@ -23792,7 +23792,7 @@ msgctxt ""
 "par_id761616858967361\n"
 "help.text"
 msgid "<emph>In Writer documents:</emph> Sets the focus on that document."
-msgstr ""
+msgstr "<emph>В документи на Writer:</emph> фокусира документа."
 
 #. HKFTw
 #: sf_form.xhp
@@ -23801,7 +23801,7 @@ msgctxt ""
 "par_id931616859010103\n"
 "help.text"
 msgid "<emph>In Calc documents:</emph> Sets the focus on the sheet to which the form belongs."
-msgstr ""
+msgstr "<emph>В документи на Calc:</emph> фокусира листа, към който принадлежи формулярът."
 
 #. 6jx5G
 #: sf_form.xhp
@@ -23810,7 +23810,7 @@ msgctxt ""
 "par_id41616859019478\n"
 "help.text"
 msgid "<emph>In Base documents:</emph> Sets the focus on the <literal>FormDocument</literal> the <literal>Form</literal> refers to."
-msgstr ""
+msgstr "<emph>В документи на Base:</emph> фокусира обекта <literal>FormDocument</literal>, към който се отнася обектът <literal>Form</literal>."
 
 #. J5C7y
 #: sf_form.xhp
@@ -23819,7 +23819,7 @@ msgctxt ""
 "par_id921618228229529\n"
 "help.text"
 msgid "The following example assumes you want to activate the form named <literal>FormA</literal> located in <literal>Sheet1</literal> of the currently open Calc file. It first gets access to the document using the <literal>Document</literal> service and <literal>ThisComponent</literal> and then activates the form."
-msgstr ""
+msgstr "В примера по-долу се предполага, че искате да активирате формуляра, наречен <literal>FormA</literal>, разположен в листа <literal>Sheet1</literal> на отворения в момента файл на Calc. Първо се получава достъп до документа с услугата <literal>Document</literal> и <literal>ThisComponent</literal> и след това се активира формулярът."
 
 #. 4EC5M
 #: sf_form.xhp
@@ -23828,7 +23828,7 @@ msgctxt ""
 "bas_id21618228468066\n"
 "help.text"
 msgid "'Gets hold of the form that will be activated"
-msgstr ""
+msgstr "'Получава формуляра, който ще бъде активиран."
 
 #. M2Wks
 #: sf_form.xhp
@@ -23837,7 +23837,7 @@ msgctxt ""
 "bas_id201618228487565\n"
 "help.text"
 msgid "'Activates the form"
-msgstr ""
+msgstr "'Активира формуляра."
 
 #. YHxMm
 #: sf_form.xhp
@@ -23846,7 +23846,7 @@ msgctxt ""
 "par_id81618228720782\n"
 "help.text"
 msgid "<literal>ThisComponent</literal> applies to Calc and Writer documents. For Base documents use <literal>ThisDataBaseDocument</literal>."
-msgstr ""
+msgstr "<literal>ThisComponent</literal> е приложим за документи на Calc и Writer. За документи на Base използвайте <literal>ThisDataBaseDocument</literal>."
 
 #. 4XtVJ
 #: sf_form.xhp
@@ -23855,7 +23855,7 @@ msgctxt ""
 "par_id951709729717741\n"
 "help.text"
 msgid "This method is deprecated, use <link href=\"text/sbasic/shared/03/sf_formdocument.xhp#CloseDocument\">ScriptForge.FormDocument.CloseDocument</link> method instead."
-msgstr ""
+msgstr "Този метод е отхвърлен, използвайте вместо това метода <link href=\"text/sbasic/shared/03/sf_formdocument.xhp#CloseDocument\">ScriptForge.FormDocument.CloseDocument</link>."
 
 #. QznyJ
 #: sf_form.xhp
@@ -23864,7 +23864,7 @@ msgctxt ""
 "par_id501616860541195\n"
 "help.text"
 msgid "Closes the form document containing the actual <literal>Form</literal> instance. The <literal>Form</literal> instance is disposed."
-msgstr ""
+msgstr "Затваря документа с формуляри, съдържащ текущия екземпляр на <literal>Form</literal>. Екземплярът на <literal>Form</literal> се унищожава."
 
 #. a8CxQ
 #: sf_form.xhp
@@ -23873,7 +23873,7 @@ msgctxt ""
 "par_id161584541257982\n"
 "help.text"
 msgid "The value returned by the <literal>Controls</literal> method depends on the arguments provided:"
-msgstr ""
+msgstr "Стойността, върната от метода <literal>Controls</literal>, зависи от предоставените аргументи:"
 
 #. VXWwg
 #: sf_form.xhp
@@ -23882,7 +23882,7 @@ msgctxt ""
 "par_id421598179770993\n"
 "help.text"
 msgid "If the method is called <emph>without arguments</emph>, then it returns the list of the controls contained in the form. Be aware that the returned list does not contain any subform controls."
-msgstr ""
+msgstr "Ако методът бъде извикан <emph>без аргументи</emph>, той връща списък с контролите, съдържащи се във формуляра. Имайте предвид, че върнатият списък не съдържа контроли от подформуляри."
 
 #. SsiUX
 #: sf_form.xhp
@@ -23891,7 +23891,7 @@ msgctxt ""
 "par_id81598185229301\n"
 "help.text"
 msgid "If the optional <literal>ControlName</literal> argument is provided, the method returns a <literal>FormControl</literal> class instance referring to the specified control."
-msgstr ""
+msgstr "Ако е подаден незадължителният аргумент <literal>ControlName</literal>, методът връща екземпляр на класа <literal>FormControl</literal>, който се отнася до посочената контрола."
 
 #. 7CFJU
 #: sf_form.xhp
@@ -23909,7 +23909,7 @@ msgctxt ""
 "par_id291616861407907\n"
 "help.text"
 msgid "Return a <link href=\"text/sbasic/shared/03/sf_database.xhp\"><literal>SFDatabases</literal>.<literal>Database</literal></link> instance giving access to the execution of SQL commands on the database the current form is connected to and/or that is stored in the current Base document."
-msgstr ""
+msgstr "Връща екземпляр на услугата <link href=\"text/sbasic/shared/03/sf_database.xhp\"><literal>SFDatabases</literal>.<literal>Database</literal></link>, която дава достъп до изпълнението на команди на SQL върху базата от данни, свързана с текущия формуляр, и/или тази, която се съхранява в текущия документ на Base."
 
 #. fZRst
 #: sf_form.xhp
@@ -23918,7 +23918,7 @@ msgctxt ""
 "par_id991616861417207\n"
 "help.text"
 msgid "Each form has its own database connection, except in Base documents where they all share the same connection."
-msgstr ""
+msgstr "Всеки формуляр има собствена връзка към база от данни, освен в документите на Base, където всички използват една и съща връзка."
 
 #. wFSWb
 #: sf_form.xhp
@@ -23927,7 +23927,7 @@ msgctxt ""
 "par_id701616861134906\n"
 "help.text"
 msgid "<emph>user, password</emph>: The login optional parameters (Default = \"\")."
-msgstr ""
+msgstr "<emph>user, password</emph>: незадължителните параметри за вход (подразбира се \"\")."
 
 #. 83Jju
 #: sf_form.xhp
@@ -23936,7 +23936,7 @@ msgctxt ""
 "par_id771616861842867\n"
 "help.text"
 msgid "The form cursor is positioned on the first record. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Курсорът на формуляра се позиционира на първия запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. rapRE
 #: sf_form.xhp
@@ -23945,7 +23945,7 @@ msgctxt ""
 "par_id331616863143187\n"
 "help.text"
 msgid "The form cursor is positioned on the last record. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Курсорът на формуляра се позиционира на последния запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. HZELb
 #: sf_form.xhp
@@ -23954,7 +23954,7 @@ msgctxt ""
 "par_id361616863143954\n"
 "help.text"
 msgid "The form cursor is positioned on the new record area. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Курсорът на формуляра се позиционира в областта за нов запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. 2QwcR
 #: sf_form.xhp
@@ -23963,7 +23963,7 @@ msgctxt ""
 "par_id541616863143461\n"
 "help.text"
 msgid "The form cursor is positioned on the next record. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Курсорът на формуляра се позиционира на следващия запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. a2gGn
 #: sf_form.xhp
@@ -23972,7 +23972,7 @@ msgctxt ""
 "par_id271616863582607\n"
 "help.text"
 msgid "<emph>offset</emph>: The number of records to go forward (Default = 1)."
-msgstr ""
+msgstr "<emph>offset</emph>: броят записи за придвижването напред (подразбира се 1)."
 
 #. e6huC
 #: sf_form.xhp
@@ -23981,7 +23981,7 @@ msgctxt ""
 "par_id616168637945\n"
 "help.text"
 msgid "The form cursor is positioned on the previous record. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Курсорът на формуляра се позиционира на предишния запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. tAnVw
 #: sf_form.xhp
@@ -23990,7 +23990,7 @@ msgctxt ""
 "par_id751616863794125\n"
 "help.text"
 msgid "<emph>offset</emph>: The number of records to go backwards (Default = 1)."
-msgstr ""
+msgstr "<emph>offset</emph>: броят записи за придвижването назад (по подразбиране е 1)."
 
 #. Kp4Wo
 #: sf_form.xhp
@@ -23999,7 +23999,7 @@ msgctxt ""
 "par_id811616864216529\n"
 "help.text"
 msgid "Reloads the current data from the database and refreshes the form. The cursor is positioned on the first record. Returns <literal>True</literal> if successful."
-msgstr ""
+msgstr "Презарежда текущите данни от базата от данни и обновява формуляра. Курсорът се позиционира на първия запис. Връща <literal>True</literal> при успешно изпълнение."
 
 #. 5gBGr
 #: sf_form.xhp
@@ -24008,7 +24008,7 @@ msgctxt ""
 "par_id891616864510614\n"
 "help.text"
 msgid "The value returned by the <literal>Subforms</literal> method depends on the arguments provided:"
-msgstr ""
+msgstr "Стойността, върната от метода <literal>Subforms</literal>, зависи от предоставените аргументи:"
 
 #. 4yG2j
 #: sf_form.xhp
@@ -24017,7 +24017,7 @@ msgctxt ""
 "par_id951616864510585\n"
 "help.text"
 msgid "If the method is called <emph>without any arguments</emph>, then it returns the list of subforms contained in the current form or subform instance."
-msgstr ""
+msgstr "Ако методът бъде извикан <emph>без аргументи</emph>, той връща списък с подформулярите, съдържащи се в текущия екземпляр на формуляр или подформуляр."
 
 #. AD3Q6
 #: sf_form.xhp
@@ -24026,7 +24026,7 @@ msgctxt ""
 "par_id591616864510445\n"
 "help.text"
 msgid "If the optional <literal>subform</literal> argument is provided, the method returns a new <literal>SFDocuments</literal>.<literal>Form</literal> instance based on the specified form/subform name or index."
-msgstr ""
+msgstr "Ако е подаден незадължителният аргумент <literal>subform</literal>, методът връща нов екземпляр на <literal>SFDocuments</literal>.<literal>Form</literal>, базиран на посоченото име или индекс на формуляр/подформуляр."
 
 #. GCRsS
 #: sf_form.xhp
@@ -24035,7 +24035,7 @@ msgctxt ""
 "par_id341616864510747\n"
 "help.text"
 msgid "<emph>subform</emph>: A subform stored in the current <literal>Form</literal> class instance given by its name or index."
-msgstr ""
+msgstr "<emph>subform</emph>: подформуляр, съхраняван в текущия екземпляр на класа <literal>Form</literal>, посочен по име или индекс."
 
 #. uKm6R
 #: sf_form.xhp
@@ -24044,7 +24044,7 @@ msgctxt ""
 "par_id211618230389251\n"
 "help.text"
 msgid "When this argument is absent, the method returns a list of available subforms as a zero-based array. If the form has a single subform, you can set <literal>subform = 0</literal> to get access to it."
-msgstr ""
+msgstr "Когато този аргумент липсва, методът връща списък с наличните подформуляри като индексиран от нула масив. Ако формулярът има един подформуляр, можете да зададете <literal>subform = 0</literal>, за да получите достъп до него."
 
 #. CfGgB
 #: sf_formcontrol.xhp
@@ -24053,7 +24053,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "SFDocuments.FormControl service"
-msgstr ""
+msgstr "Услуга SFDocuments.FormControl"
 
 #. U4CgG
 #: sf_formcontrol.xhp
@@ -24062,7 +24062,7 @@ msgctxt ""
 "bm_id781582391760253\n"
 "help.text"
 msgid "<variable id=\"FormControlService\"><link href=\"text/sbasic/shared/03/sf_formcontrol.xhp\"><literal>SFDocuments</literal>.<literal>FormControl</literal> service</link></variable>"
-msgstr ""
+msgstr "<variable id=\"FormControlService\"><link href=\"text/sbasic/shared/03/sf_formcontrol.xhp\">Услуга <literal>SFDocuments</literal>.<literal>FormControl</literal></link></variable>"
 
 #. XFkrG
 #: sf_formcontrol.xhp
@@ -24071,7 +24071,7 @@ msgctxt ""
 "par_id931583589764919\n"
 "help.text"
 msgid "The <literal>FormControl</literal> service provides access to the controls that belong to a form, a subform or a table control of a <literal>FormDocument</literal>. Each instance of the <literal>FormControl</literal> service refers to a single control in the form. This service allows users to:"
-msgstr ""
+msgstr "Услугата <literal>FormControl</literal> предоставя достъп до контролите, които принадлежат на формуляр, подформуляр или таблична контрола на <literal>FormDocument</literal>. Всеки екземпляр на услугата <literal>FormControl</literal> се отнася до една контрола във формуляра. Тази услуга позволява на потребителите:"
 
 #. irNFC
 #: sf_formcontrol.xhp
@@ -24080,7 +24080,7 @@ msgctxt ""
 "par_id451618771561326\n"
 "help.text"
 msgid "Get and set the properties of the control represented by the <literal>FormControl</literal> instance."
-msgstr ""
+msgstr "Получаване и задаване свойствата на контролата, представена от екземпляра на <literal>FormControl</literal>."
 
 #. S5aH9
 #: sf_formcontrol.xhp
@@ -24089,7 +24089,7 @@ msgctxt ""
 "par_id601618771565183\n"
 "help.text"
 msgid "Access the current value displayed by the control."
-msgstr ""
+msgstr "Достъп до текущата стойност, показана от контролата."
 
 #. P5xzV
 #: sf_formcontrol.xhp
@@ -24098,7 +24098,7 @@ msgctxt ""
 "par_id981618771567951\n"
 "help.text"
 msgid "Set the focus on the desired control."
-msgstr ""
+msgstr "Фокусиране на желаната контрола."
 
 #. LUDRM
 #: sf_formcontrol.xhp
@@ -24107,7 +24107,7 @@ msgctxt ""
 "par_id301616939922857\n"
 "help.text"
 msgid "To use the <literal>FormControl</literal> service in a particular form, subform or table control, all controls must have unique names."
-msgstr ""
+msgstr "За да използвате услугата <literal>FormControl</literal> в конкретен формуляр, подформуляр или таблична контрола, всички контроли трябва да имат уникални имена."
 
 #. JMFEb
 #: sf_formcontrol.xhp
@@ -24116,7 +24116,7 @@ msgctxt ""
 "par_id541618771629112\n"
 "help.text"
 msgid "Radio buttons that share the same group name must also have unique control names."
-msgstr ""
+msgstr "Бутони за избор, които споделят едно и също име на група, също трябва да имат уникални имена на контроли."
 
 #. mAwyv
 #: sf_formcontrol.xhp
@@ -24125,7 +24125,7 @@ msgctxt ""
 "par_id51618771641273\n"
 "help.text"
 msgid "The main purpose of the <literal>FormControl</literal> service is setting and getting the properties and values displayed by the controls in a form."
-msgstr ""
+msgstr "Основната цел на услугата <literal>FormControl</literal> е задаването и получаването на свойствата и стойностите, показани от контролите във формуляр."
 
 #. egjZu
 #: sf_formcontrol.xhp
@@ -24134,7 +24134,7 @@ msgctxt ""
 "par_id81618774023346\n"
 "help.text"
 msgid "All controls have a <literal>Value</literal> property. However, its contents will vary according to the control type. For more information, read <link href=\"text/sbasic/shared/03/sf_formcontrol.xhp#hd_id81598540704978\">The <literal>Value</literal> Property</link> below."
-msgstr ""
+msgstr "Всички контроли имат свойство <literal>Value</literal>. Съдържанието му обаче варира в зависимост от типа на контролата. За повече информация прочетете <link href=\"text/sbasic/shared/03/sf_formcontrol.xhp#hd_id81598540704978\">Свойството <literal>Value</literal></link> по-долу."
 
 #. kF29h
 #: sf_formcontrol.xhp
@@ -24143,7 +24143,7 @@ msgctxt ""
 "par_id881618771651907\n"
 "help.text"
 msgid "It is also possible to format the controls via the <literal>XControlModel</literal> and <literal>XControlView</literal> properties."
-msgstr ""
+msgstr "Контролите също така могат да се форматират чрез свойствата <literal>XControlModel</literal> и <literal>XControlView</literal>."
 
 #. SGsH8
 #: sf_formcontrol.xhp
@@ -24152,7 +24152,7 @@ msgctxt ""
 "par_id891598188164936\n"
 "help.text"
 msgid "The <literal>SFDocuments.FormControl</literal> service is closely related to the <link href=\"text/sbasic/shared/03/sf_form.xhp\"><literal>SFDocuments.Form</literal></link> service."
-msgstr ""
+msgstr "Услугата <literal>SFDocuments.FormControl</literal> е тясно свързана с услугата <link href=\"text/sbasic/shared/03/sf_form.xhp\"><literal>SFDocuments.Form</literal></link>."
 
 #. rUEuw
 #: sf_formcontrol.xhp
@@ -24179,7 +24179,7 @@ msgctxt ""
 "par_id361598174756160\n"
 "help.text"
 msgid "The <literal>FormControl</literal> service is invoked from an existing <literal>Form</literal> service instance through its <literal>Controls</literal> method."
-msgstr ""
+msgstr "Услугата <literal>FormControl</literal> се извиква от съществуващ екземпляр на услугата <literal>Form</literal> чрез нейния метод <literal>Controls</literal>."
 
 #. 56bE7
 #: sf_formcontrol.xhp
@@ -24188,7 +24188,7 @@ msgctxt ""
 "pyc_id721622556808773\n"
 "help.text"
 msgid "control.Value = 'Current Time = ' + strftime(\"%a, %d %b %Y %H:%M:%S\", localtime())"
-msgstr ""
+msgstr "control.Value = 'Текущ час = ' + strftime(\"%a, %d %b %Y %H:%M:%S\", localtime())"
 
 #. LG9Md
 #: sf_formcontrol.xhp
@@ -24197,7 +24197,7 @@ msgctxt ""
 "par_id781618772761258\n"
 "help.text"
 msgid "To learn more about how to open a <literal>FormDocument</literal> and get access to its forms, refer to the <link href=\"text/sbasic/shared/03/sf_form.xhp\">SFDocuments.Form</link> service help page."
-msgstr ""
+msgstr "За да научите повече за отварянето на <literal>FormDocument</literal> и получаването на достъп до формулярите му, вижте страницата на услугата <link href=\"text/sbasic/shared/03/sf_form.xhp\">SFDocuments.Form</link> в помощта."
 
 #. qeXCN
 #: sf_formcontrol.xhp
@@ -24206,7 +24206,7 @@ msgctxt ""
 "par_id951598174966322\n"
 "help.text"
 msgid "Alternatively a <literal>FormControl</literal> instance can be retrieved via the <literal>SFDocuments.FormEvent</literal> service, which returns the <literal>SFDocuments.FormControl</literal> class instance that triggered the event."
-msgstr ""
+msgstr "Освен това екземпляр на класа <literal>FormControl</literal> може да бъде извлечен чрез услугата <literal>SFDocuments.FormEvent</literal>, която връща екземпляра на класа <literal>SFDocuments.FormControl</literal>, предизвикал събитието."
 
 #. bSfxy
 #: sf_formcontrol.xhp
@@ -24215,7 +24215,7 @@ msgctxt ""
 "bas_id801598175242937\n"
 "help.text"
 msgid "' oControl now represents the instance of the FormControl class that triggered the current event"
-msgstr ""
+msgstr "' oControl сега представя екземпляра на класа FormControl, който е задействал текущото събитие."
 
 #. EgCtB
 #: sf_formcontrol.xhp
@@ -24224,7 +24224,7 @@ msgctxt ""
 "par_id251598176312571\n"
 "help.text"
 msgid "Note that in previous examples, the prefix <literal>\"SFDocuments.\"</literal> may be omitted."
-msgstr ""
+msgstr "Обърнете внимание, че в предишните примери префиксът <literal>\"SFDocuments.\"</literal> може да бъде пропуснат."
 
 #. 7gE8Y
 #: sf_formcontrol.xhp
@@ -24233,7 +24233,7 @@ msgctxt ""
 "par_id951618773412097\n"
 "help.text"
 msgid "The <literal>FormEvent</literal> service is used exclusively to create instances of the <literal>SFDocuments.Form</literal> and <literal>SFDocuments.FormControl</literal> services when a form or control event takes place."
-msgstr ""
+msgstr "Услугата <literal>FormEvent</literal> се използва изключително за създаване на екземпляри на услугите <literal>SFDocuments.Form</literal> и <literal>SFDocuments.FormControl</literal>, когато се случи събитие във формуляр или контрола."
 
 #. AppFj
 #: sf_formcontrol.xhp
@@ -24251,7 +24251,7 @@ msgctxt ""
 "par_id851598455863395\n"
 "help.text"
 msgid "The <literal>FormControl</literal> service is available for the following control types:"
-msgstr ""
+msgstr "Услугата <literal>FormControl</literal> е налична за следните типове контроли:"
 
 #. BESBv
 #: sf_formcontrol.xhp
@@ -24323,7 +24323,7 @@ msgctxt ""
 "par_id771583668386455\n"
 "help.text"
 msgid "Specifies the action triggered when the button is clicked. Accepted values are: <literal>none</literal>, <literal>submitForm</literal>, <literal>resetForm</literal>, <literal>refreshForm</literal>, <literal>moveToFirst</literal>, <literal>moveToLast</literal>, <literal>moveToNext</literal>, <literal>moveToPrev</literal>, <literal>saveRecord</literal>, <literal>moveToNew</literal>, <literal>deleteRecord</literal>, <literal>undoRecord</literal>."
-msgstr ""
+msgstr "Определя действието, което се извършва при щракване върху бутона. Допустимите стойности са: <literal>none</literal>, <literal>submitForm</literal>, <literal>resetForm</literal>, <literal>refreshForm</literal>, <literal>moveToFirst</literal>, <literal>moveToLast</literal>, <literal>moveToNext</literal>, <literal>moveToPrev</literal>, <literal>saveRecord</literal>, <literal>moveToNew</literal>, <literal>deleteRecord</literal>, <literal>undoRecord</literal>."
 
 #. fmzNT
 #: sf_formcontrol.xhp
@@ -24341,7 +24341,7 @@ msgctxt ""
 "par_id731583839708412\n"
 "help.text"
 msgid "Specifies the text displayed by the control."
-msgstr ""
+msgstr "Указва текста,  показван от контролата."
 
 #. nFFDY
 #: sf_formcontrol.xhp
@@ -24359,7 +24359,7 @@ msgctxt ""
 "par_id461616942306745\n"
 "help.text"
 msgid "Specifies the rowset field mapped onto the current control."
-msgstr ""
+msgstr "Указва полето от набор редове, назначено за текущата контрола."
 
 #. AJUH6
 #: sf_formcontrol.xhp
@@ -24386,7 +24386,7 @@ msgctxt ""
 "par_id971584027709752\n"
 "help.text"
 msgid "One of the control types listed above."
-msgstr ""
+msgstr "Един от типовете контроли, изброени по-горе."
 
 #. DH84k
 #: sf_formcontrol.xhp
@@ -24404,7 +24404,7 @@ msgctxt ""
 "par_id111583839767195\n"
 "help.text"
 msgid "Specifies whether a command button is the default OK button."
-msgstr ""
+msgstr "Указва дали командният бутон е подразбираният бутон OK."
 
 #. 2dP2A
 #: sf_formcontrol.xhp
@@ -24422,7 +24422,7 @@ msgctxt ""
 "par_id271616942739359\n"
 "help.text"
 msgid "Specifies the default value used to initialize a control in a new record."
-msgstr ""
+msgstr "Задава подразбираната стойност, използвана за инициализиране на контролата в нов запис."
 
 #. nFBUQ
 #: sf_formcontrol.xhp
@@ -24440,7 +24440,7 @@ msgctxt ""
 "par_id891598539196786\n"
 "help.text"
 msgid "All (except HiddenControl)"
-msgstr ""
+msgstr "Всички (освен HiddenControl)"
 
 #. MmDQ5
 #: sf_formcontrol.xhp
@@ -24467,7 +24467,7 @@ msgctxt ""
 "par_id721588333908708\n"
 "help.text"
 msgid "Specifies the format used to display dates and times. It must be one of following strings:"
-msgstr ""
+msgstr "Указва формата, използван за показване на дати и часове. Той трябва да бъде един от тези низове:"
 
 #. 6CqCN
 #: sf_formcontrol.xhp
@@ -24503,7 +24503,7 @@ msgctxt ""
 "par_id151598177605296\n"
 "help.text"
 msgid "Returns the number of rows in a ListBox or a ComboBox."
-msgstr ""
+msgstr "Връща броя редове в ListBox или ComboBox."
 
 #. ApC5v
 #: sf_formcontrol.xhp
@@ -24521,7 +24521,7 @@ msgctxt ""
 "par_id251588334016874\n"
 "help.text"
 msgid "Specifies which item is selected in a ListBox or ComboBox. In case of multiple selection, the index of the first item is returned or only one item is set."
-msgstr ""
+msgstr "Указва кой елемент е избран в ListBox, ComboBox или TableControl. В случай на множествено избиране се връща индексът на първия елемент или се задава само един елемент."
 
 #. 5DjjX
 #: sf_formcontrol.xhp
@@ -24539,7 +24539,7 @@ msgctxt ""
 "par_id901616944120614\n"
 "help.text"
 msgid "Specifies the data contained in a ComboBox or a ListBox as a zero-based array of string values."
-msgstr ""
+msgstr "Указва данните, съдържащи се в ComboBox или ListBox, като индексиран от нула масив от низови стойности."
 
 #. rvVZ7
 #: sf_formcontrol.xhp
@@ -24548,7 +24548,7 @@ msgctxt ""
 "par_id21616944586559\n"
 "help.text"
 msgid "Combined with <literal>ListSourceType</literal>, may also contain the name of a table, a query or a complete <literal>SQL</literal> statement."
-msgstr ""
+msgstr "В комбинация с <literal>ListSourceType</literal> може да съдържа също името на таблица, заявка или цял оператор на <literal>SQL</literal>."
 
 #. jqgF5
 #: sf_formcontrol.xhp
@@ -24566,7 +24566,7 @@ msgctxt ""
 "par_id131616944631625\n"
 "help.text"
 msgid "Specifies the type of data contained in a combobox or a listbox."
-msgstr ""
+msgstr "Указва типа на данните, съдържащи се в ComboBox или ListBox."
 
 #. GzpAN
 #: sf_formcontrol.xhp
@@ -24575,7 +24575,7 @@ msgctxt ""
 "par_id881616944631341\n"
 "help.text"
 msgid "It must be one of the <link href=\"https://api.libreoffice.org/docs/idl/ref/ListSourceType_8idl_source.html\"><literal>com.sun.star.form.ListSourceType.*</literal></link> constants."
-msgstr ""
+msgstr "Трябва да бъде една от константите <link href=\"https://api.libreoffice.org/docs/idl/ref/ListSourceType_8idl_source.html\"><literal>com.sun.star.form.ListSourceType.*</literal></link>."
 
 #. BQ7JE
 #: sf_formcontrol.xhp
@@ -24611,7 +24611,7 @@ msgctxt ""
 "par_id821598457951782\n"
 "help.text"
 msgid "Specifies whether the user can select multiple items in a listbox."
-msgstr ""
+msgstr "Указва дали потребителят може да избира множество елементи в списъчно поле."
 
 #. TZuvX
 #: sf_formcontrol.xhp
@@ -24665,7 +24665,7 @@ msgctxt ""
 "par_id801598458580456\n"
 "help.text"
 msgid "Depending on the parent type, a form, a subform or a tablecontrol, returns the parent <literal>SFDocuments</literal>.<literal>Form</literal> or <literal>SFDocuments</literal>.<literal>FormControl</literal> class object instance."
-msgstr ""
+msgstr "В зависимост от типа на родителя – формуляр, подформуляр или TableControl, връща родителския екземпляр на класа <literal>SFDocuments</literal>.<literal>Form</literal> или <literal>SFDocuments</literal>.<literal>FormControl</literal>."
 
 #. fyoXF
 #: sf_formcontrol.xhp
@@ -24683,7 +24683,7 @@ msgctxt ""
 "par_id451598458773588\n"
 "help.text"
 msgid "Specifies the file name containing a bitmap or other type of graphic to be displayed on the control. The filename must comply with the <literal>FileNaming</literal> attribute of the <literal>ScriptForge.FileSystem</literal> service."
-msgstr ""
+msgstr "Указва името на файл с растерно изображение или друг вид графичен файл, който да се покаже върху дадената контрола. Името на файла трябва да съответства на атрибута <literal>FileNaming</literal> на услугата <literal>ScriptForge.FileSystem</literal>."
 
 #. PHBtj
 #: sf_formcontrol.xhp
@@ -24701,7 +24701,7 @@ msgctxt ""
 "par_id91616946015258\n"
 "help.text"
 msgid "A control is said required when the underlying data must not contain a <literal>null</literal> value."
-msgstr ""
+msgstr "Контролата се смята за задължителна, когато подлежащите данни не трябва да съдържат стойност <literal>null</literal>."
 
 #. NbTpX
 #: sf_formcontrol.xhp
@@ -24737,7 +24737,7 @@ msgctxt ""
 "par_id171598539985022\n"
 "help.text"
 msgid "All (except HiddenControl)"
-msgstr ""
+msgstr "Всички (освен HiddenControl)"
 
 #. VXR9Y
 #: sf_formcontrol.xhp
@@ -24746,7 +24746,7 @@ msgctxt ""
 "par_id651598517275384\n"
 "help.text"
 msgid "Specifies the text that appears as a tooltip when you hover the mouse pointer over the control."
-msgstr ""
+msgstr "Указва текста, който се появява като подсказка, когато задържите показалеца на мишката върху контролата."
 
 #. Awzep
 #: sf_formcontrol.xhp
@@ -24782,7 +24782,7 @@ msgctxt ""
 "par_id1001598540024225\n"
 "help.text"
 msgid "This property depends on the current control type. Refer to <link href=\"text/sbasic/shared/03/sf_formcontrol.xhp#hd_id81598540704978\">The <literal>Value</literal> property</link> for more information."
-msgstr ""
+msgstr "Тази свойство зависи от типа на текущата контрола. За повече информация, вижте <link href=\"text/sbasic/shared/03/sf_formcontrol.xhp#hd_id81598540704978\">Свойството <literal>Value</literal></link>."
 
 #. ybVim
 #: sf_formcontrol.xhp
@@ -24800,7 +24800,7 @@ msgctxt ""
 "par_id761598540042290\n"
 "help.text"
 msgid "All (except HiddenControl)"
-msgstr ""
+msgstr "Всички (освен HiddenControl)"
 
 #. 5juZG
 #: sf_formcontrol.xhp
@@ -24845,7 +24845,7 @@ msgctxt ""
 "par_id191598177924897\n"
 "help.text"
 msgid "The UNO object representing the control model. Refer to <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1awt_1_1XControlModel.html\">XControlModel</link> and <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1awt_1_1UnoControlModel.html\">UnoControlModel</link> in the API documentation for more information."
-msgstr ""
+msgstr "UNO обектът, представящ модела на контролата. За подробна информация вижте <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1awt_1_1XControlModel.html\">XControlModel</link> и <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1awt_1_1UnoControlModel.html\">UnoControlModel</link> в документацията на интерфейса за приложно програмиране (API)."
 
 #. FzDR6
 #: sf_formcontrol.xhp
@@ -24881,7 +24881,7 @@ msgctxt ""
 "par_id731598178083442\n"
 "help.text"
 msgid "The UNO object representing the control view. Refer to <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1awt_1_1XControl.html\">XControl</link> and <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1awt_1_1UnoControl.html\">UnoControl</link> in the API documentation for more information."
-msgstr ""
+msgstr "UNO обектът, представящ изгледа на контролата. За подробна информация вижте <link href=\"https://api.libreoffice.org/docs/idl/ref/interfacecom_1_1sun_1_1star_1_1awt_1_1XControl.html\">XControl</link> и <link href=\"https://api.libreoffice.org/docs/idl/ref/servicecom_1_1sun_1_1star_1_1awt_1_1UnoControl.html\">UnoControl</link> в документацията на интерфейса за приложно програмиране (API)."
 
 #. pqsod
 #: sf_formcontrol.xhp
@@ -24890,7 +24890,7 @@ msgctxt ""
 "hd_id81598540704978\n"
 "help.text"
 msgid "The <variable id=\"ValueProperty\"><literal>Value</literal> property</variable>"
-msgstr ""
+msgstr "<variable id=\"ValueProperty\">Свойството <literal>Value</literal></variable>"
 
 #. PbEBw
 #: sf_formcontrol.xhp
@@ -24926,7 +24926,7 @@ msgctxt ""
 "par_id741598543254108\n"
 "help.text"
 msgid "Applicable to toggle buttons only."
-msgstr ""
+msgstr "Приложимо само за бутони превключватели."
 
 #. jpLCR
 #: sf_formcontrol.xhp
@@ -24944,7 +24944,7 @@ msgctxt ""
 "par_id521598543254630\n"
 "help.text"
 msgid "0, False: not checked<br/>1, True: checked<br/>2: grayed out, don't know (applicable if <literal>TripleState</literal> is <literal>True</literal>)"
-msgstr ""
+msgstr "0, False: неотметнато<br/>1, True: отметнато<br/>2: затъмнено, неизвестно (приложимо, когато <literal>TripleState</literal> е <literal>True</literal>)"
 
 #. 3frrW
 #: sf_formcontrol.xhp
@@ -24953,7 +24953,7 @@ msgctxt ""
 "par_id331598543254947\n"
 "help.text"
 msgid "The selected value, as a String. The <literal>ListIndex</literal> property is an alternate option to access the index of the selected value."
-msgstr ""
+msgstr "Избраната стойност като низ. Свойството <literal>ListIndex</literal> е алтернативна възможност за достъп до индекса на избраната стойност."
 
 #. faEEm
 #: sf_formcontrol.xhp
@@ -24998,7 +24998,7 @@ msgctxt ""
 "par_id601598543254780\n"
 "help.text"
 msgid "The selected row(s) as a single string or an array of strings. Only a single value can be set. If the box is linked to a database, this property gets or sets the underlying data. Otherwise it gets or sets the data being displayed."
-msgstr ""
+msgstr "Избраният ред или редове като един низ или масив от низове. Може да се задава само по една стойност. Ако полето е свързано с база от данни, това свойство получава или задава подлежащите данни. В противен случай то получава или задава данните, които се визуализират."
 
 #. f7EZX
 #: sf_formcontrol.xhp
@@ -25016,7 +25016,7 @@ msgctxt ""
 "par_id851598543254624\n"
 "help.text"
 msgid "Each button has its own name. Multiple RadioButton controls are linked together when they share the same group name. If a RadioButton is set to <literal>True</literal>, the other related buttons are automatically set to <literal>False</literal>"
-msgstr ""
+msgstr "Всеки бутон има собствено име. Множество контроли от тип RadioButton са свързани помежду си, когато споделят едно и също име на група. Ако на обект RadioButton бъде зададена стойност <literal>True</literal>, другите свързани бутони автоматично приемат стойност <literal>False</literal>."
 
 #. WEsqT
 #: sf_formcontrol.xhp
@@ -25079,7 +25079,7 @@ msgctxt ""
 "par_id41612629140856\n"
 "help.text"
 msgid "The properties below return or set URI strings that define the script triggered by the event."
-msgstr ""
+msgstr "Свойствата по-долу връщат или задават URI низ, който определя скрипта, задействан от събитието."
 
 #. 7Azyz
 #: sf_formcontrol.xhp
@@ -25493,7 +25493,7 @@ msgctxt ""
 "par_id961618181634181\n"
 "help.text"
 msgid "To learn more about URI strings, refer to the <link href=\"https://wiki.documentfoundation.org/Documentation/DevGuide/Scripting_Framework#Scripting_Framework_URI_Specification\">Scripting Framework URI Specification</link>."
-msgstr ""
+msgstr "За повече информация относно низовете с URI вижте <link href=\"https://wiki.documentfoundation.org/Documentation/DevGuide/Scripting_Framework#Scripting_Framework_URI_Specification\">Scripting Framework URI Specification</link>."
 
 #. RpNkd
 #: sf_formcontrol.xhp
@@ -25502,7 +25502,7 @@ msgctxt ""
 "par_id891611613601554\n"
 "help.text"
 msgid "List of Methods in the FormControl Service"
-msgstr ""
+msgstr "Списък с методи на услугата FormControl"
 
 #. CKZDf
 #: sf_formcontrol.xhp
@@ -25511,7 +25511,7 @@ msgctxt ""
 "par_id161584541257982\n"
 "help.text"
 msgid "This method is applicable only to controls of the <literal>TableControl</literal> type. The returned value depends on the arguments provided."
-msgstr ""
+msgstr "Този метод е приложим само за контроли от типа <literal>TableControl</literal>. Върнатата стойност зависи от предоставените аргументи."
 
 #. DB3PG
 #: sf_formcontrol.xhp
@@ -25520,7 +25520,7 @@ msgctxt ""
 "par_id701618777636827\n"
 "help.text"
 msgid "If the optional argument <literal>controlname</literal> is absent, then a zero-based Array containing the names of all controls is returned."
-msgstr ""
+msgstr "Ако незадължителният аргумент <literal>controlname</literal> е пропуснат, се връща индексиран от нула масив, съдържащ имената на всички контроли."
 
 #. GgAeu
 #: sf_formcontrol.xhp
@@ -25529,7 +25529,7 @@ msgctxt ""
 "par_id851618777715892\n"
 "help.text"
 msgid "On the other hand, if a <literal>controlname</literal> is provided, the method returns a <literal>FormControl</literal> class instance corresponding to the specified control."
-msgstr ""
+msgstr "От друга страна, ако  е подаден <literal>controlname</literal>, методът връща екземпляра на класа <literal>FormControl</literal>, който се отнася до посочената контрола."
 
 #. eoLJG
 #: sf_formcontrol.xhp
@@ -25538,7 +25538,7 @@ msgctxt ""
 "par_id1001584541257789\n"
 "help.text"
 msgid "<emph>controlname</emph>: A valid control name as a case-sensitive string. If absent, the list of control names is returned as a zero-based array."
-msgstr ""
+msgstr "<emph>controlname</emph>: валидно име на контрола като чувствителен към регистъра низ. Ако отсъства, се връща списъкът от имената на контролите като индексиран от нула масив."
 
 #. F4Sdy
 #: sf_formcontrol.xhp
@@ -25547,7 +25547,7 @@ msgctxt ""
 "bas_id471618778075117\n"
 "help.text"
 msgid "' Returns an Array with the names of all controls in \"myTableControl\""
-msgstr ""
+msgstr "' Връща масив с имената на всички контроли в \"myTableControl\"."
 
 #. YoHSo
 #: sf_formcontrol.xhp
@@ -25556,7 +25556,7 @@ msgctxt ""
 "par_id931618778110273\n"
 "help.text"
 msgid "' Returns a FormControl class instance corresponding to \"myCheckBox\""
-msgstr ""
+msgstr "' Връща екземпляр на класа FormControl, съответстващ на \"myCheckBox\"."
 
 #. AGA7Z
 #: sf_formcontrol.xhp
@@ -25565,7 +25565,7 @@ msgctxt ""
 "par_id391622559441530\n"
 "help.text"
 msgid "Using Python:"
-msgstr ""
+msgstr "Чрез Python:"
 
 #. CprjV
 #: sf_formcontrol.xhp
@@ -25574,7 +25574,7 @@ msgctxt ""
 "par_id871583933076448\n"
 "help.text"
 msgid "Sets the focus on the control. Returns <literal>True</literal> if focusing was successful."
-msgstr ""
+msgstr "Фокусира контролата. Връща <literal>True</literal>, ако фокусирането е успешно."
 
 #. LuxFE
 #: sf_formcontrol.xhp
@@ -25583,7 +25583,7 @@ msgctxt ""
 "par_id151598178880227\n"
 "help.text"
 msgid "This method is often called from a form or control event."
-msgstr ""
+msgstr "Този метод често се извиква от събитие на формуляр или контрола."
 
 #. haAXC
 #: sf_formcontrol.xhp
@@ -25592,7 +25592,7 @@ msgctxt ""
 "hd_id141618777179310\n"
 "help.text"
 msgid "Additional examples"
-msgstr ""
+msgstr "Допълнителни примери"
 
 #. JopFS
 #: sf_formcontrol.xhp
@@ -25601,7 +25601,7 @@ msgctxt ""
 "par_id331618777195723\n"
 "help.text"
 msgid "Below are two examples that illustrate the use of the <literal>FormControl</literal> service."
-msgstr ""
+msgstr "Следват два примера, които илюстрират използването на услугата <literal>FormControl</literal>."
 
 #. 5iGmg
 #: sf_formcontrol.xhp
@@ -25610,7 +25610,7 @@ msgctxt ""
 "par_id371618776324489\n"
 "help.text"
 msgid "The first example reads the current value in a ComboBox containing city names and writes it to a FixedTest control in a Form:"
-msgstr ""
+msgstr "Първият пример чете текущата стойност в ComboBox, съдържащ имена на градове, и я записва в контрола FixedText във формуляр:"
 
 #. 3eh6E
 #: sf_formcontrol.xhp
@@ -25619,7 +25619,7 @@ msgctxt ""
 "pyc_id991622562833004\n"
 "help.text"
 msgid "bas = CreateScriptService('ScriptForge.Basic')  # Basic-like methods"
-msgstr ""
+msgstr "bas = CreateScriptService('ScriptForge.Basic')  # Методи, подобни на Basic"
 
 #. 8jneo
 #: sf_formcontrol.xhp
@@ -25628,7 +25628,7 @@ msgctxt ""
 "pyc_id781622561048794\n"
 "help.text"
 msgid "lbl_city.Caption = \"Selected city: \" + combo_city.Value"
-msgstr ""
+msgstr "lbl_city.Caption = \"Избран град: \" + combo_city.Value"
 
 #. kz9SK
 #: sf_formcontrol.xhp
@@ -25637,7 +25637,7 @@ msgctxt ""
 "par_id251618776614814\n"
 "help.text"
 msgid "The following code snippet can be used to process RadioButton controls that share the same group name. In this example, suppose there are three radio buttons with names <literal>optA</literal>, <literal>optB</literal> and <literal>optC</literal> and we wish to display the caption of the selected control."
-msgstr ""
+msgstr "С долния откъс код може да се обработват контроли RadioButton, които имат едно и също име на група. В този пример приемаме, че има три бутона за избор с имена <literal>optA</literal>, <literal>optB</literal> и <literal>optC</literal>, и искаме да покажем надписа на избраната контрола."
 
 #. hRhNC
 #: sf_formcontrol.xhp
@@ -25646,7 +25646,7 @@ msgctxt ""
 "bas_id251618776933304\n"
 "help.text"
 msgid "MsgBox \"Selected option: \" & optControl.Caption"
-msgstr ""
+msgstr "MsgBox \"Избран вариант: \" + optControl.Caption"
 
 #. YnBgM
 #: sf_formcontrol.xhp
@@ -25655,7 +25655,7 @@ msgctxt ""
 "pyc_id991622562822004\n"
 "help.text"
 msgid "bas = CreateScriptService('ScriptForge.Basic')  # Basic-like methods"
-msgstr ""
+msgstr "bas = CreateScriptService('ScriptForge.Basic')  # Методи, подобни на Basic"
 
 #. TNTT9
 #: sf_formcontrol.xhp
@@ -25664,7 +25664,7 @@ msgctxt ""
 "pyc_id441622562080419\n"
 "help.text"
 msgid "bas.MsgBox('Selected option: ' + control.Caption)"
-msgstr ""
+msgstr "bas.MsgBox('Избран вариант: ' + control.Caption)"
 
 #. evuZx
 #: sf_formdocument.xhp
@@ -25673,7 +25673,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "SFDocuments.FormDocument service"
-msgstr ""
+msgstr "Услуга SFDocuments.FormDocument"
 
 #. Y2ddY
 #: sf_formdocument.xhp
@@ -25682,7 +25682,7 @@ msgctxt ""
 "bm_id41582391760252\n"
 "help.text"
 msgid "<bookmark_value>FormDocument service</bookmark_value>"
-msgstr ""
+msgstr "<bookmark_value>FormDocument, услуга</bookmark_value>"
 
 #. AQWCM
 #: sf_formdocument.xhp
@@ -25691,7 +25691,7 @@ msgctxt ""
 "bm_id781582391760253\n"
 "help.text"
 msgid "<variable id=\"ctrls_h1\"><link href=\"text/sbasic/shared/03/sf_formdocument.xhp\"><literal>SFDocuments</literal>.<literal>FormDocument</literal> service</link></variable>"
-msgstr ""
+msgstr "<variable id=\"ctrls_h1\"><link href=\"text/sbasic/shared/03/sf_formdocument.xhp\">Услуга <literal>SFDocuments</literal>.<literal>FormDocument</literal></link></variable>"
 
 #. hQ3hK
 #: sf_formdocument.xhp
@@ -25700,7 +25700,7 @@ msgctxt ""
 "par_id321692486382326\n"
 "help.text"
 msgid "The <literal>FormDocument</literal> service allows to access form documents stored in %PRODUCTNAME Base documents."
-msgstr ""
+msgstr "Услугата <literal>FormDocument</literal> позволява достъп до формуляри, съхранявани в документи на %PRODUCTNAME Base."
 
 #. zQHTF
 #: sf_formdocument.xhp
@@ -25709,7 +25709,7 @@ msgctxt ""
 "par_id621692487292145\n"
 "help.text"
 msgid "In a Base document, existing form documents can be viewed by selecting <menuitem>View - Forms</menuitem> in the user interface. Each form document may be composed of one or more forms, including the main form and other sub-forms."
-msgstr ""
+msgstr "В документ на Base съществуващите формуляри могат да бъдат видени чрез избиране на <menuitem>Изглед - Формуляри</menuitem> в потребителския интерфейс. Всеки формулярен документ може да се състои от един или повече формуляри, включително главния формуляр и други подформуляри."
 
 #. uNbgU
 #: sf_formdocument.xhp
@@ -25718,7 +25718,7 @@ msgctxt ""
 "par_id891692486448415\n"
 "help.text"
 msgid "This service inherits methods and properties from the <literal>Document</literal> service and is often used alongside the <literal>Base</literal> and <literal>Database</literal> services."
-msgstr ""
+msgstr "Тази услуга наследява методи и свойства от услугата <literal>Document</literal> и често се използва заедно с услугите <literal>Base</literal> и <literal>Database</literal>."
 
 #. gGFFZ
 #: sf_formdocument.xhp
@@ -25754,7 +25754,7 @@ msgctxt ""
 "par_id991692486784449\n"
 "help.text"
 msgid "A <literal>FormDocument</literal> service instance can be created by calling the method <literal>OpenFormDocument</literal> that exists both in the <literal>Base</literal> and <literal>Database</literal> services."
-msgstr ""
+msgstr "Екземпляр на услугата <literal>FormDocument</literal> може да бъде създаден чрез извикване на метода <literal>OpenFormDocument</literal>, който съществува както в услугата <literal>Base</literal> така и в <literal>Database</literal>."
 
 #. txPPF
 #: sf_formdocument.xhp
@@ -25763,7 +25763,7 @@ msgctxt ""
 "par_id381692486890118\n"
 "help.text"
 msgid "The example below uses the <literal>UI</literal> service to open a Base document and then retrieve a form document. Note that in this example both the Base document and the form document will be opened and displayed on the screen."
-msgstr ""
+msgstr "В примера по-долу се използва услугата <literal>UI</literal>, за да се отвори документ на Base и след това да се извлече формулярен документ. Забележете, че в този пример както документът на Base, така и формулярният документ ще бъдат отворени и показани на екрана."
 
 #. ZRxCq
 #: sf_formdocument.xhp
@@ -25772,7 +25772,7 @@ msgctxt ""
 "par_id591692487747857\n"
 "help.text"
 msgid "The following example uses the <literal>Database</literal> service to open the form document. In this case, the Base file will not be opened and only the form document will be shown."
-msgstr ""
+msgstr "Следващият пример използва услугата <literal>Database</literal>, за да отвори формулярен документ. В този случай файлът на Base няма да бъде отворен и ще бъде показан само формулярният документ."
 
 #. qkQZ7
 #: sf_formdocument.xhp
@@ -25781,7 +25781,7 @@ msgctxt ""
 "par_id151692489140384\n"
 "help.text"
 msgid "Calling <literal>OpenFormDocument</literal> for a form document that is already open will activate the document window and bring it to focus."
-msgstr ""
+msgstr "Извикването на <literal>OpenFormDocument</literal> за формулярен документ, който вече е отворен, ще активира прозореца на документа и ще го фокусира."
 
 #. vEFGV
 #: sf_formdocument.xhp
@@ -25799,7 +25799,7 @@ msgctxt ""
 "par_id451619034669263\n"
 "help.text"
 msgid "List of Methods in the FormDocument Service"
-msgstr ""
+msgstr "Списък с методи на услугата FormDocument"
 
 #. jY8vp
 #: sf_formdocument.xhp
@@ -25808,7 +25808,7 @@ msgctxt ""
 "par_id801916099743199\n"
 "help.text"
 msgid "Closes the form document referred to by the <literal>FormDocument</literal> instance. Returns <literal>True</literal> if the form document was successfully closed."
-msgstr ""
+msgstr "Затваря формулярния документ, до който се отнася екземплярът на <literal>FormDocument</literal>. Връща <literal>True</literal>, ако формулярният документ е затворен успешно."
 
 #. wN7iT
 #: sf_formdocument.xhp
@@ -25817,7 +25817,7 @@ msgctxt ""
 "par_id481619036833610\n"
 "help.text"
 msgid "Returns either an array with the names of the main forms contained in the form document or a <literal>Form</literal> service instance referring to a specific form."
-msgstr ""
+msgstr "Връща или масив с имената на основните формуляри, съдържащи се във формулярен документ, или екземпляр на услугата <literal>Form</literal>, който се отнася до конкретен формуляр."
 
 #. RuFja
 #: sf_formdocument.xhp
@@ -25826,7 +25826,7 @@ msgctxt ""
 "par_id311692532433990\n"
 "help.text"
 msgid "Call this method without arguments to obtain a zero-based string array with the names of all forms contained in the form document."
-msgstr ""
+msgstr "Извикайте този метод без аргументи, за да получите индексиран от нула масив от низове с имената на всички формуляри, съдържащи се във формулярния документ."
 
 #. qg4FH
 #: sf_formdocument.xhp
@@ -25835,7 +25835,7 @@ msgctxt ""
 "par_id491692532525080\n"
 "help.text"
 msgid "Provide a form name or index as argument to obtain a <literal>Form</literal> service instance corresponding to the specified form."
-msgstr ""
+msgstr "Предоставете име или индекс на формуляр като аргумент, за да получите екземпляр на услугата <literal>Form</literal>, съответстващ на указания формуляр."
 
 #. GbkH9
 #: sf_formdocument.xhp
@@ -25844,7 +25844,7 @@ msgctxt ""
 "par_id281692532725116\n"
 "help.text"
 msgid "A form document has at least one main form. More complex form documents may be composed of more than one form and sub-forms."
-msgstr ""
+msgstr "Формулярният документ съдържа поне един основен формуляр. По-сложните формулярни документи могат да бъдат съставени от повече от един формуляр и подформуляри."
 
 #. 23Cgd
 #: sf_formdocument.xhp
@@ -25853,7 +25853,7 @@ msgctxt ""
 "par_id211692538352686\n"
 "help.text"
 msgid "<emph>form</emph>: This argument can be either a string with the name of a form that exists in the form document or the zero-based index of the form that shall be returned. If this argument is not specific, then an array with the name of all available forms is returned."
-msgstr ""
+msgstr "<emph>form</emph>: този аргумент може да бъде или низ с името на формуляр, съществуващ във формулярния документ, или започващият от нула индекс на формуляра, който да бъде върнат. Ако аргументът не е конкретен, се връща масив с имената на всички налични формуляри."
 
 #. wktWB
 #: sf_formdocument.xhp
@@ -25862,7 +25862,7 @@ msgctxt ""
 "par_id151692537703209\n"
 "help.text"
 msgid "The following example checks if the form document contains a form named \"MainForm\":"
-msgstr ""
+msgstr "Примерът по-долу проверява дали формулярният документ съдържа формуляр, наречен \"MainForm\"."
 
 #. nNdtW
 #: sf_formdocument.xhp
@@ -25871,7 +25871,7 @@ msgctxt ""
 "par_id661692537831637\n"
 "help.text"
 msgid "The example below retrieves the form named \"MainForm\" and moves it to the last record:"
-msgstr ""
+msgstr "Следващият пример извлича формуляра с име \"MainForm\" и го премества на последния запис."
 
 #. Nw4c6
 #: sf_formdocument.xhp
@@ -25880,7 +25880,7 @@ msgctxt ""
 "par_id921619036922844\n"
 "help.text"
 msgid "To learn more about form methods and properties, refer to the <link href=\"text/sbasic/shared/03/sf_form.xhp\"><literal>Form</literal> service help page</link>."
-msgstr ""
+msgstr "За да научите повече за методите и свойствата на формулярите, вижте <link href=\"text/sbasic/shared/03/sf_form.xhp\">страницата на услугата <literal>Form</literal> в помощта</link>."
 
 #. 5SoGW
 #: sf_formdocument.xhp
@@ -25889,7 +25889,7 @@ msgctxt ""
 "par_id156589200121138\n"
 "help.text"
 msgid "This method sends the contents form document to the default printer or to the printer defined by the <literal>SetPrinter()</literal> method."
-msgstr ""
+msgstr "Този метод изпраща съдържанието на формулярния документ към подразбирания принтер към или принтера, определен от метода <literal>SetPrinter()</literal>."
 
 #. hQ6GC
 #: sf_formdocument.xhp
@@ -25898,7 +25898,7 @@ msgctxt ""
 "par_id981611169416934\n"
 "help.text"
 msgid "Returns <literal>True</literal> if the document was successfully sent to the printer."
-msgstr ""
+msgstr "Връща <literal>True</literal>, ако документът е бил успешно изпратен към принтера."
 
 #. 2qnYG
 #: sf_formdocument.xhp
@@ -25907,7 +25907,7 @@ msgctxt ""
 "par_id211635436910093\n"
 "help.text"
 msgid "<emph>pages</emph>: The pages to print as a string. This argument should be specified in the same manner as in the user interface (see <menuitem>File - Print</menuitem> dialog). Example: \"1-4;10;15-18\". The default value is an empty string \"\" which will cause all pages to be printed."
-msgstr ""
+msgstr "<emph>pages</emph>: страниците, които да бъдат отпечатани, като низ. Този аргумент трябва да бъде зададен по същия начин, както в потребителския интерфейс (виж диалога <menuitem>Файл - Печат</menuitem>). Пример: \"1-4;10;15-18\". Подразбираната стойност е празен низ \"\" , която ще доведе до отпечатване на всички страници."
 
 #. mxFXk
 #: sf_formdocument.xhp
@@ -25916,7 +25916,7 @@ msgctxt ""
 "par_id141635436912146\n"
 "help.text"
 msgid "<emph>copies</emph>: The number of copies to be printed (Default = 1)."
-msgstr ""
+msgstr "<emph>copies</emph>: броят копия, които да бъдат отпечатани (подразбира се 1)."
 
 #. nr7DR
 #: sf_formdocument.xhp
@@ -25925,7 +25925,7 @@ msgctxt ""
 "par_id871692539875337\n"
 "help.text"
 msgid "<emph>printbackground</emph>: specifies whether the background image should be printed (Default = True)."
-msgstr ""
+msgstr "<emph>printbackground</emph>: указва дали да бъде отпечатано фоновото изображение (подразбира се True)."
 
 #. dDtPU
 #: sf_formdocument.xhp
@@ -25934,7 +25934,7 @@ msgctxt ""
 "par_id661692539947123\n"
 "help.text"
 msgid "<emph>printblankpages</emph>: specifies whether blank pages should be printed (Default = False)."
-msgstr ""
+msgstr "<emph>printblankpages</emph>: указва дали да бъдат отпечатвани празните страници (подразбира се False)."
 
 #. hJvtc
 #: sf_formdocument.xhp
@@ -25943,7 +25943,7 @@ msgctxt ""
 "par_id661692539947144\n"
 "help.text"
 msgid "<emph>printevenpages</emph>: specifies whether even pages should be printed (Default = True)."
-msgstr ""
+msgstr "<emph>printevenpages</emph>: указва дали да бъдат отпечатвани четните страници (подразбира се True)."
 
 #. 7tyim
 #: sf_formdocument.xhp
@@ -25952,7 +25952,7 @@ msgctxt ""
 "par_id661692539947875\n"
 "help.text"
 msgid "<emph>printoddpages</emph>: specifies whether odd pages should be printed (Default = True)."
-msgstr ""
+msgstr "<emph>printoddpages</emph>: указва дали да бъдат отпечатвани нечетните страници (подразбира се True)."
 
 #. BxCRK
 #: sf_formdocument.xhp
@@ -25961,7 +25961,7 @@ msgctxt ""
 "par_id661692539947323\n"
 "help.text"
 msgid "<emph>printimages</emph>: specifies whether images should be printed (Default = True)."
-msgstr ""
+msgstr "<emph>printimages</emph>: указва дали да бъдат отпечатвани изображенията (подразбира се True)."
 
 #. czP76
 #: sf_intro.xhp
@@ -25970,7 +25970,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "Creating Python Scripts with ScriptForge"
-msgstr ""
+msgstr "Създаване на скриптове на Python със ScriptForge"
 
 #. QFG5C
 #: sf_intro.xhp
@@ -25979,7 +25979,7 @@ msgctxt ""
 "hd_id461623364876507\n"
 "help.text"
 msgid "<variable id=\"title\"><link href=\"text/sbasic/shared/03/sf_intro.xhp\">Creating Python Scripts with <literal>ScriptForge</literal></link></variable>"
-msgstr ""
+msgstr "<variable id=\"title\"><link href=\"text/sbasic/shared/03/sf_intro.xhp\">Създаване на скриптове на Python със <literal>ScriptForge</literal></link></variable>"
 
 #. 6JuA3
 #: sf_intro.xhp
@@ -25988,7 +25988,7 @@ msgctxt ""
 "hd_id361623410405420\n"
 "help.text"
 msgid "Differences between Basic and Python"
-msgstr ""
+msgstr "Разлики между Basic и Python"
 
 #. GwT9x
 #: sf_intro.xhp
@@ -25997,7 +25997,7 @@ msgctxt ""
 "par_id41623410443946\n"
 "help.text"
 msgid "The <link href=\"text/sbasic/shared/03/lib_ScriptForge.xhp\">ScriptForge library</link> is available both for Basic and Python. Most services, methods and properties work identically in both programming languages. However, due to differences in how each language works, <literal>ScriptForge</literal> users must be aware of some characteristics of the library when using Python:"
-msgstr ""
+msgstr "Библиотеката <link href=\"text/sbasic/shared/03/lib_ScriptForge.xhp\">ScriptForge</link> е достъпна както за Basic, така и за Python. Повечето услуги, методи и свойства работят еднакво и в двата езика за програмиране. Въпреки това, поради разликите между езиците, потребителите на <literal>ScriptForge</literal> трябва да са наясно с някои характеристики на библиотеката при използване на Python:"
 
 #. HsKzK
 #: sf_intro.xhp
@@ -26006,7 +26006,7 @@ msgctxt ""
 "par_id551623410718241\n"
 "help.text"
 msgid "<emph>Methods and Property names:</emph> In Python, all methods and properties can be used in lowercased, ProperCased or camelCased formats."
-msgstr ""
+msgstr "<emph>Имена на методи и свойства:</emph> в Python всички методи и свойства могат да се използват с малки букви (lowercased), с главни начални букви на думите (ProperCased) или в камилски регистър (camelCased)."
 
 #. DGDDY
 #: sf_intro.xhp
@@ -26015,7 +26015,7 @@ msgctxt ""
 "par_id741623411104308\n"
 "help.text"
 msgid "<emph>Arguments:</emph> All keyword arguments passed on to methods are lowercased."
-msgstr ""
+msgstr "<emph>Аргументи:</emph> всички аргументи с ключови думи, предавани към методи, са с малки букви."
 
 #. C6VCu
 #: sf_intro.xhp
@@ -26024,7 +26024,7 @@ msgctxt ""
 "par_id441623411216354\n"
 "help.text"
 msgid "<emph>Dates:</emph> All date objects are passed and returned as <literal>datetime.datetime</literal> native Python objects."
-msgstr ""
+msgstr "<emph>Дати:</emph> всички обекти за дата се предават и връщат като вътрешни обекти на Python от типа <literal>datetime.datetime</literal>."
 
 #. FcX93
 #: sf_intro.xhp
@@ -26033,7 +26033,7 @@ msgctxt ""
 "par_id891623411367669\n"
 "help.text"
 msgid "<emph>Arrays:</emph> One-dimensional arrays are passed and returned as tuples (which is an immutable object). Two-dimensional arrays are passed and returned as tuples of tuples."
-msgstr ""
+msgstr "<emph>Масиви:</emph> едномерните масиви се предават и връщат като кортежи (които са неизменяеми обекти). Двумерните масиви се предават и връщат като кортежи от кортежи."
 
 #. S6wwX
 #: sf_intro.xhp
@@ -26042,7 +26042,7 @@ msgctxt ""
 "par_id981623411507442\n"
 "help.text"
 msgid "<emph>None:</emph> Python's <literal>None</literal> keyword is equivalent to Basic's <literal>Null</literal>, <literal>Empty</literal> or <literal>Nothing</literal>."
-msgstr ""
+msgstr "<emph>None:</emph> ключовата дума <literal>None</literal> на Python е еквивалентна на <literal>Null</literal>, <literal>Empty</literal> или <literal>Nothing</literal> на Basic."
 
 #. 2G2uk
 #: sf_intro.xhp
@@ -26051,7 +26051,7 @@ msgctxt ""
 "par_id21623411611447\n"
 "help.text"
 msgid "<emph>UNO objects:</emph> All UNO structures are exchanged between Basic and Python without any changes."
-msgstr ""
+msgstr "<emph>Обекти на UNO:</emph> всички структури на UNO се обменят между Basic и Python без никакви промени."
 
 #. WFDrN
 #: sf_intro.xhp
@@ -26060,7 +26060,7 @@ msgctxt ""
 "par_id651623412069496\n"
 "help.text"
 msgid "<emph>Debugging:</emph> Whenever an error occurs in Python scripts that use <literal>ScriptForge</literal>, the error message provided by the Python execution stack displays the line of code that triggered the error. In Basic error messages do not display this information."
-msgstr ""
+msgstr "<emph>Отстраняване на грешки:</emph> когато възникне грешка в скриптове на Python, използващи <literal>ScriptForge</literal>, съобщението за грешка, предоставено от стека за изпълнение на Python, показва реда от кода, който е предизвикал грешката. В Basic съобщенията за грешки не предоставят тази информация."
 
 #. 9zGtM
 #: sf_intro.xhp
@@ -26069,7 +26069,7 @@ msgctxt ""
 "par_id31623411828158\n"
 "help.text"
 msgid "Visit <link href=\"text/sbasic/python/main0000.xhp#\">%PRODUCTNAME Python Scripts Help</link> for more information on Python scripting using %PRODUCTNAME."
-msgstr ""
+msgstr "Посетете <link href=\"text/sbasic/python/main0000.xhp#\">Помощ за скриптовете на Python в %PRODUCTNAME</link> за повече информация относно скриптирането на %PRODUCTNAME с Python."
 
 #. EoMaa
 #: sf_intro.xhp
@@ -26078,7 +26078,7 @@ msgctxt ""
 "hd_id402623411150191\n"
 "help.text"
 msgid "Editing Python scripts in IDEs"
-msgstr ""
+msgstr "Редактиране на скриптове на Python в среди за разработка"
 
 #. XkqnA
 #: sf_intro.xhp
@@ -26087,7 +26087,7 @@ msgctxt ""
 "par_id111733745619796\n"
 "help.text"
 msgid "Python typing hints - relating to <literal>ScriptForge</literal> services public methods and properties - can be obtained from IDEs that support such facility. Visually, while editing a user script:"
-msgstr ""
+msgstr "В развойните среди, които поддържат такава функционалност, можете да получавате подсказки за типовете в Python, свързани с публичните методи и свойства на услугите на <literal>ScriptForge</literal>. Визуално, докато редактирате потребителски скрипт:"
 
 #. 7DEkG
 #: sf_intro.xhp
@@ -26096,7 +26096,7 @@ msgctxt ""
 "par_id471733745941570\n"
 "help.text"
 msgid "hovering an object instance, a method or a property displays its detailed description."
-msgstr ""
+msgstr "Посочването на екземпляр на обект, метод или свойство предизвиква показване на подробното му описание."
 
 #. Uw8cF
 #: sf_intro.xhp
@@ -26105,7 +26105,7 @@ msgctxt ""
 "par_id631733745943026\n"
 "help.text"
 msgid "a \".\" after an object instance displays a drop-down box listing all available interfaces."
-msgstr ""
+msgstr "Точка \".\" след екземпляр на обект показва падащо меню, което изброява всички налични интерфейси."
 
 #. jkdzA
 #: sf_intro.xhp
@@ -26114,7 +26114,7 @@ msgctxt ""
 "par_id471733745961810\n"
 "help.text"
 msgid "brackets after a method-name start code-completion by displaying its arguments."
-msgstr ""
+msgstr "Скоби след име на метод задействат довършването на код, като показват аргументите му."
 
 #. AQp6q
 #: sf_intro.xhp
@@ -26123,7 +26123,7 @@ msgctxt ""
 "par_id571733746663339\n"
 "help.text"
 msgid "Typing hints are displayed when editing methods and properties with propercase letters."
-msgstr ""
+msgstr "Когато се редактират методи и свойства с главни начални букви (ProperCase), се показват подсказки при въвеждане."
 
 #. CZiTF
 #: sf_intro.xhp
@@ -26132,7 +26132,7 @@ msgctxt ""
 "hd_id391623411150080\n"
 "help.text"
 msgid "Running Python scripts on %PRODUCTNAME"
-msgstr ""
+msgstr "Изпълнение на скриптове на Python в %PRODUCTNAME"
 
 #. VCRTD
 #: sf_l10n.xhp
@@ -26141,7 +26141,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "ScriptForge.L10N service"
-msgstr ""
+msgstr "Услуга ScriptForge.L10N"
 
 #. 5kFM4
 #: sf_l10n.xhp
@@ -26150,7 +26150,7 @@ msgctxt ""
 "hd_id521585843652750\n"
 "help.text"
 msgid "<variable id=\"L10NService\"><link href=\"text/sbasic/shared/03/sf_l10n.xhp\"><literal>ScriptForge</literal>.<literal>L10N</literal> service</link></variable>"
-msgstr ""
+msgstr "<variable id=\"L10NService\"><link href=\"text/sbasic/shared/03/sf_l10n.xhp\">Услуга <literal>ScriptForge</literal>.<literal>L10N</literal></link></variable>"
 
 #. FRAiJ
 #: sf_l10n.xhp
@@ -26159,7 +26159,7 @@ msgctxt ""
 "par_id411585843652556\n"
 "help.text"
 msgid "This service provides a number of methods related to the translation of strings with minimal impact on the program's source code. The methods provided by the <literal>L10N</literal> service can be used mainly to:"
-msgstr ""
+msgstr "Тази услуга предоставя набор от методи, свързани с превеждането на низове с минимално отражение върху изходния код на програмата. Методите, предоставени от услугата <literal>L10N</literal>, могат да се използват главно за:"
 
 #. gw2rW
 #: sf_l10n.xhp
@@ -26168,7 +26168,7 @@ msgctxt ""
 "par_id601614351922212\n"
 "help.text"
 msgid "Create POT files that can be used as templates for translation of all strings in the program."
-msgstr ""
+msgstr "Създаване на POT файлове, които могат да се използват като шаблони за превеждане на всички низове в програмата."
 
 #. sbVQL
 #: sf_l10n.xhp
@@ -26177,7 +26177,7 @@ msgctxt ""
 "par_id131614352196513\n"
 "help.text"
 msgid "Get translated strings at runtime for the language defined in the <literal>Locale</literal> property."
-msgstr ""
+msgstr "Получаване на преведени низове по време на изпълнение за езика, дефиниран в свойството <literal>Locale</literal>."
 
 #. kCrgU
 #: sf_l10n.xhp
@@ -26186,7 +26186,7 @@ msgctxt ""
 "par_id971614966420419\n"
 "help.text"
 msgid "The acronym <literal>L10N</literal> stands for Localization and refers to a set of procedures for translating software to a specific country or region."
-msgstr ""
+msgstr "Акронимът <literal>L10N</literal> означава Localization (локализация) и се отнася до набор от процедури за превеждане на софтуер към конкретна държава или регион."
 
 #. supr5
 #: sf_l10n.xhp
@@ -26195,7 +26195,7 @@ msgctxt ""
 "par_id291585843652438\n"
 "help.text"
 msgid "PO files have long been promoted in the free software community as a means to providing multilingual user interfaces. This is accomplished through the use of human-readable text files with a well defined structure that specifies, for any given language, the source language string and the localized string."
-msgstr ""
+msgstr "PO файловете отдавна се популяризират в  общността на свободния софтуер като средство за предоставяне на многоезични потребителски интерфейси. Това се осъществява чрез използването на четими от човек текстови файлове с добре дефинирана структура, която за всеки даден език посочва изходния низ и локализирания низ."
 
 #. j6xsd
 #: sf_l10n.xhp
@@ -26204,7 +26204,7 @@ msgctxt ""
 "par_id181585843652814\n"
 "help.text"
 msgid "The main advantage of the PO format is dissociation of the programmer and the translator. PO files are independent text files, so the programmer can send POT template files to translators, who will then translate their contents and return the translated PO files for each supported language."
-msgstr ""
+msgstr "Основното предимство на формата PO е разделението между програмиста и преводача. PO файловете са независими текстови файлове, така че програмистът може да изпраща шаблонни POT файлове на преводачите, които ще преведат съдържанието им и ще върнат преведените PO файлове за всеки поддържан език."
 
 #. vdQwG
 #: sf_l10n.xhp
@@ -26213,7 +26213,7 @@ msgctxt ""
 "par_id811614352321187\n"
 "help.text"
 msgid "The <literal>L10N</literal> service is based on the GNU implementation of PO (portable object) files. To learn more about this file format, visit <link href=\"https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html\">GNU gettext Utilities: PO Files</link>."
-msgstr ""
+msgstr "Услугата <literal>L10N</literal> е базирана на реализацията на PO файловете (от portable object, преносим обект) в GNU. За повече информация относно този файлов формат посетете <link href=\"https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html\">GNU gettext Utilities: PO Files</link>."
 
 #. DGiG9
 #: sf_l10n.xhp
@@ -26222,7 +26222,7 @@ msgctxt ""
 "par_id91585843652832\n"
 "help.text"
 msgid "This service implements the methods listed below:"
-msgstr ""
+msgstr "Тази услуга реализира методите, изброени по-долу:"
 
 #. fBXDW
 #: sf_l10n.xhp
@@ -26231,7 +26231,7 @@ msgctxt ""
 "par_id1158584365237\n"
 "help.text"
 msgid "<emph>AddText</emph>: Used by the programmer to build a set of strings that will be translated later."
-msgstr ""
+msgstr "<emph>AddText</emph>: използва се от програмиста за изграждане на набор от низове, които ще бъдат преведени по-късно."
 
 #. BtuQ3
 #: sf_l10n.xhp
@@ -26240,7 +26240,7 @@ msgctxt ""
 "par_id81637866601151\n"
 "help.text"
 msgid "<emph>AddTextsFromDialog</emph>: Extracts all strings from a <literal>Dialog</literal> service instance."
-msgstr ""
+msgstr "<emph>AddTextsFromDialog</emph>: извлича всички низове от екземпляр на услугата <literal>Dialog</literal>."
 
 #. cm7fq
 #: sf_l10n.xhp
@@ -26249,7 +26249,7 @@ msgctxt ""
 "par_id681585843652331\n"
 "help.text"
 msgid "<emph>ExportToPOTFile</emph>: Exports the strings added by the <literal>AddText</literal> method to a POT file."
-msgstr ""
+msgstr "<emph>ExportToPOTFile</emph>: експортира низовете, добавени от метода <literal>AddText</literal>, към POT файл."
 
 #. Z7dU5
 #: sf_l10n.xhp
@@ -26258,7 +26258,7 @@ msgctxt ""
 "par_id531585843652697\n"
 "help.text"
 msgid "<emph>GetText</emph>: Gets the translated strings at runtime."
-msgstr ""
+msgstr "<emph>GetText</emph>: получава преведените низове по време на изпълнение."
 
 #. D4Fyf
 #: sf_l10n.xhp
@@ -26267,7 +26267,7 @@ msgctxt ""
 "par_id361614361362393\n"
 "help.text"
 msgid "Note that the first two methods are used to build a set of translatable strings and export them to a POT file. However, it is not mandatory to create POT files using these methods. Since they are text files, the programmer could have created them using any text editor."
-msgstr ""
+msgstr "Забележете, че първите два метода служат за създаване на набор от преводими низове и експортирането им към POT файл. Не е задължително обаче POT файловете да се създават с помощта на тези методи. Тъй като са текстови файлове, програмистът може да ги е създал с помощта на който и да е текстов редактор."
 
 #. Rn7FL
 #: sf_l10n.xhp
@@ -26294,7 +26294,7 @@ msgctxt ""
 "par_id421614353247163\n"
 "help.text"
 msgid "There are several ways to invoke the <literal>L10N</literal> service using up to five optional arguments that specify the folder where PO files are stored, the locale and encoding to be used, as well as a fallback PO file and its encoding."
-msgstr ""
+msgstr "Има няколко начина да се обърнете към услугата <literal>L10N</literal>, като използвате до пет аргумента по желание, определящи папката, където се съхраняват PO файловете, езика и кодировката, които трябва да се използват, както и резервен PO файл и неговата кодировка."
 
 #. cCwBS
 #: sf_l10n.xhp
@@ -26303,7 +26303,7 @@ msgctxt ""
 "par_id331585843652877\n"
 "help.text"
 msgid "<emph>foldername</emph>: The folder containing the PO files. It must be expressed in the <literal>FileSystem.FileNaming</literal> notation."
-msgstr ""
+msgstr "<emph>foldername</emph>: папката, съдържаща PO файловете. Тя трябва да следва нотацията, зададена с <literal>FileSystem.FileNaming</literal>."
 
 #. oQD4m
 #: sf_l10n.xhp
@@ -26312,7 +26312,7 @@ msgctxt ""
 "par_id581585843652789\n"
 "help.text"
 msgid "<emph>locale</emph>: A string in the form \"la-CO\" (language-COUNTRY) or in the form \"la\" (language) only."
-msgstr ""
+msgstr "<emph>locale</emph>: низ във формата \"ез-СТ\" (език-СТРАНА) или само \"ез\" (език)."
 
 #. gswGR
 #: sf_l10n.xhp
@@ -26330,7 +26330,7 @@ msgctxt ""
 "par_id281646219882464\n"
 "help.text"
 msgid "<emph>locale2</emph>: A string specifying the fallback locale to be used in case the PO file corresponding to the locale defined the <literal>locale</literal> parameter does not exist. This parameter is expressed in the form \"la-CO\" (language-COUNTRY) or \"la\" (language) only."
-msgstr ""
+msgstr "<emph>locale2</emph>: низ, указващ резервния локал, който да се използва, в случай че не съществува PO файлът, съответстващ на дефинирания в параметъра <literal>locale</literal> локал. Този параметър се изразява във формата \"ез-СТ\" (език-СТРАНА) или само \"ез\" (език)."
 
 #. TaFFX
 #: sf_l10n.xhp
@@ -26339,7 +26339,7 @@ msgctxt ""
 "par_id881646219882951\n"
 "help.text"
 msgid "<emph>encoding2</emph>: The character set of the fallback PO file corresponding to the <literal>locale2</literal> argument. The default encoding is \"UTF-8\"."
-msgstr ""
+msgstr "<emph>encoding2</emph>: знаковият набор на резервния PO файл, съответстващ на аргумента <literal>locale2</literal>. По подразбиране кодирането е \"UTF-8\"."
 
 #. 6cmQr
 #: sf_l10n.xhp
@@ -26357,7 +26357,7 @@ msgctxt ""
 "par_id891614358528334\n"
 "help.text"
 msgid "The following example instantiates the <literal>L10N</literal> service without any optional arguments. This will only enable the <literal>AddText</literal> and <literal>ExportToPOTFile</literal> methods, which is useful for creating POT files."
-msgstr ""
+msgstr "Следващият пример създава екземпляр на услугата <literal>L10N</literal> без никой от незадължителните аргументи. Това ще активира само методите <literal>AddText</literal> и <literal>ExportToPOTFile</literal>, което е полезно за създаване на POT файлове."
 
 #. FaDSa
 #: sf_l10n.xhp
@@ -26366,7 +26366,7 @@ msgctxt ""
 "par_id611614358672609\n"
 "help.text"
 msgid "The example below specifies the folder containing the PO files. Because the locale is not defined, the service instance will use the locale defined for the %PRODUCTNAME user interface, which is the same locale defined in the <literal>OfficeLocale</literal> property of the <link href=\"text/sbasic/shared/03/sf_platform.xhp\">Platform</link> service."
-msgstr ""
+msgstr "В долния пример е указана папката, съдържаща PO файловете. Тъй като не е зададен локал, екземплярът на услугата ще използва локала, определен от потребителския интерфейс на %PRODUCTNAME, който е същият като този от свойството <literal>OfficeLocale</literal> на услугата <link href=\"text/sbasic/shared/03/sf_platform.xhp\">Platform</link>."
 
 #. FewYJ
 #: sf_l10n.xhp
@@ -26375,7 +26375,7 @@ msgctxt ""
 "par_id391625855630975\n"
 "help.text"
 msgid "The example above will result in an runtime error if the PO file corresponding to the <literal>OfficeLocale</literal> locale does not exist in the specified folder."
-msgstr ""
+msgstr "Горният пример ще доведе до грешка при изпълнение, ако PO файлът, съответстващ на локала <literal>OfficeLocale</literal>, не съществува в посочената папка."
 
 #. gSzLN
 #: sf_l10n.xhp
@@ -26384,7 +26384,7 @@ msgctxt ""
 "par_id321614358809763\n"
 "help.text"
 msgid "In the example below, the locale is explicitly defined to be Belgian French (\"fr-BE\"), hence the service will load the file \"fr-BE.po\" from the folder \"C:\\myPOFiles\". If the file does not exist, an error will occur."
-msgstr ""
+msgstr "В примера по-долу локалът е изрично дефиниран като белгийски френски (\"fr-BE\"), поради което услугата ще зареди файла \"fr-BE.po\" от папката \"C:\\myPOFiles\". Ако файлът не съществува, ще възникне грешка."
 
 #. WpYLF
 #: sf_l10n.xhp
@@ -26393,7 +26393,7 @@ msgctxt ""
 "par_id271646220649616\n"
 "help.text"
 msgid "To avoid errors, it is possible to specify a preferred and a fallback locale and encoding. The following example will first try to load the file \"fr-BE.po\" from the specified folder and if it does not exist, the file \"en-US.po\" will be loaded."
-msgstr ""
+msgstr "За да се избегнат грешки, е възможно да се укажат предпочитан и резервен локал и кодировка. Кодът в следващия пример първо ще се опита да зареди файла \"fr-BE.po\" от посочената папка и ако той не съществува, ще се зареди файлът \"en-US.po\"."
 
 #. UGFWB
 #: sf_l10n.xhp
@@ -26402,7 +26402,7 @@ msgctxt ""
 "par_id411585843652496\n"
 "help.text"
 msgid "PO files must be named in the form \"la-CO.po\" or \"la.po\", where \"la\" refers to the language and \"CO\" is the country. Some examples are: \"en-US.po\", \"fr-BE.po\" or \"fr.po\"."
-msgstr ""
+msgstr "PO файловете трябва да бъдат наименувани във формат \"ез-СТ.po\" или \"ез.po\", където \"ез\" се отнася за езика, а \"СТ\" е страната. Някои примери са: \"en-US.po\", \"fr-BE.po\" или \"fr.po\"."
 
 #. zQhHX
 #: sf_l10n.xhp
@@ -26429,7 +26429,7 @@ msgctxt ""
 "par_id301614358956087\n"
 "help.text"
 msgid "Several instances of the <literal>L10N</literal> service may coexist. However, each instance must use a separate directory for its PO files."
-msgstr ""
+msgstr "Няколко екземпляра на услугата <literal>L10N</literal> могат да съществуват едновременно. Всеки от тях обаче трябва да използва отделна директория за своите PO файлове."
 
 #. 6mcLb
 #: sf_l10n.xhp
@@ -26492,7 +26492,7 @@ msgctxt ""
 "par_id751585843652642\n"
 "help.text"
 msgid "The folder containing the PO files (see the <link href=\"text/sbasic/shared/03/sf_filesystem.xhp#bm_id901612991354326\"><literal>FileSystem.FileNaming</literal></link> property to learn about the notation used)."
-msgstr ""
+msgstr "Папката, съдържаща PO файловете (вижте свойството <link href=\"text/sbasic/shared/03/sf_filesystem.xhp#bm_id901612991354326\"><literal>FileSystem.FileNaming</literal></link>, за да научите за използваната нотация)."
 
 #. Zsp7p
 #: sf_l10n.xhp
@@ -26510,7 +26510,7 @@ msgctxt ""
 "par_id331585843652912\n"
 "help.text"
 msgid "A zero-based array listing all the base names (without the \".po\" extension) of the PO-files found in the specified <literal>Folder</literal>."
-msgstr ""
+msgstr "Индексиран от нула масив, съдържащ всички основни имена (без разширението \".po\") на PO файловете, намерени в посочената <literal>Папка</literal>."
 
 #. NWxhu
 #: sf_l10n.xhp
@@ -26528,7 +26528,7 @@ msgctxt ""
 "par_id561585843652947\n"
 "help.text"
 msgid "The currently active language-COUNTRY combination. This property will be initially empty if the service was instantiated without any of the optional arguments."
-msgstr ""
+msgstr "Текущата активна комбинация език-СТРАНА. Тази свойство отначало ще бъде празно, ако екземплярът на услугата е създаден без никой от незадължителните аргументи."
 
 #. 5cs7h
 #: sf_l10n.xhp
@@ -26537,7 +26537,7 @@ msgctxt ""
 "par_id231614360519973\n"
 "help.text"
 msgid "List of Methods in the L10N Service"
-msgstr ""
+msgstr "Списък с методи на услугата L10N"
 
 #. Q24j9
 #: sf_l10n.xhp
@@ -26546,7 +26546,7 @@ msgctxt ""
 "par_id1001585843652271\n"
 "help.text"
 msgid "Adds a new entry in the list of localizable strings. It must not exist yet."
-msgstr ""
+msgstr "Добавя нов елемент в списъка с локализируеми низове. Той още не трябва да съществува."
 
 #. 5Fs5v
 #: sf_l10n.xhp
@@ -26564,7 +26564,7 @@ msgctxt ""
 "par_id391585843652753\n"
 "help.text"
 msgid "<emph>context</emph>: The key to retrieve the translated string with the <literal>GetText</literal> method. This parameter has a default value of \"\"."
-msgstr ""
+msgstr "<emph>context</emph>: ключът за извличане на преведения низ с метода <literal>GetText</literal>. Този параметър има подразбирана стойност \"\"."
 
 #. YVUWx
 #: sf_l10n.xhp
@@ -26573,7 +26573,7 @@ msgctxt ""
 "par_id581585844419114\n"
 "help.text"
 msgid "<emph>msgid</emph>: The untranslated string, which is the text appearing in the program code. It must not be empty. The <literal>msgid</literal> becomes the key to retrieve the translated string via <literal>GetText</literal> method when <literal>context</literal> is empty."
-msgstr ""
+msgstr "<emph>msgid</emph>: непреведеният низ, т.е. текстът, присъстващ в програмния код. Той не трябва да е празен. <literal>msgid</literal> става ключът за извличане на преведения низ чрез метода <literal>GetText</literal>, когато <literal>context</literal> е празен."
 
 #. 7FDE9
 #: sf_l10n.xhp
@@ -26582,7 +26582,7 @@ msgctxt ""
 "par_id311614361926844\n"
 "help.text"
 msgid "The <literal>msgid</literal> string may contain any number of placeholders (%1 %2 %3 ...) for dynamically modifying the string at runtime."
-msgstr ""
+msgstr "Низът <literal>msgid</literal> може да съдържа всякакъв брой запазени места (%1 %2 %3 ...) за динамично модифициране на съдържанието на низа по време на изпълнение."
 
 #. ioGmP
 #: sf_l10n.xhp
@@ -26591,7 +26591,7 @@ msgctxt ""
 "par_id541585844475331\n"
 "help.text"
 msgid "<emph>comment</emph>: Optional comment to be added alongside the string to help translators."
-msgstr ""
+msgstr "<emph>коментар</emph>: незадължителен коментар, който да бъде добавен към низа, за да помогне на преводачите."
 
 #. TAyPG
 #: sf_l10n.xhp
@@ -26600,7 +26600,7 @@ msgctxt ""
 "par_id461614364298440\n"
 "help.text"
 msgid "The example below creates a set of strings in English:"
-msgstr ""
+msgstr "Следващият пример създава множество низове на английски език:"
 
 #. rWt7U
 #: sf_l10n.xhp
@@ -26609,7 +26609,7 @@ msgctxt ""
 "par_id1001585843659821\n"
 "help.text"
 msgid "Automatically extracts strings from a dialog and adds them to the list of localizable text strings. The following strings are extracted:"
-msgstr ""
+msgstr "Автоматично извлича низове от диалог и ги добавя в списъка с локализирани текстови низове. Извличат се следните низове:"
 
 #. bS7ZL
 #: sf_l10n.xhp
@@ -26618,7 +26618,7 @@ msgctxt ""
 "par_id621637863440015\n"
 "help.text"
 msgid "The title of the dialog."
-msgstr ""
+msgstr "Заглавието на диалога."
 
 #. EBFAC
 #: sf_l10n.xhp
@@ -26627,7 +26627,7 @@ msgctxt ""
 "par_id61637863440399\n"
 "help.text"
 msgid "The caption of the following control types: Button, CheckBox, FixedLine, FixedText, GroupBox and RadioButton."
-msgstr ""
+msgstr "Надписите на следните типове контроли: Button, CheckBox, FixedLine, FixedText, GroupBox и RadioButton."
 
 #. uCL85
 #: sf_l10n.xhp
@@ -26636,7 +26636,7 @@ msgctxt ""
 "par_id251637863440626\n"
 "help.text"
 msgid "Static strings in ListBoxes and ComboBoxes."
-msgstr ""
+msgstr "Статични низове в контроли ListBox и ComboBox."
 
 #. HWkAU
 #: sf_l10n.xhp
@@ -26645,7 +26645,7 @@ msgctxt ""
 "par_id811637863596791\n"
 "help.text"
 msgid "The tooltip or help text displayed when the mouse hovers over the control."
-msgstr ""
+msgstr "Подсказката или помощният текст, който се показва, когато курсорът на мишката се премести върху контролата."
 
 #. gKbEN
 #: sf_l10n.xhp
@@ -26663,7 +26663,7 @@ msgctxt ""
 "par_id731637863894577\n"
 "help.text"
 msgid "The dialog from which strings will be extracted must not be open when the method is called."
-msgstr ""
+msgstr "Диалогът, от който ще бъдат извлечени низове, не трябва да бъде отворен, когато се извиква методът."
 
 #. Aj4gB
 #: sf_l10n.xhp
@@ -26672,7 +26672,7 @@ msgctxt ""
 "par_id911637864050221\n"
 "help.text"
 msgid "When a <literal>L10N</literal> service instance is created from an existing PO file, use the <link href=\"text/sbasic/shared/03/sf_dialog.xhp#GetTextsFromL10N\">GetTextsFromL10N</link> method from the <literal>Dialog</literal> service to automatically load all translated strings into the dialog."
-msgstr ""
+msgstr "Когато екземпляр на услугата <literal>L10N</literal> е създаден от съществуващ PO файл, използвайте метода <link href=\"text/sbasic/shared/03/sf_dialog.xhp#GetTextsFromL10N\">GetTextsFromL10N</link> от услугата <literal>Dialog</literal>, за да се заредят автоматично всички преведени низове в диалога."
 
 #. ejhbN
 #: sf_l10n.xhp
@@ -26681,7 +26681,7 @@ msgctxt ""
 "par_id391585843652113\n"
 "help.text"
 msgid "<emph>dialog</emph>: a Dialog service instance corresponding to the dialog from which strings will be extracted."
-msgstr ""
+msgstr "<emph>диалог</emph>: екземпляр на услугата <literal>Dialog</literal>, съответстващ на диалога, от който ще бъдат извлечени низовете."
 
 #. QzWzG
 #: sf_l10n.xhp
@@ -26690,7 +26690,7 @@ msgctxt ""
 "par_id461614364298983\n"
 "help.text"
 msgid "The following example extracts all strings from the dialog \"MyDialog\" stored in the \"Standard\" library and exports them to a POT file:"
-msgstr ""
+msgstr "Следващият пример извлича всички низове от диалога \"MyDialog\", съхраняван в библиотеката \"Standard\" и ги експортира в POT файл:"
 
 #. DqFBf
 #: sf_l10n.xhp
@@ -26699,7 +26699,7 @@ msgctxt ""
 "par_id281586102707242\n"
 "help.text"
 msgid "Exports a set of untranslated strings as a POT file."
-msgstr ""
+msgstr "Експортира множество непреведени низове като POT файл."
 
 #. NABBq
 #: sf_l10n.xhp
@@ -26708,7 +26708,7 @@ msgctxt ""
 "par_id711586102939257\n"
 "help.text"
 msgid "To build a set of strings you can use either a succession of <literal>AddText</literal> method calls, or by a successful invocation of the <literal>L10N</literal> service with the <literal>foldername</literal> argument present. It is also possible to use a combination of both techniques."
-msgstr ""
+msgstr "За да построите набор от низове, можете да използвате или последователност от извиквания на метода <literal>AddText</literal>, или успешно извикване на услугата <literal>L10N</literal> с аргумента <literal>foldername</literal>. Също така е възможно да се използва комбинация от двете техники."
 
 #. Pb4VF
 #: sf_l10n.xhp
@@ -26726,7 +26726,7 @@ msgctxt ""
 "par_id31586102707537\n"
 "help.text"
 msgid "<emph>filename</emph>: The full output file name in <literal>FileSystem.FileNaming</literal> notation."
-msgstr ""
+msgstr "<emph>filename</emph>: пълното име на изходния файл в нотацията от <literal>FileSystem.FileNaming</literal>."
 
 #. jQV77
 #: sf_l10n.xhp
@@ -26735,7 +26735,7 @@ msgctxt ""
 "par_id851586102707579\n"
 "help.text"
 msgid "<emph>header</emph>: Comments that will be added on top of the generated POT file."
-msgstr ""
+msgstr "<emph>header</emph>: коментари, които ще бъдат добавени към генерирания POT файл."
 
 #. YhYbQ
 #: sf_l10n.xhp
@@ -26744,7 +26744,7 @@ msgctxt ""
 "par_id111614364686973\n"
 "help.text"
 msgid "Do not include any leading \"#\" characters. If you want the header to be broken into multiple lines, insert escape sequences (\\n) where relevant. A standard header will be added alongside the text specified in the <literal>header</literal> argument."
-msgstr ""
+msgstr "Не включвайте водещи знаци \"#\". Ако искате заглавката да бъде разделена на няколко реда, вмъкнете екраниращи знаци (\\n) на подходящите места. Ще бъде добавена стандартна заглавка заедно с текста, посочен в аргумента <literal>header</literal>."
 
 #. E2Loj
 #: sf_l10n.xhp
@@ -26753,7 +26753,7 @@ msgctxt ""
 "par_id5158610270728\n"
 "help.text"
 msgid "<emph>encoding</emph>: The character set to be used (Default = \"UTF-8\")."
-msgstr ""
+msgstr "<emph>encoding</emph>: знаковият набор, който да се използва (по подразбиране \"UTF-8\")."
 
 #. uDu7z
 #: sf_l10n.xhp
@@ -26762,7 +26762,7 @@ msgctxt ""
 "par_id581614364494235\n"
 "help.text"
 msgid "The generated file should successfully pass the <literal>msgfmt --check</literal> GNU command."
-msgstr ""
+msgstr "Генерираният файл би трябвало успешно да премине командата <literal>msgfmt --check</literal> на GNU."
 
 #. 32fPj
 #: sf_l10n.xhp
@@ -26771,7 +26771,7 @@ msgctxt ""
 "par_id891586165768715\n"
 "help.text"
 msgid "Gets the translated string corresponding to the given <literal>msgid</literal> argument."
-msgstr ""
+msgstr "Получава преведения низ, съответстващ на дадения аргумент <literal>msgid</literal>."
 
 #. NzGZC
 #: sf_l10n.xhp
@@ -26780,7 +26780,7 @@ msgctxt ""
 "par_id291614365296959\n"
 "help.text"
 msgid "A list of arguments may be specified to replace the placeholders (%1, %2, ...) in the string."
-msgstr ""
+msgstr "Може да се укаже списък от аргументи, за да се заменят запазените места (%1, %2, ...) в низа."
 
 #. 9DBFa
 #: sf_l10n.xhp
@@ -26789,7 +26789,7 @@ msgctxt ""
 "par_id231586166181909\n"
 "help.text"
 msgid "If no translated string is found, the method returns the untranslated string after replacing the placeholders with the specified arguments."
-msgstr ""
+msgstr "Ако не бъде намерен преведен низ, методът връща непреведения низ след замяна на запазените места със зададените аргументи."
 
 #. bAcmJ
 #: sf_l10n.xhp
@@ -26798,7 +26798,7 @@ msgctxt ""
 "par_id871586352505927\n"
 "help.text"
 msgid "This method can be called either by the full name <literal>GetText</literal> or by the shortcut <literal>_</literal> (a single underscore):"
-msgstr ""
+msgstr "Този метод може да бъде извикан както чрез пълното име <literal>GetText</literal>, така и чрез съкращението <literal>_</literal> (единичен знак долна черта):"
 
 #. mvB66
 #: sf_l10n.xhp
@@ -26807,7 +26807,7 @@ msgctxt ""
 "par_id421614967136502\n"
 "help.text"
 msgid "In the ScriptForge library, all methods starting with the \"_\" character are reserved for internal use only. However, the shortcut <literal>_</literal> used for <literal>GetText</literal> is the only exception to this rule, hence it can be safely used in Basic and Python scripts."
-msgstr ""
+msgstr "В библиотеката ScriptForge всички методи, започващи със знака \"_\", са запазени само за вътрешна употреба. Съкращението <literal>_</literal> обаче, използвано за <literal>GetText</literal>, е единственото изключение от това правило, затова може безопасно да се използва в скриптове на Basic и Python."
 
 #. 2ZVAQ
 #: sf_l10n.xhp
@@ -26816,7 +26816,7 @@ msgctxt ""
 "par_id51586165768525\n"
 "help.text"
 msgid "<emph>msgid</emph>: The untranslated string, which is the text appearing in the program code. It must not be empty. It may contain any number of placeholders (%1 %2 %3 ...) that can be used to dynamically insert text at runtime."
-msgstr ""
+msgstr "<emph>msgid</emph>: непреведеният низ, т.е. текстът, присъстващ в програмния код. Той не трябва да е празен. Може да съдържа всякакъв брой запазени места (%1 %2 %3 ...), използвани за динамично вмъкване на текст по време на изпълнение."
 
 #. dALxK
 #: sf_l10n.xhp
@@ -26825,7 +26825,7 @@ msgctxt ""
 "par_id11614365537450\n"
 "help.text"
 msgid "Besides using a single <literal>msgid</literal> string, this method also accepts the following formats:"
-msgstr ""
+msgstr "Освен използването на един низ <literal>msgid</literal> този метод също приема следните формати:"
 
 #. Q7Bbm
 #: sf_l10n.xhp
@@ -26834,7 +26834,7 @@ msgctxt ""
 "par_id961614365557277\n"
 "help.text"
 msgid "The <literal>context</literal> string with which the method will retrieve the <literal>msgid</literal> in the PO file, or;"
-msgstr ""
+msgstr "Низа <literal>context</literal>, с който методът ще извлече <literal>msgid</literal> в PO файла, или…"
 
 #. rTDrq
 #: sf_l10n.xhp
@@ -26843,7 +26843,7 @@ msgctxt ""
 "par_id981614365589866\n"
 "help.text"
 msgid "A combination <literal>context|msgid</literal>, instructing the method to retrieve the <literal>msgid</literal> using specified <literal>context</literal> value. The second part of the argument is used to improve code readability."
-msgstr ""
+msgstr "Комбинация <literal>context|msgid</literal>, която инструктира метода да извлече <literal>msgid</literal>, използвайки посочената стойност за контекст <literal>context</literal>. Втората част на аргумента подобрява четливостта на кода."
 
 #. dW6RE
 #: sf_l10n.xhp
@@ -26852,7 +26852,7 @@ msgctxt ""
 "par_id571586165768106\n"
 "help.text"
 msgid "<emph>args</emph>: Values to be inserted into the placeholders. Any variable type is allowed, however only strings, numbers and dates will be considered."
-msgstr ""
+msgstr "<emph>args</emph>: стойности, които да се вмъкнат в запълнените места. Разрешени са всички типове променливи, но се разглеждат само низове, числа и дати."
 
 #. cCZDK
 #: sf_l10n.xhp
@@ -26861,7 +26861,7 @@ msgctxt ""
 "par_id701614365961454\n"
 "help.text"
 msgid "Consider the following code is running on a %PRODUCTNAME installation with locale set to \"es-ES\". Additionally, there is a file \"es-ES.po\" inside the specified folder that translates the string passed to the <literal>GetText</literal> method:"
-msgstr ""
+msgstr "Разгледайте следния код, който работи върху инсталация на %PRODUCTNAME с локал \"es-ES\". Освен това, в указаната папка има файл \"es-ES.po\", който съдържа превод за низа, предаден на метода <literal>GetText</literal>."
 
 #. yD78g
 #: sf_menu.xhp
@@ -26870,7 +26870,7 @@ msgctxt ""
 "tit\n"
 "help.text"
 msgid "SFWidgets.Menu service"
-msgstr ""
+msgstr "Услуга SFWidgets.Menu"
 
 #. mZUG7
 #: sf_menu.xhp
