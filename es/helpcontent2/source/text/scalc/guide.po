@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-11-23 17:58+0100\n"
-"PO-Revision-Date: 2026-11-26 15:01+0000\n"
+"PO-Revision-Date: 2026-12-22 05:06+0000\n"
 "Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
 "Language-Team: Spanish <https://translations.documentfoundation.org/projects/libo_help-master/textscalcguide/es/>\n"
 "Language: es\n"
@@ -5999,7 +5999,7 @@ msgctxt ""
 "par_id651791225368343\n"
 "help.text"
 msgid "These functions return an array of data automatically, so there is no need to enter them using the <keycode>Ctrl+Shift+Enter</keycode> keyboard shortcut."
-msgstr ""
+msgstr "Estas funciones devuelven automáticamente una matriz de datos, por lo que no es necesario introducirlas mediante el atajo de teclado <keycode>Ctrl + Mayús + Intro</keycode>."
 
 #. JFZQU
 #: dynamic_arrays.xhp
@@ -6008,7 +6008,7 @@ msgctxt ""
 "hd_id521791227947543\n"
 "help.text"
 msgid "<variable id=\"dynamic_array_spilling\"><link href=\"text/scalc/guide/dynamic_arrays.xhp#dynamic array spilling\">Dynamic array spilling</link></variable>"
-msgstr ""
+msgstr "<variable id=\"dynamic_array_spilling\"><link href=\"text/scalc/guide/dynamic_arrays.xhp#dynamic array spilling\">Desbordamiento de matrices dinámicas</link></variable>"
 
 #. LEEBW
 #: dynamic_arrays.xhp
@@ -6017,7 +6017,7 @@ msgctxt ""
 "par_id481791227962242\n"
 "help.text"
 msgid "The dynamic array is said to spill in the spreadsheet when data is inserted as the result of the above functions. You can reference the resulting array data by writing the reference of the first element of the resulting array suffixed by the spill range symbol <emph>#</emph>."
-msgstr ""
+msgstr "Se produce un desbordamiento de la matriz dinámica en la hoja de cálculo cuando se insertan datos como resultado de las funciones anteriores. Puede hacer referencia a los datos de la matriz resultante escribiendo la referencia de su primer elemento seguida del símbolo del intervalo de desbordamiento <emph>#</emph>."
 
 #. Arx9E
 #: dynamic_arrays.xhp
@@ -6026,7 +6026,7 @@ msgctxt ""
 "par_id221791228267369\n"
 "help.text"
 msgid "<image src=\"media/helpimg/scalc/dynarrayspill.png\" id=\"img_id251791228267369\" width=\"600px\" height=\"270px\"><alt id=\"alt_id181791228267369\">Dynamic array spilling</alt></image>"
-msgstr ""
+msgstr "<image src=\"media/helpimg/scalc/dynarrayspill.png\" id=\"img_id251791228267369\" width=\"600px\" height=\"270px\"><alt id=\"alt_id181791228267369\">Desbordamiento de matrices dinámicas</alt></image>"
 
 #. BCgtz
 #: dynamic_arrays.xhp
@@ -6035,7 +6035,7 @@ msgctxt ""
 "par_id601791228377792\n"
 "help.text"
 msgid "Range A2:A11 is the source data."
-msgstr ""
+msgstr "El intervalo A2:A11 contiene los datos de origen."
 
 #. sDYNS
 #: dynamic_arrays.xhp
@@ -6044,7 +6044,7 @@ msgctxt ""
 "par_id31791228388824\n"
 "help.text"
 msgid "Range B2:B11 is a dynamic array spilled as result of the SORT function. Every cell in B2:B11 has formula =SORT(A2:A11)."
-msgstr ""
+msgstr "El intervalo B2:B11 es una matriz dinámica que se desborda como resultado de la función ORDENAR. Todas las celdas del intervalo B2:B11 contienen la fórmula =ORDENAR(A2:A11)."
 
 #. PN3j6
 #: dynamic_arrays.xhp
@@ -6053,7 +6053,7 @@ msgctxt ""
 "par_id141791228395901\n"
 "help.text"
 msgid "Range C2:C11 is a dynamic array referenced the # spill suffix to the range B2:B11. Every cell in the range C2:C11 has formula =B2#"
-msgstr ""
+msgstr "El intervalo C2:C11 es una matriz dinámica que hace referencia al intervalo B2:B11 mediante el sufijo #. Todas las celdas del intervalo C2:C11 contienen la fórmula =B2#."
 
 #. dVEk6
 #: dynamic_arrays.xhp
@@ -6062,7 +6062,7 @@ msgctxt ""
 "par_id271791228401286\n"
 "help.text"
 msgid "Cell D2 shows reference error #REF! since range A2:A11 is not a dynamic array."
-msgstr ""
+msgstr "La celda D2 muestra el error de referencia #¡REF!, ya que el intervalo A2:A11 no es una matriz dinámica."
 
 #. EKW6b
 #: dynamic_arrays.xhp
@@ -6071,7 +6071,7 @@ msgctxt ""
 "par_id621791228407460\n"
 "help.text"
 msgid "Range E2:E11 is also a dynamic array referencing another dynamic array."
-msgstr ""
+msgstr "El intervalo E2:E11 también es una matriz dinámica que hace referencia a otra matriz dinámica."
 
 #. 4o3RV
 #: dynamic_arrays.xhp
@@ -6080,7 +6080,7 @@ msgctxt ""
 "par_id971791228327171\n"
 "help.text"
 msgid "If the spill range is blocked by other data, Calc returns the <literal>#SPILL!</literal> error. After clearing the space for spilling, the formula will automatically spill."
-msgstr ""
+msgstr "Si otros datos bloquean el intervalo de desbordamiento, Calc devuelve el error <literal>#¡DESBORDAMIENTO!</literal> Cuando se libera el espacio necesario para el desbordamiento, la fórmula se desborda automáticamente."
 
 #. t5ETg
 #: edit_multitables.xhp
@@ -6125,7 +6125,7 @@ msgctxt ""
 "par_id3153768\n"
 "help.text"
 msgid "Select all desired sheets by holding down the <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>Command</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline> key and clicking the corresponding register tabs that are still gray at the bottom margin of the workspace. All selected register tabs are now white."
-msgstr ""
+msgstr "Seleccione todas las hojas que desee manteniendo presionada la tecla <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>⌘</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline> y pulsando en las pestañas de las hojas correspondientes, que aún aparecen en gris en la parte inferior del área de trabajo. Las pestañas de las hojas seleccionadas se mostrarán en blanco."
 
 #. CCFPE
 #: edit_multitables.xhp
@@ -6134,7 +6134,7 @@ msgctxt ""
 "par_idN10614\n"
 "help.text"
 msgid "You can use <keycode>Shift</keycode>+<switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>Command</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline>+<keycode>Page Up</keycode> or <keycode>Page Down</keycode> to select multiple sheets using the keyboard."
-msgstr ""
+msgstr "Puede usar <keycode>Mayús</keycode> + <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>⌘</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline> + <keycode>Re Pág</keycode> o <keycode>Av Pág</keycode> para seleccionar varias hojas con el teclado."
 
 #. bwHKS
 #: edit_multitables.xhp
@@ -6143,7 +6143,7 @@ msgctxt ""
 "par_id3147435\n"
 "help.text"
 msgid "Now when you insert values, text or formulas into the active sheet, they will also appear in the identical positions in the other selected sheets. For example, data entered in cell \"A1\" of the active sheet is automatically entered into cell \"A1\" of any other selected sheet."
-msgstr "Ahora, cuando inserte valores, texto o fórmulas en la hoja de cálculo activa, estos también aparecerán en idénticas posiciones en las otras hojas seleccionadas. Por ejemplo, los datos ingresados en la celda A1 de la hoja de cálculo activa se ingresan automáticamente en la celda A1 de cualquier otra hoja de cálculo seleccionada."
+msgstr "Ahora, cuando inserte valores, texto o fórmulas en la hoja de cálculo activa, estos también aparecerán en idénticas posiciones en las otras hojas seleccionadas. Por ejemplo, los datos introducidos en la celda A1 de la hoja de cálculo activa se introducen automáticamente en la celda A1 de cualquier otra hoja de cálculo seleccionada."
 
 #. ASuDk
 #: filters.xhp
@@ -9122,7 +9122,7 @@ msgctxt ""
 "par_id3153149\n"
 "help.text"
 msgid "<image id=\"img_id3156441\" src=\"media/helpimg/hamburger.png\" width=\"0.1909inch\" height=\"0.1457inch\">        <alt id=\"alt_id3156442\">Sheets list button</alt>      </image>"
-msgstr ""
+msgstr "<image id=\"img_id3156441\" src=\"media/helpimg/hamburger.png\" width=\"0.1909inch\" height=\"0.1457inch\">        <alt id=\"alt_id3156442\">Botón de lista de hojas</alt>      </image>"
 
 #. EnG7V
 #: multi_tables.xhp
@@ -9149,7 +9149,7 @@ msgctxt ""
 "par_id51684763810316\n"
 "help.text"
 msgid "The navigation buttons are enabled when the number of sheets in the document is greater than the number of sheets displayed in the sheet navigation bar."
-msgstr ""
+msgstr "Los botones de navegación se activan cuando el número de hojas del documento es mayor que el número de hojas que se muestran en la barra de navegación de hojas."
 
 #. cF9mG
 #: multi_tables.xhp
@@ -9527,7 +9527,7 @@ msgctxt ""
 "bm_id3154759\n"
 "help.text"
 msgid "<bookmark_value>sheets; selecting multiple</bookmark_value><bookmark_value>sheets; deselecting multiple</bookmark_value><bookmark_value>appending sheets</bookmark_value><bookmark_value>selecting;multiple sheets</bookmark_value><bookmark_value>multiple sheets</bookmark_value><bookmark_value>calculating;multiple sheets</bookmark_value>"
-msgstr ""
+msgstr "<bookmark_value>hojas; selección de varias</bookmark_value><bookmark_value>hojas; anulación de la selección de varias</bookmark_value><bookmark_value>añadir hojas</bookmark_value><bookmark_value>selección; varias hojas</bookmark_value><bookmark_value>varias hojas</bookmark_value><bookmark_value>cálculo; varias hojas</bookmark_value>"
 
 #. EaKEB
 #: multitables.xhp
@@ -9563,7 +9563,7 @@ msgctxt ""
 "par_id3145251\n"
 "help.text"
 msgid "The sheet tab of the current sheet is always visible in white in front of the other sheet tabs. The other sheet tabs are gray when they are not selected. By clicking other sheet tabs while pressing <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>Command</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline> you can select multiple sheets."
-msgstr ""
+msgstr "La pestaña de la hoja actual siempre se muestra en blanco, delante de las demás pestañas. Las pestañas de las otras hojas aparecen en gris cuando no están seleccionadas. Para seleccionar varias hojas, pulse en sus pestañas mientras mantiene oprimida la tecla <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>⌘</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline>."
 
 #. uZBAD
 #: multitables.xhp
@@ -9572,7 +9572,7 @@ msgctxt ""
 "par_idN106B7\n"
 "help.text"
 msgid "You can use <keycode>Shift+</keycode><switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>Command</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline><keycode>+Page Up</keycode> or <keycode>Page Down</keycode> to select multiple sheets using the keyboard."
-msgstr ""
+msgstr "Puede usar <keycode>Mayús+</keycode><switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>⌘</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline><keycode> + Re Pág</keycode> o <keycode>Av Pág</keycode> para seleccionar varias hojas con el teclado."
 
 #. V3s3C
 #: multitables.xhp
@@ -9599,7 +9599,7 @@ msgctxt ""
 "par_id3146969\n"
 "help.text"
 msgid "To undo the selection of a sheet, click its sheet tab again while pressing the <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>Command</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline> key. The sheet that is currently visible cannot be removed from the selection."
-msgstr ""
+msgstr "Para anular la selección de una hoja, vuelva a pulsar en su pestaña mientras mantiene presionada la tecla <switchinline select=\"sys\"><caseinline select=\"MAC\"><keycode>⌘</keycode></caseinline><defaultinline><keycode>Ctrl</keycode></defaultinline></switchinline>. No se puede anular la selección de la hoja que está visible en ese momento."
 
 #. 24DBL
 #: multitables.xhp
@@ -9608,7 +9608,7 @@ msgctxt ""
 "hd_id441795172440999\n"
 "help.text"
 msgid "Deselect all"
-msgstr ""
+msgstr "Deseleccionar todo"
 
 #. BYX8p
 #: multitables.xhp
@@ -13559,7 +13559,7 @@ msgctxt ""
 "par_id3154944\n"
 "help.text"
 msgid "<link href=\"text/scalc/01/cell_alignment.xhp\">Format - Cells - Alignment</link>"
-msgstr ""
+msgstr "<link href=\"text/scalc/01/cell_alignment.xhp\">Formato ▸ Celdas ▸ Alineación</link>"
 
 #. ExCrt
 #: text_wrap.xhp
