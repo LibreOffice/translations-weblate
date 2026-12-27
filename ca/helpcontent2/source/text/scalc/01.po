@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-06-26 13:24+0200\n"
-"PO-Revision-Date: 2026-12-24 18:02+0000\n"
+"PO-Revision-Date: 2026-12-27 04:02+0000\n"
 "Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
 "Language-Team: Catalan <https://translations.documentfoundation.org/projects/libo_help-26-8/textscalc01/ca/>\n"
 "Language: ca\n"
@@ -18624,7 +18624,7 @@ msgctxt ""
 "par_id3151208\n"
 "help.text"
 msgid "<emph>SortedRangeLookup</emph> is an optional parameter that indicates whether the first column in the array contains range boundaries instead of plain values. In this mode, the lookup returns the value in the row with first column having value equal to or less than <emph>Lookup</emph>. E.g., it could contain dates when some tax value had been changed, and so the values represent starting dates of a period when a specific tax value was effective. Thus, searching for a date that is absent in the first array column, but falls between some existing boundary dates, would give the lower of them, allowing to find out the data being effective to the searched date. Enter the Boolean value FALSE or zero if the first column is not a range boundary list. When this parameter is TRUE or not given, the first column in the array <emph>must be sorted in ascending order</emph>. Sorted columns can be searched much faster and the function always returns a value, even if the search value was not matched exactly, if it is greater than the lowest value of the sorted list. In unsorted lists, the search value must be matched exactly. Otherwise the function will return #N/A with message: <emph>Error: Value Not Available</emph>."
-msgstr ""
+msgstr "<emph>ConsultaEnIntervalsOrdenats</emph> és un paràmetre opcional que indica si la primera columna de la matriu conté límits d'intervals en lloc de valors simples. En aquest mode, la cerca retorna el valor de la fila en què el valor de la primera columna és igual o inferior a <emph>Lookup</emph>. Per exemple, podria contenir dates en què s'hagi modificat algun tipus impositiu, de manera que els valors representin les dates d'inici dels períodes durant els quals ha estat vigent un tipus impositiu determinat. Així, si cerqueu una data que no apareix a la primera columna de la matriu, però que es troba entre dues dates límit existents, s'obtindrà la data anterior, cosa que permetrà determinar les dades vigents en la data cercada. Introduïu el valor booleà FALSE o zero si la primera columna no és una llista de límits d'intervals. Quan aquest paràmetre és TRUE o no s'especifica, la primera columna de la matriu <emph>ha d'estar ordenada ascendentment</emph>. Les columnes ordenades es poden cercar molt més de pressa i la funció sempre retorna un valor, fins i tot si el valor cercat no coincideix exactament amb cap dels valors, sempre que sigui superior al valor més baix de la llista ordenada. En les llistes no-ordenades, el valor cercat ha de coincidir exactament amb un dels valors. En cas contrari, la funció retornarà #N/D amb el missatge: <emph>Error: valor no disponible</emph>."
 
 #. fJQRf
 #: 04060109.xhp
@@ -19143,7 +19143,7 @@ msgctxt ""
 "par_id3146070\n"
 "help.text"
 msgid "HLOOKUP(Lookup; Array; Index [; SortedRangeLookup])"
-msgstr ""
+msgstr "CONSULTAH(Consulta; Matriu; Índex [; ConsultaEnIntervalsOrdenats])"
 
 #. SQxFe
 #: 04060109.xhp
@@ -77378,7 +77378,7 @@ msgctxt ""
 "par_id05092009140203523\n"
 "help.text"
 msgid "Opens a color selector window where you can assign a color to the sheet tab."
-msgstr ""
+msgstr "Obre una finestra de selecció de color on podeu assignar un color a la pestanya del full."
 
 #. AW3D2
 #: sidebar_alignment.xhp
