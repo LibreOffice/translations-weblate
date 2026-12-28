@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
 "POT-Creation-Date: 2026-08-14 19:47+0200\n"
-"PO-Revision-Date: 2026-12-28 06:02+0000\n"
+"PO-Revision-Date: 2026-12-28 18:36+0000\n"
 "Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
 "Language-Team: Spanish <https://translations.documentfoundation.org/projects/libo_help-master/textsdatabase/es/>\n"
 "Language: es\n"
@@ -2947,7 +2947,7 @@ msgctxt ""
 "hd_id3154288\n"
 "help.text"
 msgid "<link href=\"text/sdatabase/05020000.xhp\">Relations, Primary and External Key</link>"
-msgstr "<link href=\"text/sdatabase/05020000.xhp\">Relaciones, clave primaria y externa</link>"
+msgstr "<link href=\"text/sdatabase/05020000.xhp\">Relaciones, clave principal y externa</link>"
 
 #. fAyEi
 #: 05000001.xhp
@@ -3793,7 +3793,7 @@ msgctxt ""
 "hd_id3148922\n"
 "help.text"
 msgid "Primary key and foreign keys"
-msgstr "Clave primaria y claves foráneas"
+msgstr "Clave principal y claves externas"
 
 #. My7Rv
 #: 05020000.xhp
@@ -3802,7 +3802,7 @@ msgctxt ""
 "par_id3149168\n"
 "help.text"
 msgid "If you want to define a relation among the various tables, you should enter a <link href=\"text/shared/00/00000005.xhp#primary_key\">primary key</link> that uniquely identifies a data field of an existing table. You can refer to the primary key from other tables to access the data of this table. All data fields referring to this primary key will be identified as a foreign key."
-msgstr "Si quiere definir una relación entre varias tablas, debe ingresar una <link href=\"text/shared/00/00000005.xhp#primary_key\">clave primaria</link> que identifique de manera única un campo de datos de una tabla existente. Puede referirse a la clave primaria de otras tablas para acceder a los datos de esa tabla. Todos los campos de datos que hagan referencia a esta clave primaria se identificarán como clave externa."
+msgstr "Si quiere establecer una relación entre varias tablas, debe definir una <link href=\"text/shared/00/00000005.xhp#primary_key\">clave principal</link> que identifique de forma unívoca cada registro de una tabla existente. Puede hacer referencia a esta clave principal desde otras tablas para acceder a los datos de la tabla original. Todos los campos que hagan referencia a esta clave principal se identificarán como claves externas."
 
 #. FACvb
 #: 05020000.xhp
@@ -3811,7 +3811,7 @@ msgctxt ""
 "par_id3147085\n"
 "help.text"
 msgid "All data fields referring to a primary key will be identified in the table window by a small key symbol."
-msgstr "Todos los campos de datos que se refieran a una clave primaria se identificarán en la ventana de la tabla con un símbolo de llave pequeña."
+msgstr "En la ventana de la tabla, todos los campos que hagan referencia a una clave principal aparecerán identificados con un pequeño símbolo de llave."
 
 #. vro8F
 #: 05020000.xhp
@@ -3838,7 +3838,7 @@ msgctxt ""
 "par_id3155430\n"
 "help.text"
 msgid "All existing relations are shown in the relations windows by a line that connects the primary and foreign key fields. You can add a relation by using drag-and-drop to drop the field of one table onto the field of the other table. A relation is removed again by selecting it and pressing the Delete key."
-msgstr "Todas las relaciones existentes se muestran en la ventana Relaciones como una línea que conecta los campos de clave primaria y de clave foránea. Puede añadir una relación arrastrando y soltando para colocar el campo de una tabla en el campo de la otra tabla. Una relación se elimina seleccionándola y presionando la tecla Supr (suprimir)."
+msgstr "Todas las relaciones existentes se muestran en las ventanas de relaciones mediante una línea que conecta los campos de clave principal y clave externa. Puede añadir una relación mediante la técnica de arrastrar y colocar, soltando el campo de una tabla sobre el campo correspondiente de la otra tabla. Para quitar una relación, selecciónela y presione la tecla Supr."
 
 #. WVZxo
 #: 05020000.xhp
@@ -4018,7 +4018,7 @@ msgctxt ""
 "par_id3154073\n"
 "help.text"
 msgid "<ahelp hid=\"dbaccess/ui/relationdialog/addcascade\">Updates all the external key fields if the value of the corresponding primary key has been modified (Cascading Update).</ahelp>"
-msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/addcascade\">Actualiza todos los campos de clave foránea, si se ha modificado el valor de la clave primaria correspondiente (Actualización en cascada).</ahelp>"
+msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/addcascade\">Actualiza todos los campos de clave externa cuando se modifica el valor de la clave principal correspondiente (actualización en cascada).</ahelp>"
 
 #. xydLE
 #: 05020100.xhp
@@ -4036,7 +4036,7 @@ msgctxt ""
 "par_id3154123\n"
 "help.text"
 msgid "<ahelp hid=\"dbaccess/ui/relationdialog/addnull\"> If the corresponding primary key has been modified, use this option to set the \"IS NULL\" value to all external key fields. IS NULL means that the field is empty.</ahelp>"
-msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/addnull\"> Si se modificó la clave primaria correspondiente, use esta opción para establecer el valor \"IS NULL\" en todos los campos de clave foránea. IS NULL significa que el campo está vacío.</ahelp>"
+msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/addnull\">Si se ha modificado la clave principal correspondiente, use esta opción para establecer el valor «IS NULL» en todos los campos de clave externa. IS NULL significa que el campo está vacío.</ahelp>"
 
 #. FGxMC
 #: 05020100.xhp
@@ -4108,7 +4108,7 @@ msgctxt ""
 "par_id3155309\n"
 "help.text"
 msgid "<ahelp hid=\"dbaccess/ui/relationdialog/delcascade\">Specifies that all external key fields will be deleted if you delete the corresponding primary key field.</ahelp>"
-msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/delcascade\">Especifica que todos los campos de clave foránea se eliminarán si elimina el campo de clave primaria correspondiente.</ahelp>"
+msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/delcascade\">Especifica que se eliminarán todos los campos de clave externa si se elimina el campo de clave principal correspondiente.</ahelp>"
 
 #. ZaNTh
 #: 05020100.xhp
@@ -4117,7 +4117,7 @@ msgctxt ""
 "par_id3153140\n"
 "help.text"
 msgid "When you delete a primary key field with the<emph> Delete cascade </emph>option, all records from other tables that have this key as their foreign key are also deleted. Use this option with great care; it is possible that a major portion of the database can be deleted."
-msgstr "Cuando elimina un campo de clave primaria con la opción <emph>Eliminar en cascada</emph> habilitada, todos los registros de las otras tablas que tienen esta clave como su clave foránea, también se eliminarán. Use esta opción con mucho cuidado; es posible que se pueda eliminar una parte importante de la base de datos."
+msgstr "Cuando se elimina un campo de clave principal con la opción <emph>Eliminar en cascada</emph>, también se eliminan todos los registros de otras tablas que tienen dicha clave como clave externa. Utilice esta opción con sumo cuidado, pues es posible que se elimine una gran parte de la base de datos."
 
 #. mAu9C
 #: 05020100.xhp
@@ -4135,7 +4135,7 @@ msgctxt ""
 "par_id3153363\n"
 "help.text"
 msgid "<ahelp hid=\"dbaccess/ui/relationdialog/delnull\">If you delete the corresponding primary key, the \"IS NULL\" value will be assigned to all external key fields.</ahelp>"
-msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/delnull\">Si elimina la clave primaria, el valor \"IS NULL\" se asignará a todos los campos correspondientes que sean clave foránea.</ahelp>"
+msgstr "<ahelp hid=\"dbaccess/ui/relationdialog/delnull\">Si se elimina la clave principal correspondiente, se asignará el valor «IS NULL» a todos los campos de clave externa.</ahelp>"
 
 #. 474LG
 #: 05020100.xhp
@@ -4432,7 +4432,7 @@ msgctxt ""
 "par_id3156343\n"
 "help.text"
 msgid "<ahelp hid=\"dbaccess/ui/copytablepage/keyname\">Specifies a name for the primary key generated. This name is optional.</ahelp>"
-msgstr "<ahelp hid=\"dbaccess/ui/copytablepage/keyname\">Especifica un nombre para la clave primaria generada. Este nombre es opcional.</ahelp>"
+msgstr "<ahelp hid=\"dbaccess/ui/copytablepage/keyname\">Permite especificar un nombre para la clave principal generada. Este nombre es opcional.</ahelp>"
 
 #. STvFL
 #: 05030100.xhp
@@ -6043,7 +6043,7 @@ msgctxt ""
 "bm_id81623155177507\n"
 "help.text"
 msgid "<bookmark_value>database;special settings</bookmark_value><bookmark_value>database settings;SQL92 naming</bookmark_value><bookmark_value>database settings;keyword AS</bookmark_value><bookmark_value>database settings;outer join syntax</bookmark_value><bookmark_value>database settings;special SELECT statements</bookmark_value><bookmark_value>database settings;ODBC date/time</bookmark_value><bookmark_value>database settings;support primary keys</bookmark_value><bookmark_value>database settings;line ends</bookmark_value><bookmark_value>database settings;version columns</bookmark_value>"
-msgstr "<bookmark_value>base de datos;configuración especial</bookmark_value><bookmark_value>configuración de la base de datos;nomenclatura SQL92</bookmark_value><bookmark_value>configuración de la base de datos;palabra clave AS</bookmark_value><bookmark_value>configuración de la base de datos;sintaxis de unión externa</bookmark_value><bookmark_value>configuración de la base de datos;instrucciones especiales con SELECT</bookmark_value><bookmark_value>configuración de la base de datos;fecha/hora ODBC</bookmark_value><bookmark_value>configuración de la base de datos;compatibilidad de claves primarias</bookmark_value><bookmark_value>configuración de la base de datos;finales de línea</bookmark_value> <bookmark_value>configuración de la base de datos;columnas de versión</bookmark_value>"
+msgstr "<bookmark_value>base de datos;configuración especial</bookmark_value><bookmark_value>configuración de bases de datos;nomenclatura SQL92</bookmark_value><bookmark_value>configuración de bases de datos;palabra clave AS</bookmark_value><bookmark_value>configuración de bases de datos;sintaxis de unión externa</bookmark_value><bookmark_value>configuración de bases de datos;instrucciones SELECT especiales</bookmark_value><bookmark_value>configuración de bases de datos;fecha y hora de ODBC</bookmark_value><bookmark_value>configuración de bases de datos;compatibilidad con claves principales</bookmark_value><bookmark_value>configuración de bases de datos;finales de renglón</bookmark_value><bookmark_value>configuración de bases de datos;columnas de versión</bookmark_value>"
 
 #. vCApF
 #: dabaadvpropdat.xhp
@@ -6403,7 +6403,7 @@ msgctxt ""
 "par_id66841632\n"
 "help.text"
 msgid "The heuristics sometimes fails. This tri-state check box by default is set to the undetermined state, which means \"apply the heuristics\". If the check box is enabled, primary key support is assumed. If the check box is disabled, no primary key support is assumed."
-msgstr "La heurística a veces falla. Esta casilla de tres estados está configurada de forma predeterminada en el estado «indeterminado», lo que significa «aplicar la heurística». Si la casilla está marcada, se supone que hay compatibilidad con claves primarias. Si la casilla no está marcada, se supone que no hay compatibilidad con claves primarias."
+msgstr "La heurística a veces falla. Esta casilla de tres estados está configurada de forma predeterminada en el estado «indeterminado», lo que significa «aplicar la heurística». Si la casilla está marcada, se supone que hay compatibilidad con claves principales. Si la casilla no está marcada, se supone que no hay compatibilidad con claves principales."
 
 #. vdH4q
 #: dabaadvpropdat.xhp
@@ -12183,7 +12183,7 @@ msgctxt ""
 "par_id9076509\n"
 "help.text"
 msgid "Open a Base file or create a new database. The database must contain at least one table with at least one data field and a primary key field."
-msgstr "Abra un archivo de Base o cree una nueva base de datos. La base de datos debe contener, al menos, una tabla con, al menos, un campo de datos y un campo de clave primaria."
+msgstr "Abra un archivo de Base o cree una nueva base de datos. La base de datos debe contener, al menos, una tabla con, al menos, un campo de datos y un campo de clave principal."
 
 #. NiuEf
 #: rep_main.xhp
@@ -14190,7 +14190,7 @@ msgctxt ""
 "par_idN105A9\n"
 "help.text"
 msgid "<link href=\"text/sdatabase/tablewizard03.xhp\">Table Wizard - Set primary key</link>"
-msgstr "<link href=\"text/sdatabase/tablewizard03.xhp\">Asistente para tablas. Establecer clave primaria</link>"
+msgstr "<link href=\"text/sdatabase/tablewizard03.xhp\">Asistente para tablas. Establecer clave principal</link>"
 
 #. 347MF
 #: tablewizard03.xhp
@@ -14208,7 +14208,7 @@ msgctxt ""
 "par_idN10546\n"
 "help.text"
 msgid "<link href=\"text/sdatabase/tablewizard03.xhp\">Table Wizard - Set Primary Key</link>"
-msgstr "<link href=\"text/sdatabase/tablewizard03.xhp\">Asistente para tablas. Establecer clave primaria</link>"
+msgstr "<link href=\"text/sdatabase/tablewizard03.xhp\">Asistente para tablas. Establecer clave principal</link>"
 
 #. jbfcH
 #: tablewizard03.xhp
@@ -14235,7 +14235,7 @@ msgctxt ""
 "par_idN1055D\n"
 "help.text"
 msgid "<ahelp hid=\".\">Select to create a primary key. Add a primary key to every database table to uniquely identify each record. For some database systems within %PRODUCTNAME, a primary key is mandatory for editing the tables.</ahelp>"
-msgstr "<ahelp hid=\".\">Seleccione para crear una clave primaria. Añada una clave primaria a cada tabla de la base de datos para identificar de forma exclusiva cada registro. Para algunos sistemas de bases de datos dentro de %PRODUCTNAME, una clave primaria es obligatoria para editar las tablas.</ahelp>"
+msgstr "<ahelp hid=\".\">Seleccione esta opción para crear una clave principal. Añada una clave principal a cada tabla de la base de datos para identificar inequívocamente cada registro. En algunos sistemas de bases de datos de %PRODUCTNAME, es obligatorio disponer de una clave principal para modificar las tablas.</ahelp>"
 
 #. ZEDQ9
 #: tablewizard03.xhp
@@ -14271,7 +14271,7 @@ msgctxt ""
 "par_idN1056B\n"
 "help.text"
 msgid "<ahelp hid=\".\">Select to use an existing field with unique values as a primary key.</ahelp>"
-msgstr "<ahelp hid=\".\">Seleccione para utilizar un campo existente con valores únicos como clave primaria.</ahelp>"
+msgstr "<ahelp hid=\".\">Seleccione esta opción para usar un campo existente con valores únicos como clave principal.</ahelp>"
 
 #. fMF7v
 #: tablewizard03.xhp
@@ -14361,7 +14361,7 @@ msgctxt ""
 "par_idN1059E\n"
 "help.text"
 msgid "<ahelp hid=\".\">Select a field and click < to remove it from the list of primary key fields. The primary key is created as a concatenation of the fields in this list, from top to bottom.</ahelp>"
-msgstr "<ahelp hid=\".\">Seleccione un campo y pulse en < para quitarlo de la lista de campos de la clave primaria. La clave primaria se crea como una concatenación de los campos en esta lista, de arriba a abajo.</ahelp>"
+msgstr "<ahelp hid=\".\">Seleccione un campo y pulse «<» para quitarlo de la lista de campos de la clave principal. La clave principal se crea combinando los campos de la lista en el orden en que aparecen, de arriba abajo.</ahelp>"
 
 #. VjAv4
 #: tablewizard03.xhp
